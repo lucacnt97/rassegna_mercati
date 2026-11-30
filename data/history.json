@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-11-30",
+    "date_label": "30/11/2026",
+    "audio_path": "audio/2026-11-30.mp3",
+    "day_headline": "Rally tecnologico e spinta IA guidano i mercati globali in avvio di settimana",
+    "market_sentiment": "Risk-On",
+    "active_sources": [
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "Morningstar",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Mercati Emergenti",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "Tema del Giorno",
+        "headline": "I listini globali ripartono grazie al ritorno di fiamma dei titoli tecnologici",
+        "key_takeaway": "Il sentiment positivo sull'intelligenza artificiale e la forte spinta dei consumi retail sostengono l'azionario globale.",
+        "bullets": [
+          "I mercati azionari mondiali registrano un solido rally all'inizio di una settimana densa di appuntamenti macroeconomici chiave.",
+          "Le vendite record registrate durante il fine settimana del Thanksgiving negli Stati Uniti alimentano la fiducia degli investitori.",
+          "Il colosso dei semiconduttori Nvidia torna al centro dell'attenzione degli operatori sui listini americani."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Reuters Business",
+          "CNBC Top News"
+        ]
+      },
+      {
+        "category": "Macro, Tassi & Geopolitica",
+        "headline": "I mercati monitorano le mosse delle banche centrali mentre il gas sale ad Amsterdam",
+        "key_takeaway": "Le attese sui tassi della Federal Reserve e le tensioni geopolitiche continuano a influenzare le decisioni di allocazione valutaria.",
+        "bullets": [
+          "I futures sul gas naturale TTF ad Amsterdam registrano un rialzo del 3,3%, attestandosi a 85,76 euro per megawattora.",
+          "Le scommesse su possibili interventi sui tassi da parte della banca centrale americana frenano temporaneamente le materie prime.",
+          "Il cambio euro dollaro resta al centro delle strategie di copertura per gli investitori istituzionali europei."
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Oro & Commodities",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "Azionario Globale",
+        "headline": "Wall Street e l'Europa estendono i guadagni spinti dal settore tech",
+        "key_takeaway": "I portafogli azionari globali beneficiano della performance dei titoli a maggiore capitalizzazione nei mercati sviluppati.",
+        "bullets": [
+          "I listini statunitensi estendono i rialzi precedenti grazie agli acquisti massicci sui titoli legati alla tecnologia e ai semiconduttori.",
+          "Gli analisti avvertono tuttavia sulla necessità di monitorare attentamente le stime sugli utili delle aziende tech meno solide.",
+          "Le grandi società di private equity e gli operatori infrastrutturali continuano a muovere transazioni miliardarie sul mercato."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "MarketWatch Top Stories",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "Rotazione & Focus Settori",
+        "headline": "Intelligenza artificiale e biotech in primo piano tra i settori guida",
+        "key_takeaway": "La rotazione settoriale premia l'innovazione tecnologica e i titoli farmaceutici con dati clinici superiori alle attese.",
+        "bullets": [
+          "Il titolo biotech Summit Therapeutics registra un balzo del 69% dopo risultati positivi nei test clinici contro il cancro al polmone.",
+          "L'adozione dell'intelligenza artificiale raddoppia e guida una assunzione su tre, sebbene persistano carenze di competenze specialistiche.",
+          "Anthropic posticipa di almeno sei settimane il lancio del suo prossimo modello per implementare standard di sicurezza avanzati."
+        ],
+        "sources": [
+          "MarketWatch Top Stories",
+          "Il Sole 24 Ore - Economia",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "Oro & Materie Prime",
+        "headline": "L'oro cede terreno dai massimi ma mantiene prospettive di lungo periodo positive",
+        "key_takeaway": "La forza delle scommesse sui tassi della Federal Reserve pesa temporaneamente sui metalli preziosi.",
+        "bullets": [
+          "Il prezzo dell'oro registra la sua terza fluttuazione mensile negativa consecutiva a causa delle pressioni legate ai tassi reali.",
+          "JPMorgan prevede tuttavia una solida ripresa delle quotazioni dell'oro verso i duemilaseicento dollari nel corso del prossimo anno.",
+          "Il mercato delle commodity energetiche vede Eni protagonista con la decisione finale di investimento sul maxi progetto Argentina Lng da cinquanta miliardi di dollari."
+        ],
+        "sources": [
+          "Oro & Commodities",
+          "ANSA Mondo & Geopolitica",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "Mercati Emergenti",
+        "headline": "L'India brilla con l'indice Nifty cinquantaduemila e le prospettive asiatiche si rafforzano",
+        "key_takeaway": "I mercati emergenti asiatici mostrano segnali di forte resilienza e confermano il proprio peso nei portafogli globali.",
+        "bullets": [
+          "L'indice Nifty cinquanta dell'India azzera le perdite annue segnando il miglior mese in oltre sei anni.",
+          "Le proiezioni economiche globali indicano che i mercati emergenti sono destinati a sorpassare le economie sviluppate entro il duemilatrentaquattro.",
+          "In Brasile, la scelta del nuovo responsabile finanziario da parte del governo placa temporaneamente il panico tra gli investitori internazionali."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Nation Thailand",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "Focus Italia",
+        "headline": "Accordo quadro su Stm e aperture strategiche nel settore bancario e industriale",
+        "key_takeaway": "Piazza Affari guarda agli investimenti strategici nazionali e alle dinamiche del settore energetico e industriale.",
+        "bullets": [
+          "Firmato al ministero un accordo quadro su Stm per nove miliardi e settecento milioni di euro di investimenti in Italia a favore dell'autonomia strategica.",
+          "Il settore siderurgico italiano affronta sfide significative con la fermata degli impianti legata ai costi elevati dell'energia.",
+          "Nel comparto finanziario, l'amministratore delegato di Generali Donnet apre a nuove possibili sinergie con UniCredit."
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Il Sole 24 Ore - Economia",
+          "Investing.com Italia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al nostro briefing finanziario mattutino per investitori europei. Oggi è lunedì trenta novembre duemilaventisei. Per la nostra rassegna di oggi abbiamo esaminato le analisi di Il Sole 24 Ore Economia, ANSA Economia, ANSA Mondo e Geopolitica, Reuters Business, Bloomberg Markets, Financial Times, Morningstar, CNBC Top News, MarketWatch Top Stories, Oro e Commodities, Mercati Emergenti e Investing.com Italia. Apriamo con il tema del giorno: i mercati globali ripartono con decisione grazie a un solido rally tecnologico e all'ottimismo alimentato dalle forti vendite registrate durante il fine settimana del Ringraziamento negli Stati Uniti, con Nvidia nuovamente al centro dell'attenzione degli investitori istituzionali. Passiamo ora al quadro macroeconomico, ai tassi e alla geopolitica. Le banche centrali restano al centro del radar degli operatori, mentre sul fronte energetico europeo i futures del gas naturale TTF ad Amsterdam segnano un rialzo del tre virgola tre percento, attestandosi a ottantacinque virgola settantasei euro per megawattora. Nel frattempo, le aspettative sulle mosse future sui tassi della Federal Reserve continuano a condizionare le valutazioni valutarie e delle materie prime. Per quanto riguarda l'azionario globale e i portafogli diversificati, Wall Street e i listini europei beneficiano della spinta dei titoli a maggiore capitalizzazione, sebbene gli analisti raccomandino prudenza e un'attenta selezione dei titoli tecnologici meno capitalizzati. Nella rotazione settoriale, spicca il settore dell'intelligenza artificiale, che guida una quota significativa delle nuove assunzioni industriali, e il comparto farmaceutico e biotech, dove un farmaco sperimentale di Summit Therapeutics ha superato le attese cliniche battendo la concorrenza di mercato. Spostandoci sulle materie prime e sui beni rifugio, l'oro registra una fase di correzione e si avvia verso il terzo calo mensile consecutivo a causa della forza delle aspettative sui tassi reali americani, sebbene istituti come JPMorgan mantengano una prospettiva rialzista di medio termine con target ambiziosi per il prossimo anno. Sul fronte energetico globale, segnaliamo la decisione finale di Eni per il maxi progetto di esportazione di gas in Argentina da cinquanta miliardi di dollari nel giacimento di Vaca Muerta. Nei mercati emergenti, l'Asia continua a mostrare segnali di grande vitalità, con l'indice Nifty cinquanta dell'India che azzera le perdite annue registrando il miglior mese degli ultimi sei anni, confermando la traiettoria di crescita strutturale che vede gli emergenti puntare a sorpassare le economie sviluppate nel prossimo decennio. In Brasile, la nomina del nuovo responsabile finanziario ha contribuito a rasserenare gli investitori internazionali dopo settimane di turbolenze. Chiudiamo infine con il focus sull'Italia e su Piazza Affari: tra gli eventi di rilievo spicca la firma al ministero dell'accordo quadro su Stm per quasi dieci miliardi di euro di investimenti strategici, mentre il settore industriale fa i conti con il caro energia che frena temporaneamente la siderurgia nazionale. Nel settore finanziario, l'amministratore delegato di Generali, Philippe Donnet, ha aperto a nuove prospettive di collaborazione e integrazione con UniCredit. Grazie per l'ascolto e l'attenzione, vi auguro una proficua giornata di trading e investimenti."
+  },
+  {
     "date": "2026-11-27",
     "date_label": "27/11/2026",
     "audio_path": "audio/2026-11-27.mp3",
