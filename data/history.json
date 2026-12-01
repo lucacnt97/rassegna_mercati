@@ -1,5 +1,136 @@
 [
   {
+    "date": "2026-12-01",
+    "date_label": "01/12/2026",
+    "audio_path": "audio/2026-12-01.mp3",
+    "day_headline": "Petrolio in rally e rendimenti in salita aprono dicembre",
+    "market_sentiment": "Misto",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "Morningstar",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Mercati Emergenti",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "1. Tema del Giorno",
+        "headline": "Rally del greggio e rendimenti USA in ascesa aprono dicembre",
+        "key_takeaway": "La combinazione di petrolio in forte rialzo e rendimenti sostenuti favorisce la rotazione verso i ciclici energetici, richiedendo cautela sulla duration obbligazionaria.",
+        "bullets": [
+          "Prezzo del petrolio WTI a New York in forte rialzo del 4,87% a quota 86,41 dollari al barile",
+          "Rendimenti dei Treasury statunitensi in rialzo di pari passo con le materie prime, letti come segnale di resilienza economica",
+          "Listini azionari globali partono positivi a dicembre nonostante i rinnovati timori sulle pressioni inflazionistiche"
+        ],
+        "sources": [
+          "ANSA Economia",
+          "MarketWatch Top Stories",
+          "Il Sole 24 Ore - Finanza"
+        ]
+      },
+      {
+        "category": "2. Macro, Tassi & Geopolitica",
+        "headline": "Inflazione europea sotto le stime, BCE ferma e dollaro tonico",
+        "key_takeaway": "La forza del dollaro e la fermezza della BCE comprimono il cambio euro dollaro, consigliando coperture valutarie adeguate.",
+        "bullets": [
+          "Inflazione dell'Eurozona in rallentamento oltre le previsioni, ma la BCE non prevede accelerazioni sui tagli dei tassi",
+          "Rendimenti obbligazionari globali sostenuti e costi di rifinanziamento sovrano sempre elevati",
+          "Escalation geopolitica marittima: attacchi navali nel Golfo Persico e prima operazione UE Atalanta con abbordaggio di una petroliera ombra russa"
+        ],
+        "sources": [
+          "Morningstar",
+          "Reuters Business",
+          "ANSA Mondo & Geopolitica"
+        ]
+      },
+      {
+        "category": "3. Azionario Globale",
+        "headline": "Listini sviluppati positivi guidati dal rimbalzo tecnologico ed energetico",
+        "key_takeaway": "L'azionario dei mercati sviluppati mantiene un assetto costruttivo, sorretto da una buona solidità degli utili e dalla diversificazione settoriale.",
+        "bullets": [
+          "Wall Street archivia una seduta positiva sostenuta dal comparto dei semiconduttori e dei servizi infrastrutturali",
+          "Borse europee toniche all'avvio dell'ultimo mese dell'anno, supportate dal recupero dell'energia e dell'industria",
+          "Azionario asiatico in rialzo sulla scia del rinnovato ottimismo per l'ecosistema dell'intelligenza artificiale statunitense"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Bloomberg Markets",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "4. Rotazione & Focus Settori",
+        "headline": "Energia sugli scudi, AI volatile ma solida, arretra l'Healthcare",
+        "key_takeaway": "Privilegiare i titoli della catena energetica ed essere selettivi sull'AI, riducendo l'esposizione al pharma esposto alla spesa pubblica USA.",
+        "bullets": [
+          "Energia settore leader di seduta: Saipem e le major petrolifere registrano forti guadagni sulla fiammata del greggio",
+          "Tecnologia e AI sotto i riflettori con l'audizione di Nvidia al Congresso USA e il rally delle società neocloud come Coreweave",
+          "Healthcare e farmaceutico sotto pressione dopo l'annuncio dei tagli a Medicaid e alla spesa sanitaria federale negli USA",
+          "Automotive contrastato: General Motors vede l'outlook migliorato da Moody's a positivo, mentre Tesla avanza nelle immatricolazioni europee"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Financial Times",
+          "MarketWatch Top Stories",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "5. Oro & Materie Prime",
+        "headline": "Oro frenato dal super dollaro, gas naturale europeo in discesa",
+        "key_takeaway": "L'oro riflette nel breve la concorrenza dei rendimenti reali e del dollaro forte, ma rimane un pilastro difensivo grazie agli acquisti delle banche centrali.",
+        "bullets": [
+          "Quotazioni dell'oro in lieve arretramento a causa della tenuta del dollaro USA in attesa dei dati sul mercato del lavoro",
+          "Acquisti strutturali solidi: il World Gold Council certifica 321 tonnellate assorbite dalle banche centrali nel terzo trimestre 2026",
+          "Prezzo del gas europeo al TTF di Amsterdam in calo del 3,2% a quota 83,10 euro al megawattora"
+        ],
+        "sources": [
+          "Reuters Business",
+          "Oro & Commodities",
+          "ANSA Economia"
+        ]
+      },
+      {
+        "category": "6. Mercati Emergenti",
+        "headline": "Cina vara stretta sull'export robotico, ribassi nel Golfo",
+        "key_takeaway": "La forza del biglietto verde e le nuove limitazioni tecnologiche cinesi consigliano un approccio selettivo sui listini emergenti.",
+        "bullets": [
+          "Pechino impone controlli stringenti sull'esportazione di robot umanoidi avanzati e delle relative tecnologie abilitanti",
+          "Borse dell'area del Golfo in calo diffuso per via dei raid navali e del riacutizzarsi delle tensioni militari nello Yemen",
+          "Fattore valutario critico: il rialzo dei rendimenti statunitensi continua a generare pressioni sulle divise emergenti"
+        ],
+        "sources": [
+          "CNBC Top News",
+          "Reuters Business",
+          "Mercati Emergenti"
+        ]
+      },
+      {
+        "category": "7. Focus Italia",
+        "headline": "Milano supera quota 50.000 punti con il traino dei petroliferi",
+        "key_takeaway": "Piazza Affari beneficia della concentrazione su energia e banche, confermandosi tra i mercati europei più resilienti.",
+        "bullets": [
+          "Piazza Affari chiude con un guadagno dell'1,3% riagganciando la soglia psicologica dei 50.000 punti",
+          "Saipem tocca i massimi dal 2022 trainata dalla risalita del greggio e dal flusso di ordini infrastrutturali",
+          "Dati immatricolazioni auto: il costruttore cinese BYD raggiunge il quinto posto in Italia sfiorando il 5% di quota di mercato"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "ANSA Economia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti all'appuntamento con il nostro briefing mattutino dedicato ai mercati finanziari internazionali. È il primo dicembre duemilaventisei e apriamo questo mese analizzando le principali evidenze emerse dalle nostre fonti di riferimento: Il Sole Ventiquattrore Finanza ed Economia, le agenzie ANSA Economia e Mondo, Reuters Business, Bloomberg Markets, Financial Times, Morningstar, CNBC Top News, MarketWatch, la stampa specializzata su Oro e Materie Prime, Mercati Emergenti e Investing punto com Italia. La macro-evidenza della giornata è senza dubbio il poderoso rialzo delle materie prime energetiche unito a un nuovo balzo dei rendimenti obbligazionari sovrani. Il petrolio a New York ha registrato una fiammata del quattro virgola ottantasette per cento tornando a ottantasei virgola quarantuno dollari al barile, spinto dalle crescenti tensioni geopolitiche marittime nel Golfo Persico e dai timori sulle rotte di approvvigionamento. Parallelamente, i rendimenti dei titoli di Stato statunitensi sono tornati a salire, un movimento che molti osservatori leggono come la riprova della resilienza dell'economia americana, ma che al contempo riaccende i fari sul rischio di una rinnovata pressione inflazionistica. Passando al quadro macroeconomico e monetario, in Europa giungono notizie contrastanti: l'inflazione nell'Eurozona ha mostrato un rallentamento più marcato rispetto alle attese della vigilia, ma la Banca Centrale Europea ha fatto sapere che manterrà una condotta estremamente prudente, senza accelerazioni improvvise nel sentiero di discesa del costo del denaro. Sul fronte valutario, la combinazione tra rendimenti statunitensi tonici e prudenza monetaria sostiene il dollaro americano, lasciando il cambio euro dollaro sotto una pressione controllata ma costante. Dal punto di vista geopolitico, il clima resta teso: si moltiplicano gli incidenti navali tra Arabia Saudita e milizie Houthi, mentre in Europa l'operazione navale Atalanta ha effettuato il primo storico abbordaggio di una petroliera appartenente alla flotta ombra russa, stringendo il cerchio sulle forniture marittime non autorizzate. Per quanto riguarda l'azionario globale, i mercati dei Paesi sviluppati hanno inaugurato dicembre con un tono costruttivo. Wall Street ha chiuso in territorio positivo, mentre in Europa si è assistito a una decisa intonazione rialzista sostenuta proprio dal recupero dei titoli legati alle risorse di base. Nella rotazione settoriale spicca la straordinaria performance del comparto Energia, che ha trascinato i listini continentali. Il settore tecnologico e l'ecosistema dell'intelligenza artificiale hanno mostrato una buona tenuta complessiva: non sono mancati i momenti di cautela, legati all'audizione del vertice di Nvidia Jensen Huang a Washington per chiarire presunti legami con Pechino e alle difficoltà di OpenAI nel chiudere i propri round di finanziamento, ma l'appetito per i titoli di infrastruttura neocloud rimane decisamente elevato. In controtendenza appare invece il settore della Sanità e del farmaceutico, penalizzato dalle indiscrezioni relative a pesanti tagli alla spesa sanitaria pubblica negli Stati Uniti. Volgendo lo sguardo all'oro e alle materie prime, il metallo prezioso attraversa una fase di consolidamento: il dollaro solido e i tassi reali elevati fungono da freno di breve termine, sebbene gli acquisti strutturali restino imponenti, come testimoniano le trecentoventuno tonnellate accumulate dalle banche centrali mondiali nel terzo trimestre. In marcata discesa invece il gas europeo ad Amsterdam, che scende di oltre il tre per cento a ottantatré virgola dieci euro al megawattora. Sul fronte dei Mercati Emergenti, il quadro si presenta più cauto. Le borse del Medio Oriente risentono dei venti di crisi nello stretto di Bab el Mandeb, mentre la Cina ha introdotto nuove e rigide restrizioni sull'export di robot umanoidi avanzati, confermando la volontà di proteggere il proprio vantaggio strategico nella tecnologia fisica. Chiudiamo rapidamente con Piazza Affari, protagonista indiscussa della seduta europea. Il nostro listino ha guadagnato l'uno virgola tre per cento, riagganciando la quota simbolica dei cinquantamila punti. A dettare il ritmo è stato il balzo di Saipem e dell'intera filiera energetica, con il titolo che si è spinto sui massimi dal duemilaventidue. Sul versante dell'economia reale italiana, da segnalare la costante penetrazione dei marchi cinesi della mobilità elettrica, con BYD che ha ormai conquistato il quinto posto assoluto nel mercato automobilistico nazionale. Per oggi è tutto, vi auguro una buona giornata e una fruttuosa gestione dei vostri investimenti."
+  },
+  {
     "date": "2026-11-30",
     "date_label": "30/11/2026",
     "audio_path": "audio/2026-11-30.mp3",
