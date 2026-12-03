@@ -1,5 +1,128 @@
 [
   {
+    "date": "2026-12-03",
+    "date_label": "03/12/2026",
+    "audio_path": "audio/2026-12-03.mp3",
+    "day_headline": "I mercati festeggiano il recupero dell'intelligenza artificiale mentre l'oro arretra",
+    "market_sentiment": "Risk-On",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "Morningstar",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Mercati Emergenti",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "Tema del Giorno",
+        "headline": "Ritorno degli acquisti sull'intelligenza artificiale e rally azionario globale",
+        "key_takeaway": "Il ritorno di fiamma sul settore tech spinge i listini mondiali e sostiene i titoli legati all'intelligenza artificiale.",
+        "bullets": [
+          "I mercati azionari globali avanzano grazie al recupero del comparto tecnologico.",
+          "Le fusioni e acquisizioni globali puntano a chiudere l'anno a quota 5,4 trilioni di dollari.",
+          "Il dollaro si rafforza marginalmente sui principali scambi valutari."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "Macro, Tassi & Geopolitica",
+        "headline": "La Federal Reserve valuta strette aggiuntive mentre l'inflazione preoccupa",
+        "key_takeaway": "Le attese di tassi alti più a lungo incidono sul cambio euro dollaro e sulla pianificazione delle banche centrali.",
+        "bullets": [
+          "Citigroup stima un rialzo dei tassi da parte della Federal Reserve già a gennaio.",
+          "In Europa cresce il dibattito sulla necessità di un debito comune gestito da un Tesoro unificato.",
+          "Il prezzo del gas naturale sale ad Amsterdam oltre gli 86 euro al megawattora."
+        ],
+        "sources": [
+          "Reuters Business",
+          "ANSA Economia"
+        ]
+      },
+      {
+        "category": "Azionario Globale",
+        "headline": "Borse europee positive trascinate da Parigi e Londra ai massimi",
+        "key_takeaway": "I listini sviluppati beneficiano di una ripresa generalizzata degli scambi e di conti societari solidi.",
+        "bullets": [
+          "L'indice FTSE 100 di Londra chiude a un livello record storico.",
+          "Parigi guida i guadagni in Europa con un balzo dell'1,72 percento.",
+          "Francoforte sale dello 0,95 percento in una seduta favorevole al rischio."
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "Rotazione & Focus Settori",
+        "headline": "Le divergenze nei conti dei giganti software mettono alla prova i tech",
+        "key_takeaway": "La selettività premia i titoli con ricavi accelerati ma punisce i carichi di lavoro meno redditizi.",
+        "bullets": [
+          "Snowflake registra una forte crescita delle vendite malgrado un utile inferiore alle stime.",
+          "Salesforce frena a causa delle prospettive di rallentamento della crescita nel quarto trimestre.",
+          "Attenzione alta sui titoli di intelligenza artificiale per i controlli sulle esportazioni dalla Cina."
+        ],
+        "sources": [
+          "MarketWatch Top Stories",
+          "CNBC Top News"
+        ]
+      },
+      {
+        "category": "Oro & Materie Prime",
+        "headline": "Prezzi dell'oro in calo per la liquidità ma sostenuti dalle banche centrali",
+        "key_takeaway": "La fluttuazione dell'oro riflette la volatilità di breve ma resta ancorata agli acquisti istituzionali.",
+        "bullets": [
+          "L'oro registra flessioni per la contrazione temporanea della liquidità di mercato.",
+          "Gli acquisti costanti delle banche centrali continuano a fare da pavimento solido alle quotazioni.",
+          "I lingotti restano un bene rifugio chiave contro la svalutazione monetaria globale."
+        ],
+        "sources": [
+          "Oro & Commodities",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "Mercati Emergenti",
+        "headline": "Cina e mercati emergenti nel mirino dei controlli tecnologici e dei dazi",
+        "key_takeaway": "I mercati asiatici navigano tra restrizioni sui robot umanoidi e la stabilità delle catene di fornitura.",
+        "bullets": [
+          "Pechino impone restrizioni sulle esportazioni di robot umanoidi e tecnologie avanzate.",
+          "L'Indonesia lavora per evitare il declassamento da parte di Morgan Stanley Capital International.",
+          "La Banca Centrale dell'India si prepara a un nuovo rialzo dei tassi d'interesse."
+        ],
+        "sources": [
+          "CNBC Top News",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "Focus Italia",
+        "headline": "Piazza Affari chiude in rialzo con Unicredit e Campari in evidenza",
+        "key_takeaway": "Il mercato azionario italiano brilla mentre lo spread BTP Bund scende ai minimi recenti.",
+        "bullets": [
+          "L'indice Ftse Mib di Milano guadagna lo 0,98 percento a quota 50.428 punti.",
+          "Lo spread tra BTP e Bund scende a 98 punti base con un rendimento del decennale al 4,29 percento.",
+          "Stellantis e StM chiudono la seduta in territorio negativo appesantite dalle immatricolazioni."
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Il Sole 24 Ore - Finanza"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al nostro consueto briefing finanziario mattutino. Per la puntata di oggi abbiamo esaminato le analisi e le notizie pubblicate da Il Sole 24 Ore Finanza, Il Sole 24 Ore Economia, ANSA Economia, ANSA Mondo e Geopolitica, Reuters Business, Bloomberg Markets, Financial Times, Morningstar, CNBC Top News, MarketWatch Top Stories, Oro e Commodities, Mercati Emergenti e Investing.com Italia. La macro evidenza che domina la seduta odierna vede un deciso ritorno degli acquisti sul comparto dell'intelligenza artificiale e sul settore tecnologico globale, guidando un clima di generale propensione al rischio sui mercati finanziari internazionali. Passando al quadro macroeconomico, dei tassi e della geopolitica, Citigroup ha inserito nelle sue stime un possibile rialzo dei tassi da parte della Federal Reserve già nel mese di gennaio a causa di dati macroeconomici persistenti. In Europa, continuano le discussioni sulla necessità di emettere debito comune attraverso un Tesoro centralizzato per sostenere i grandi investimenti comunitari, mentre sul fronte energetico il prezzo del gas naturale ad Amsterdam registra un rialzo superando gli ottantasei euro al megawattora. Per quanto riguarda l'azionario globale e la rotazione dei settori, le borse sviluppate hanno archiviato una seduta molto positiva: Londra con il FTSE centinaia ha chiuso a un livello record storico, Parigi ha guidato i listini europei con un guadagno dell'uno virgola settantadue percento e Francoforte è salita dello zero virgola novantacinque percento. Tra i singoli titoli, Snowflake ha accelerato la crescita dei ricavi superando le attese nonostante la pressione sui margini dovuta ai carichi di intelligenza artificiale, mentre Salesforce ha registrato vendite in calo a causa di previsioni prudenti per il quarto trimestre. Spostandoci sulle materie prime e sui mercati emergenti, l'oro ha registrato una correzione temporanea legata a una contrazione della liquidità di mercato, sebbene la domanda strutturale da parte delle banche centrali continui a rappresentare un solido supporto di lungo periodo. Sul fronte asiatico, la Cina ha introdotto nuove restrizioni sulle esportazioni di robot umanoidi e tecnologie avanzate, mentre l'Indonesia si muove per rassicurare gli investitori internazionali e la Banca Centrale dell'India si appresta a un nuovo inasprimento del costo del denaro per frenare le pressioni sui prezzi. In chiusura focalizziamoci sull'Italia: Piazza Affari ha archiviato la seduta in rialzo dello zero virgola novantotto percento a quota cinquantamilaquattrocentoventotto punti, spinta dai rialzi di Unicredit e Campari, mentre le vendite hanno penalizzato Stellantis e StM. Da segnalare inoltre il calo dello spread tra BTP e Bund tedesco sceso a novantotto punti base, con il rendimento del decennale italiano che si attesta al quattro virgola ventinove percento. Grazie per l'ascolto e l'appuntamento a domani."
+  },
+  {
     "date": "2026-12-01",
     "date_label": "01/12/2026",
     "audio_path": "audio/2026-12-01.mp3",
