@@ -1,5 +1,136 @@
 [
   {
+    "date": "2026-12-04",
+    "date_label": "04/12/2026",
+    "audio_path": "audio/2026-12-04.mp3",
+    "day_headline": "OpenAI frena il tech e l'oro vola come rifugio",
+    "market_sentiment": "Risk-Off",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "Morningstar",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Mercati Emergenti",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "1. Tema del Giorno",
+        "headline": "OpenAI frena l'entusiasmo sull'intelligenza artificiale e scuote i mercati azionari",
+        "key_takeaway": "I dubbi sulla sostenibilità dei ricavi AI aumentano la volatilità sul portafoglio azionario globale.",
+        "bullets": [
+          "OpenAI manca i target di ricavo interni scatenando vendite sui titoli tecnologici",
+          "Circa quattro dollari su dieci del listino S e P 500 dipendono dal comparto AI",
+          "Il fondatore di Nvidia under fire al Senato USA su temi di sicurezza e governance"
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "MarketWatch Top Stories",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "2. Macro, Tassi & Geopolitica",
+        "headline": "Dollaro ai massimi e tensioni geopolitiche guidano il quadro macroeconomico globale",
+        "key_takeaway": "La forza del biglietto verde e i rischi geopolitici impongono cautela sul cambio euro dollaro.",
+        "bullets": [
+          "Dollaro americano ai massimi da venti mesi mentre le valute asiatiche cedono terreno",
+          "UBS segnala la fine imminente del ciclo di rialzo dei tassi da parte delle banche centrali",
+          "Esplosioni al porto russo di Temryuk e sviluppi politici in Venezuela e Messico"
+        ],
+        "sources": [
+          "Investing.com Italia",
+          "Bloomberg Markets",
+          "ANSA Mondo & Geopolitica"
+        ]
+      },
+      {
+        "category": "3. Azionario Globale",
+        "headline": "Listini americani ed europei in flessione dopo i dubbi sul comparto tecnologia",
+        "key_takeaway": "Mantenere una disciplina di lungo termine nel portafoglio azionario azzerando il rumore di breve.",
+        "bullets": [
+          "Futures sugli indici azionari statunitensi e borse europee in netto ribasso",
+          "Forte correzione sulle criptovalute con Bitcoin in sofferenza per timori di crittografia",
+          "Inclusione lampo di Anthropic nel Nasdaq cento a fronte di una spiccata volatilità"
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Financial Times",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "4. Rotazione & Focus Settori",
+        "headline": "Forte rotazione difensiva con pressione su tecnologia e banche sotto cyber alert",
+        "key_takeaway": "Favorire una diversificazione settoriale verso comparti difensivi e infrastrutturali di qualità.",
+        "bullets": [
+          "Tecnologia e intelligenza artificiale in sensibile affanno su prese di profitto",
+          "Autorità finanziarie e banche lanciano l'allarme sulla crescita dei rischi cibernetici",
+          "Il settore energetico risente della debolezza del greggio mentre tengono i difensivi"
+        ],
+        "sources": [
+          "MarketWatch Top Stories",
+          "Reuters Business",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "5. Oro & Materie Prime",
+        "headline": "L'oro balza verso i massimi con flussi in uscita dal comparto crypto",
+        "key_takeaway": "L'oro conferma il suo ruolo essenziale di bene rifugio a protezione del portafoglio.",
+        "bullets": [
+          "Prezzo dell'oro in rialzo di quasi il tre per cento toccando i massimi da due settimane",
+          "Flussi di capitale avverso al rischio in forte afflusso sul metallo giallo",
+          "Quotazioni del greggio Brent in calo per prospettive di offerta abbondante"
+        ],
+        "sources": [
+          "CNBC Top News",
+          "Reuters Business",
+          "Oro & Commodities",
+          "Morningstar"
+        ]
+      },
+      {
+        "category": "6. Mercati Emergenti",
+        "headline": "Banca d'India sorprende sui tassi mentre Amundi valuta la Cina",
+        "key_takeaway": "Mantenere una selezione rigorosa sull'azionario emergente preferendo la qualità fondamentale.",
+        "bullets": [
+          "La Reserve Bank of India alza i tassi a sorpresa di cinquanta punti base",
+          "Amundi si dichiara rialzista sull'economia cinese ma cauta sui titoli azionari",
+          "Messico ottimista sugli accordi commerciali con gli Stati Uniti dopo le intese sul caffè"
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Reuters Business",
+          "ANSA Mondo & Geopolitica"
+        ]
+      },
+      {
+        "category": "7. Focus Italia",
+        "headline": "UniCredit incalza Commerzbank mentre avanzano le infrastrutture e le rinnovabili",
+        "key_takeaway": "Piazza Affari beneficia del dinamismo del settore bancario e degli investimenti green.",
+        "bullets": [
+          "UniCredit chiede la revoca della fiducia al consiglio di Commerzbank per il quattro febbraio",
+          "Gruppo Ferrovie dello Stato sigla un finanziamento green da un miliardo con Intesa Sanpaolo",
+          "Nasce il fondo Meridius con un budget di ottanta milioni per le rinnovabili in Italia"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Il Sole 24 Ore - Economia",
+          "ANSA Economia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al nostro briefing finanziario mattutino del quattro dicembre duemilaseisei. Oggi abbiamo analizzato per voi le ultime notizie da Il Sole ventiquattro Ore Finanza, Il Sole ventiquattro Ore Economia, ANSA Economia, ANSA Mondo e Geopolitica, Reuters Business, Bloomberg Markets, Financial Times, Morningstar, CNBC Top News, MarketWatch Top Stories, Oro e Commodities, Mercati Emergenti e Investing punto com Italia. La macro evidenza che domina la seduta riguarda la forte frenata del comparto tecnologico e dell intelligenza artificiale. I timori su OpenAI, che avrebbe mancato i propri obiettivi interni di ricavo, hanno riacceso i dubbi sulla sostenibilità economica degli ingenti investimenti nel settore. Considerato che circa quattro dollari su dieci dell indice S and P cinquecento dipendono direttamente dal megatrend dell intelligenza artificiale, le borse hanno registrato una brusca correzione. Passando al quadro macroeconomico, tassi e geopolitica, assistiamo a un dollaro americano che si attesta sui massimi da venti mesi spingendo al ribasso le valute asiatiche. Nel contempo gli analisti di UBS evidenziano come il ciclo di rialzo dei tassi d interesse globale sia ormai giunto al termine, mentre sul fronte geopolitico si registrano esplosioni nel porto russo di Temryuk e importanti sviluppi politici in Venezuela e Messico. Sul fronte dell azionario globale e dei settori, i listini statunitensi ed europei mostrano un impostazione difensiva. Il comparto tecnologico soffre la debolezza dei giganti dei chip come Nvidia, finiti sotto i riflettori del Senato americano, mentre le autorità finanziarie lanciano l allarme sulla crescita dei rischi informatici per gli istituti bancari. Per quanto riguarda oro e mercati emergenti, si assiste a un poderoso rally del metallo giallo, salito di quasi il tre per cento e tornato ai massimi da due settimane, favorito anche dai deflussi dal mercato delle criptovalute e dalla ricerca di beni rifugio. Tra i paesi emergenti la Reserve Bank of India ha sorpreso i mercati con un aumento dei tassi di cinquanta punti base, mentre Amundi mantiene una visione positiva sull economia della Cina ma cauta sul suo azionario. Infine, uno sguardo rapido all Italia. Piazza Affari segue le vicende bancarie con UniCredit che ha richiesto la revoca della fiducia al consiglio di Commerzbank per l assemblea del quattro febbraio, mentre sul piano industriale ed energetico il Gruppo Ferrovie dello Stato ha siglato un finanziamento green da un miliardo di euro con Intesa Sanpaolo e nasce il fondo Meridius con ottanta milioni dedicati alle rinnovabili. Per oggi è tutto, vi auguro una buona giornata di investimenti."
+  },
+  {
     "date": "2026-12-03",
     "date_label": "03/12/2026",
     "audio_path": "audio/2026-12-03.mp3",
