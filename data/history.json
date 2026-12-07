@@ -1,5 +1,138 @@
 [
   {
+    "date": "2026-12-07",
+    "date_label": "07/12/2026",
+    "audio_path": "audio/2026-12-07.mp3",
+    "day_headline": "Pressione su Tech ed Euro sotto 1,09 prima della Fed",
+    "market_sentiment": "Cauto",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "Morningstar",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Mercati Emergenti",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "1. Tema del Giorno",
+        "headline": "Pressione sui giganti Tech e sull'IA prima delle decisioni della Fed",
+        "key_takeaway": "La volatilità nel settore tecnologico suggerisce di mantenere un approccio bilanciato e difensivo nel portafoglio azionario globale.",
+        "bullets": [
+          "Nvidia cede terreno a causa del rinvio della rendicontazione trimestrale 10-Q e dei dubbi sulla sostenibilità dei profitti legati all'IA.",
+          "Sfumata la fusione tra Tesla e SpaceX per disaccordi sulla valutazione complessiva dell'operazione.",
+          "Il Nasdaq registra una flessione dell'1,46% mentre lo S&P 500 cede lo 0,82% in apertura di settimana."
+        ],
+        "sources": [
+          "Financial Times",
+          "Bloomberg Markets",
+          "Reuters Business",
+          "Il Sole 24 Ore - Finanza"
+        ]
+      },
+      {
+        "category": "2. Macro, Tassi & Geopolitica",
+        "headline": "Banche centrali al centro della scena con euro sotto 1,09 dollari",
+        "key_takeaway": "L'aspettativa di tassi elevati più a lungo sostiene il biglietto verde e penalizza i titoli tecnologici a maggior durata.",
+        "bullets": [
+          "Il cambio Euro Dollaro si mantiene debole sotto quota 1,09 in attesa dei verbali della Federal Reserve.",
+          "De Cos di Banca Centrale Europea ribadisce la necessità di un approccio rigoroso e graduale contro l'inflazione persistente.",
+          "I rendimenti obbligazionari globali mostrano un progressivo irrigidimento delle condizioni finanziarie."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Investing.com Italia",
+          "MarketWatch Top Stories",
+          "Il Sole 24 Ore - Finanza"
+        ]
+      },
+      {
+        "category": "3. Azionario Globale",
+        "headline": "Seduta contrastata sui listini sviluppati con sbandata del comparto tecnologico",
+        "key_takeaway": "La divergenza tra settori tradizionali e tecnologici impone una corretta diversificazione geografica e di stile nel comparto azionario core.",
+        "bullets": [
+          "Wall Street apre in territorio negativo condotta al ribasso dai titoli dei semiconduttori come Micron.",
+          "Le borse europee chiudono contrastate con l'attenzione concentrata sui dati dell'industria automobilistica.",
+          "Il Dow Jones resiste in territorio positivo con un modesto rialzo dello 0,10% grazie ai titoli value."
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Bloomberg Markets",
+          "MarketWatch Top Stories",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "4. Rotazione & Focus Settori",
+        "headline": "Riorganizzazione nell'Auto e pressione sul Tech mentre l'Aerospaziale corre",
+        "key_takeaway": "Sovrappesare i settori industriali resilienti e mantenere prudenza sulle valutazioni dell'hardware IA e dell'automotive.",
+        "bullets": [
+          "Mercedes sigla un accordo per 7 miliardi di euro di investimenti a fronte di un aumento dell'orario di lavoro a parità di salario.",
+          "Stellantis riduce i turni nello stabilimento di Mirafiori con il mancato rinnovo per 330 lavoratori interinali.",
+          "Amazon sostiene Blue Origin con un round da 10 miliardi di dollari portando la valutazione a 140 miliardi."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Il Sole 24 Ore - Economia",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "5. Oro & Materie Prime",
+        "headline": "L'oro ripiega dai massimi mentre cresce l'interesse degli acquisti istituzionali",
+        "key_takeaway": "La funzione dell'oro come bene rifugio e protezione da rischi sistemici resta confermata a beneficio della stabilità del portafoglio.",
+        "bullets": [
+          "Il prezzo dell'oro arretra dopo tre sedute in rialzo in vista delle decisioni sui tassi di interesse statunitensi.",
+          "Banche centrali e investitori privati incrementano l'accumulo di oro fisico a causa dei crescenti rischi informatici sulle banche.",
+          "Futures sul gas naturale in calo negli Stati Uniti a causa di previsioni meteorologiche particolarmente miti."
+        ],
+        "sources": [
+          "Oro & Commodities",
+          "Reuters Business",
+          "Investing.com Italia"
+        ]
+      },
+      {
+        "category": "6. Mercati Emergenti",
+        "headline": "Sfida generazionale per le imprese cinesi e rivalità tecnologica globale",
+        "key_takeaway": "Mantenere l'esposizione sui mercati emergenti focalizzandosi su aziende con forte posizionamento nei consumi interni e nella tecnologia.",
+        "bullets": [
+          "Passaggio generazionale da oltre 3 mila miliardi di dollari per la prima generazione di imprenditori cinesi.",
+          "La rivalità tra Washington e Pechino ostacola l'accordo globale sulla regolamentazione dell'intelligenza artificiale.",
+          "Gli investitori istituzionali continuano a incrementare le allocazioni strategiche sui mercati emergenti e di frontiera."
+        ],
+        "sources": [
+          "CNBC Top News",
+          "Financial Times",
+          "Mercati Emergenti"
+        ]
+      },
+      {
+        "category": "7. Focus Italia",
+        "headline": "Piazza Affari cauta e l'industria italiana chiede modifiche all'ETS europeo",
+        "key_takeaway": "La stabilità del comparto obbligazionario italiano offre rendimenti cedolari solidi mentre l'industria affronta la transizione energetica.",
+        "bullets": [
+          "Confindustria firma una lettera con i partner europei per chiedere modifiche al sistema di scambio delle quote di emissione ETS.",
+          "Piazza Affari chiude la seduta attorno alla parità appesantita dalle debolezze dei settori tecnologico e automobilistico.",
+          "I dati Inail evidenziano un incremento del 3,2 per cento delle denunce di infortunio mortale nei primi dieci mesi."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Economia",
+          "ANSA Economia",
+          "Investing.com Italia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al briefing finanziario di oggi, lunedì sette dicembre duemilaventisei. Raccogliamo e analizziamo per voi i dati forniti da Il Sole Ventiquattr'Ore Finanza, Il Sole Ventiquattr'Ore Economia, ANSA Economia, ANSA Mondo e Geopolitica, Reuters Business, Bloomberg Markets, Financial Times, Morningstar, CNBC Top News, MarketWatch Top Stories, Oro e Commodities, Mercati Emergenti e Investing punto com Italia. La macro evidenza che domina la giornata è il forte clima di cautela sui mercati globali, innescato dai dubbi sulla sostenibilità delle valutazioni dell'intelligenza artificiale e dalla pressione che sta colpendo i grandi colossi tecnologici. A questo si aggiunge l'attesa per le prossime mosse delle banche centrali. Sul fronte macroeconomico, della geopolitica e dei tassi d'interesse, la Federal Reserve si appresta a comunicare la propria decisione, mentre le condizioni finanziarie mondiali continuano a mostrare segni di irrigidimento. Il cambio euro dollaro resta sotto quota uno virgola zero nove, appesantito da un biglietto verde forte. Nel frattempo, Pablo Hernandez De Cos della Banca Centrale Europea ha ribadito la necessità di mantenere un approccio rigoroso e graduale contro un'inflazione ancora persistente. Passando all'analisi del portafoglio azionario globale, i listini dei mercati sviluppati hanno aperto la settimana in tono minore. Wall Street vede l'indice Esse e Pi cinquecento cedere lo zero virgola ottantadue per cento e il Nasdaq perdere uno virgola quarantasei per cento, appesantiti da titoli come Nvidia, condizionata dal rinvio del bilancio trimestrale, e Micron. Sfumata inoltre la tanto discussa fusione tra Tesla e SpaceX per mancanza di intesa sulla valutazione. Resiste in territorio positivo il Dow Jones con un aumento dello zero virgola dieci per cento. Nel comparto dei settori si osserva una rotazione verso i titoli industriali e difensivi. Mercedes ha trovato un accordo con i sindacati per sette miliardi di euro di investimenti a fronte di un aumento dell'orario di lavoro senza incrementi salariali, mentre Stellantis ha annunciato il taglio di un turno a Mirafiori. Sul fronte aerospaziale si segnala il nuovo round di finanziamento da dieci miliardi di dollari per Blue Origin, sostenuta da Amazon. Per quanto riguarda le materie prime, l'oro evidenzia un leggero arretramento dopo tre sedute di rialzi consecutivi, assestandosi in attesa dei verbali della Federal Reserve, ma resta sostenuto dagli acquisti strategici delle banche centrali e dalla richiesta di bene rifugio fisico. Spostandoci sui mercati emergenti, la Cina è alle prese con una transizione generazionale storica da ben tre mila miliardi di dollari per le sue imprese private, in un contesto reso complesso dalla costante rivalità con gli Stati Uniti sulla tecnologia e l'intelligenza artificiale. Concludiamo con il focus dedicato all'Italia. Piazza Affari chiude una seduta senza grandi scossoni, riflettendo la cautela continentale. Confindustria, insieme ai partner industriali tedesco e francese, ha inviato una lettera alla Commissione Europea per chiedere una revisione della riforma del sistema di quote di emissione al fine di salvaguardare la competitività manifatturiera. I rendimenti dei titoli di stato italiani si mantengono stabili, confermando una buona tenuta per la parte obbligazionaria. Per oggi è tutto, vi auguro una buona giornata e un eccellente proseguimento di lavoro."
+  },
+  {
     "date": "2026-12-04",
     "date_label": "04/12/2026",
     "audio_path": "audio/2026-12-04.mp3",
