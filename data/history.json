@@ -1,5 +1,130 @@
 [
   {
+    "date": "2026-12-08",
+    "date_label": "08/12/2026",
+    "audio_path": "audio/2026-12-08.mp3",
+    "day_headline": "Tensioni a Hormuz e rally bancario spingono le Borse europee",
+    "market_sentiment": "Cauto",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Bloomberg Markets",
+      "Financial Times",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "1. Tema del Giorno",
+        "headline": "Tensioni a Hormuz spingono l'energia e guidano i listini europei",
+        "key_takeaway": "L'aumento dei rischi geopolitici nello stretto di Hormuz riaccende la pressione sui prezzi energetici ma sostiene l'azionario europeo.",
+        "bullets": [
+          "Il prezzo del gas naturale in Europa sale a 79 euro per megawattora per timori sulle forniture nello stretto di Hormuz.",
+          "Il petrolio Brent sfiora i 91 dollari al barile mentre il WTI si attesta a 82,5 dollari.",
+          "I listini continentali chiudono in territorio positivo sostenuti dai settori energetico e bancario."
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Il Sole 24 Ore - Finanza"
+        ]
+      },
+      {
+        "category": "2. Macro, Tassi & Geopolitica",
+        "headline": "Attesa per la Federal Reserve e svolta politica in Germania",
+        "key_takeaway": "L'attenzione degli investitori resta concentrata sulle imminenti decisioni della Federal Reserve con l'euro debole sotto quota 1,09.",
+        "bullets": [
+          "Mercati in attesa dei dati sull'inflazione statunitense e delle prossime mosse di politica monetaria della Federal Reserve.",
+          "Il cambio euro dollaro rimane debole e si scambia sotto la soglia di 1,09.",
+          "Svolta politica in Germania con l'elezione del primo presidente regionale dell'ultradestra in Sassonia-Anhalt."
+        ],
+        "sources": [
+          "CNBC Top News",
+          "Financial Times",
+          "ANSA Economia",
+          "ANSA Mondo & Geopolitica"
+        ]
+      },
+      {
+        "category": "3. Azionario Globale",
+        "headline": "Wall Street cauta e recupero del comparto tecnologico in Europa",
+        "key_takeaway": "I mercati sviluppati mantengono l'intonazione positiva grazie al rimbalzo dei semiconduttori e alla resilienza dei listini europei.",
+        "bullets": [
+          "Wall Street muove in lieve rialzo mentre gli investitori valutano le prospettive sui tassi e le stime di chiusura d'anno.",
+          "Rimbalzo dei titoli tecnologici a livello globale guidato dalla ripresa di Nvidia.",
+          "Le Borse dell'area euro registrano progressi diffusi con Milano guidatrice del listino europeo."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "ANSA Economia",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "4. Rotazione & Focus Settori",
+        "headline": "Banche ed energia in evidenza mentre soffre l'automotive",
+        "key_takeaway": "La rotazione favorisce finanziari ed energetici, mentre il settore auto sconta incertezze e il lusso punta sul quarto trimestre.",
+        "bullets": [
+          "I titoli bancari trascinano i mercati europei grazie ai margini elevati e al sostegno del credito.",
+          "Il comparto automotive registra debolezza con Stellantis sotto pressione a Piazza Affari.",
+          "Bain and Company stima per il lusso una crescita a una cifra nel quarto trimestre del 2026."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Il Sole 24 Ore - Economia",
+          "ANSA Economia"
+        ]
+      },
+      {
+        "category": "5. Oro & Materie Prime",
+        "headline": "Rialzi per gas e petrolio mentre l'oro si stabilizza",
+        "key_takeaway": "L'escalation geopolitica mantiene elevati i prezzi delle materie prime energetiche confermando l'utilita dei beni rifugio.",
+        "bullets": [
+          "Prezzi del petrolio Brent a 91 dollari e del gas naturale a 79 euro per megawattora su tensioni geopolitiche.",
+          "L'oro mantiene la sua funzione di copertura in un contesto di tassi reali incerti e tensioni internazionali.",
+          "Gold Fields ritira l'offerta da miliardi di dollari su Northern Star Resources dopo il rifiuto del gruppo australiano."
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Bloomberg Markets",
+          "Investing.com Italia"
+        ]
+      },
+      {
+        "category": "6. Mercati Emergenti",
+        "headline": "Il Brasile emette debito in yuan e avanzano i colloqui USA e India",
+        "key_takeaway": "La diversificazione valutaria in America Latina e i negoziati commerciali in Asia rafforzano lo scenario degli emergenti.",
+        "bullets": [
+          "Il Brasile lancia la sua prima emissione di titoli di Stato in yuan per 700 milioni di euro equivalenti su tre e cinque anni.",
+          "Stati Uniti e India accelerano per concludere un importante accordo commerciale bilaterale nei prossimi giorni.",
+          "Il dollaro forte continua a rappresentare un elemento chiave per la gestione del rischio sul debito emergente."
+        ],
+        "sources": [
+          "ANSA Mondo & Geopolitica",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "7. Focus Italia",
+        "headline": "Piazza Affari la migliore in Europa con il rialzo dell'uno per cento",
+        "key_takeaway": "Milano guida i listini europei grazie alla forza del comparto bancario e all'interesse sul settore dell'energia.",
+        "bullets": [
+          "L'indice FTSE MIB sale dell'uno per cento posizionandosi al vertice tra i listini europei.",
+          "Rally dei titoli bancari e petroliferi italiani mentre lo spread BTP Bund resta stabile.",
+          "Nel lusso italiano cresce l'interesse dei consumatori per prodotti di alta nicchia in vista degli acquisti natalizi."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Il Sole 24 Ore - Economia",
+          "ANSA Economia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al briefing finanziario di oggi martedi otto dicembre duemilaventisei. Per la panoramica di questa mattina abbiamo analizzato le principali testate internazionali ed europee, tra cui Il Sole ventiquattrore Finanza, Il Sole ventiquattrore Economia, ANSA Economia, ANSA Mondo e Geopolitica, Bloomberg Markets, Financial Times, CNBC Top News, MarketWatch Top Stories e Investing punto com Italia. La macro evidenza che domina la giornata riguarda il riaccendersi delle tensioni nello stretto di Hormuz. Questa situazione ha provocato un'immediata fiammata sui prezzi delle materie prime energetiche, con il gas naturale europeo che si attesta attorno ai settantanove euro per megawattora e il petrolio Brent che punta verso i novantuno dollari al barile. Questo scenario energetico sta guidando l'orientamento delle borse e imponendo prudenza agli operatori. Passando al quadro macroeconomico, la geopolitica e i tassi di interesse restano al centro del dibattito. Gli investitori attendono le prossime decisioni di politica monetaria della Banca Centrale statunitense, la Federal Reserve, in concomitanza con i dati sull'inflazione americana. Sul fronte valutario il cambio euro dollaro prosegue in una fase di relativa debolezza, scambiando stabilmente sotto la soglia di uno virgola zero nove. In Europa si registra inoltre una svolta politica di rilievo in Germania, dove per la prima volta dal dopoguerra l'ultradestra ottiene la presidenza di uno stato regionale, precisamente in Sassonia Anhalt, un fattore da monitorare per la stabilita politica del Paese. Nel portafoglio azionario globale i listini dei Paesi sviluppati mostrano una sostanziale tenuta. Wall Street si muove in cauto rialzo mentre le borse europee allungano il passo sostenute dal comparto tecnologico, che ritrova slancio grazie al rimbalzo del colosso dei semiconduttori Nvidia. Analizzando la rotazione settoriale, emergono chiaramente le banche e l'energia come traini principali della seduta europea. Al contrario, il settore automotive incontra difficoltà, come evidenziato dalle vendite su Stellantis a causa dei dubbi sulla domanda. Per i consumi discretionary e il lusso, Bain and Company prevede per il quarto trimestre una crescita moderata a una cifra, sostenuta dagli acquisti natalizi. Per quanto riguarda l'oro e le materie prime, il metallo prezioso si mantiene solido svolgendo la sua funzione di copertura contro i rischi geopolitici e l'incertezza sui tassi reali. Sui mercati emergenti spicca una mossa strategica del Brasile, che ha annunciato la sua prima emissione di titoli di Stato denominati in yuan per una somma equivalente a settecento milioni di euro, puntando ad ampliare la platea degli investitori. Contestualmente, Stati Uniti e India puntano a concludere in pochi giorni i colloqui bilaterali sulle intese commerciali. Chiudiamo con il focus dedicato all'Italia. Piazza Affari e la migliore borsa europea della seduta, con un rialzo dell'uno per cento per l'indice FTSE MIB. La performance e stata guidata dal vigoroso acquisto sugli istituti di credito e sui titoli petroliferi, mentre lo spread tra BTP e Bund resta sotto controllo. Grazie per l'ascolto e buon proseguimento di giornata con i vostri investimenti."
+  },
+  {
     "date": "2026-12-07",
     "date_label": "07/12/2026",
     "audio_path": "audio/2026-12-07.mp3",
