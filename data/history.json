@@ -1,5 +1,131 @@
 [
   {
+    "date": "2026-12-10",
+    "date_label": "10/12/2026",
+    "audio_path": "audio/2026-12-10.mp3",
+    "day_headline": "Borse in calo per Fed e inflazione USA, crollo dell'oro e scossoni sul Tech",
+    "market_sentiment": "Risk-Off",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "Tema del Giorno",
+        "headline": "I mercati globali tremano sotto il peso di una Fed hawkish e dell'inflazione USA",
+        "key_takeaway": "La combinazione di tassi alti e persistenza dell'inflazione al 3,7% innesca un generale clima di avversione al rischio sui mercati globali.",
+        "bullets": [
+          "L'inflazione USA a novembre si attesta al 3,7% confermando le attese ma restando sopra il target",
+          "La Federal Reserve adotta toni aggressivi e alza il costo del denaro",
+          "Forte rafforzamento del dollaro su tutte le principali valute"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Financial Times",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "Macro, Tassi & Geopolitica",
+        "headline": "Stretta monetaria e costi energetici legati alla crisi in Medio Oriente",
+        "key_takeaway": "Il rialzo dei tassi e le tensioni geopolitiche pesano sul potere d'acquisto e complicano il quadro macroeconomico globale.",
+        "bullets": [
+          "La guerra in Iran pesa economicamente sulle famiglie americane con stime di rincari significativi",
+          "Il cambio EUR/USD risente della forte pressione al rialzo del dollaro",
+          "In Europa si discute di una maggiore integrazione per la difesa comune"
+        ],
+        "sources": [
+          "MarketWatch Top Stories",
+          "Financial Times",
+          "ANSA Mondo & Geopolitica"
+        ]
+      },
+      {
+        "category": "Azionario Globale",
+        "headline": "Wall Street e i listini sviluppati cedono terreno tra dubbi sull'IA e calo dei bancari",
+        "key_takeaway": "I listini azionari mondiali registrano pesanti ribassi, con i titoli bancari statunitensi vicini a un mercato orso.",
+        "bullets": [
+          "I futures USA e le borse europee registrano cali marcati dopo le decisioni della Federal Reserve",
+          "Le grandi banche statunitensi scivolano verso la soglia del bear market",
+          "Preoccupazioni diffuse sulla tenuta delle valutazioni azionarie globali"
+        ],
+        "sources": [
+          "Reuters Business",
+          "Bloomberg Markets",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "Rotazione & Focus Settori",
+        "headline": "Il settore Tech e l'Intelligenza Artificiale subiscono un brusco freno",
+        "key_takeaway": "Gli investitori riducono l'esposizione al comparto tecnologico e all'IA dopo i recenti eccessi di valutazione.",
+        "bullets": [
+          "Caterpillar crolla dopo lo stop a un progetto di data center per l'IA in Virginia",
+          "Nvidia azzera temporaneamente parte dei recenti guadagni record",
+          "Il settore finanziario e del lusso registrano forti vendite in Europa"
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Il Sole 24 Ore - Finanza",
+          "CNBC Top News"
+        ]
+      },
+      {
+        "category": "Oro & Materie Prime",
+        "headline": "Pesante scivolone per l'oro e i metalli preziosi penalizzati dai tassi reali",
+        "key_takeaway": "Il metallo giallo subisce la correzione intraday più forte da oltre due settimane a causa della svolta restrittiva della Fed.",
+        "bullets": [
+          "I prezzi dell'oro registrano una flessione vicina all'1,7%",
+          "Anche l'argento e le principali materie prime soffrono il dollaro forte",
+          "Il World Gold Council evidenzia comunque il ruolo strutturale di banche centrali e macro nel lungo termine"
+        ],
+        "sources": [
+          "Reuters Business",
+          "Oro & Commodities",
+          "CNBC Top News"
+        ]
+      },
+      {
+        "category": "Mercati Emergenti",
+        "headline": "Mercati asiatici sotto pressione per il terzo mese consecutivo di deflussi esteri",
+        "key_takeaway": "Gli investitori internazionali continuano a disinvestire dall'Asia a causa del contesto macro globale e della revisione delle scommesse sull'IA.",
+        "bullets": [
+          "Terzo mese consecutivo di deflussi di capitali stranieri dall'azionario asiatico",
+          "I modelli di intelligenza artificiale cinesi faticano a competere sui massimi livelli di performance globale",
+          "La forza del dollaro penalizza le prospettive di breve dei paesi emergenti"
+        ],
+        "sources": [
+          "Reuters Business",
+          "CNBC Top News"
+        ]
+      },
+      {
+        "category": "Focus Italia",
+        "headline": "Piazza Affari in calo guidata da banche e lusso, Ryanair punta forte sul mercato italiano",
+        "key_takeaway": "Il listino milanese sconta il clima internazionale negativo, mentre emergono segnali di vivacità industriale e turistica.",
+        "bullets": [
+          "L'indice di Milano chiude in calo dell'1,3% penalizzato dai finanziari e dal comparto del lusso",
+          "Ryanair conferma grandi investimenti puntando a quota cento milioni di passeggeri in Italia",
+          "Leonardo aumenta la quota in Avio al ventinove virgola nove percento"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "ANSA Economia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al nostro consueto briefing finanziario mattutino. Per la puntata di oggi, dieci dicembre duemilaseventisei, abbiamo analizzato e incrociato le notizie tratte da Il Sole ventiquattro Ore Finanza ed Economia, ANSA Economia, Mondo e Geopolitica, Reuters Business, Bloomberg Markets, Financial Times, CNBC Top News, MarketWatch Top Stories, Oro e Commodities e Investing.com Italia. Apriamo la nostra analisi con la macro evidenza che oggi domina incontrastata le sale operative di tutto il mondo. I mercati globali affrontano una seduta all'insegna della forte avversione al rischio, schiacciati dalla combinazione tra la stretta aggressiva della Federal Reserve e i dati persistenti sull'inflazione americana. Entrando nel quadro macroeconomico e geopolitico, l'inflazione negli Stati Uniti si è attestata a novembre al tre virgola sette percento, confermando le attese ma rimanendo stabilmente sopra l'obiettivo della banca centrale. Questo scenario, unito ai costi economici generati dalla crisi in Medio Oriente e dal conflitto in Iran, continua a pesare sul potere d'acquisto dei consumatori e a sostenere la corsa del dollaro, che si rafforza nettamente su tutte le principali valute, compreso il cambio euro dollaro. Sul fronte dell'azionario globale, Wall Street e le principali piazze europee registrano correzioni marcate. Le grandi banche statunitensi si muovono pericolosamente verso la soglia del mercato orso, spaventate dalla prospettiva di condizioni finanziarie più restrittive e dall'incurvarsi della curva dei tassi. La rotazione settoriale vede protagonista in negativo il comparto tecnologico e l'intelligenza artificiale, che subiscono un brusco bagno di realtà. A pesare sul sentiment del settore sono stati il crollo di Caterpillar, dopo lo stop a un grande progetto di data center in Virginia, e la temporanea cancellazione dei recenti guadagni record da parte di Nvidia. Questa frenata si riflette anche sui mercati emergenti, in particolare in Asia, dove si registra il terzo mese consecutivo di deflussi di capitali esteri, mentre i modelli di intelligenza artificiale cinesi faticano a tenere il passo con i rivali americani. Per quanto riguarda le materie prime e i beni rifugio, l'oro subisce la correzione intraday più pesante da oltre due settimane, cedendo circa l'uno virgola sette percento sotto il peso dei tassi reali elevati e della forza del dollaro. Chiudiamo il nostro viaggio con il focus sull'Italia. Piazza Affari ha risentito pesantemente del clima internazionale negativo, registrando un calo dell'uno virgola tre percento guidato dalle vendite sui titoli bancari e sul lusso. Ciononostante, il tessuto industriale mostra segnali di vitalità, come confermato dai piani di espansione di Ryanair, che punta a servire cento milioni di passeggeri nel nostro paese, e dalle mosse strategiche di Leonardo che consolida la sua presenza in Avio. Vi ringrazio per l'ascolto e vi auguro una proficua giornata di investimenti."
+  },
+  {
     "date": "2026-12-08",
     "date_label": "08/12/2026",
     "audio_path": "audio/2026-12-08.mp3",
