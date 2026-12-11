@@ -1,5 +1,137 @@
 [
   {
+    "date": "2026-12-11",
+    "date_label": "11/12/2026",
+    "audio_path": "audio/2026-12-11.mp3",
+    "day_headline": "Petrolio in crollo e Fed falco agitano i listini globali",
+    "market_sentiment": "Misto",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Mercati Emergenti",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "Tema del Giorno",
+        "headline": "Crollo del greggio e timori Fed: contrasto tra energia e inflazione",
+        "key_takeaway": "Il calo dell'energia mitiga i prezzi al consumo ma la retorica restrittiva della Fed impone prudenza sulla duration obbligazionaria.",
+        "bullets": [
+          "Il greggio WTI affonda del 5,75% a 77,20 dollari al barile sui timori di rallentamento e aperture diplomatiche in Medio Oriente.",
+          "Membri Fed come Goolsbee e Waller segnalano inflazione persistente legata ai servizi e agli investimenti in intelligenza artificiale, ventilando nuovi rialzi.",
+          "I mercati oscillano tra il sollievo per i minori costi energetici e il rischio di tassi elevati più a lungo."
+        ],
+        "sources": [
+          "Financial Times",
+          "CNBC Top News",
+          "ANSA Economia",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "Macro, Tassi & Geopolitica",
+        "headline": "Banche centrali inflessibili, dollaro forte e spiragli di tregue geopolitiche",
+        "key_takeaway": "La forza del dollaro e i rendimenti elevati penalizzano la liquidità in euro, consigliando coperture valutarie mirate.",
+        "bullets": [
+          "Fed in assetto restrittivo con ipotesi di ulteriore stretta a inizio anno; BCE vicina alla fine dei tagli con margini ridotti.",
+          "Zelensky apre a un cessate il fuoco per le festività dopo contatti diplomatici statunitensi, allentando il premio al rischio bellico.",
+          "Il cambio euro dollaro resta depresso sotto la spinta del differenziale tassi favorevole al biglietto verde."
+        ],
+        "sources": [
+          "CNBC Top News",
+          "ANSA Mondo & Geopolitica",
+          "Reuters Business",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "Azionario Globale",
+        "headline": "Wall Street rimbalza con l'energia in calo, Europa appesantita dai tassi",
+        "key_takeaway": "Mantenere l'esposizione sui listini sviluppati privilegiando società a solida generazione di cassa e basso debito.",
+        "bullets": [
+          "I listini statunitensi recuperano terreno grazie al calo del greggio che riduce i timori sui margini industriali.",
+          "Le borse europee archiviano sedute negative, penalizzate dall'incertezza sulla politica monetaria americana e dai timori tecnologici.",
+          "Cresce la selettività tra titoli growth esposti a debiti crescenti e titoli value difensivi."
+        ],
+        "sources": [
+          "Financial Times",
+          "Reuters Business",
+          "Il Sole 24 Ore - Finanza"
+        ]
+      },
+      {
+        "category": "Rotazione & Focus Settori",
+        "headline": "Comparto Difesa in luce, crollano gli energetici e dubbi sull'indebitamento tech",
+        "key_takeaway": "Rotazione settoriale verso Difesa e Consumi difensivi riducendo l'esposizione diretta all'upstream petrolifero.",
+        "bullets": [
+          "Settore Difesa tra i pochi comparti positivi in Europa, limitando i ribassi degli indici generali.",
+          "Petroliferi in forte affanno a causa della correzione di quasi il 6% del barile di greggio.",
+          "Allarme nei mercati del credito per il crescente indebitamento delle aziende impegnate nell'infrastruttura di intelligenza artificiale."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Reuters Business",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "Oro & Materie Prime",
+        "headline": "Oro frenato dai tassi elevati ma protetto dagli acquisti sovrani",
+        "key_takeaway": "L'allocazione strategica in oro va mantenuta come copertura sistemica contro i rischi di debito e geopolitici.",
+        "bullets": [
+          "Il lingotto arretra temporaneamente a causa delle scommesse su tassi della Fed più alti e rendimenti reali sostenuti.",
+          "Forte supporto strutturale garantito dagli acquisti delle banche centrali e da investitori istituzionali come il fondo sovrano del Texas con 500 milioni di dollari.",
+          "Le materie prime industriali mostrano debolezza diffusa condizionate dal ribasso energetico."
+        ],
+        "sources": [
+          "Oro & Commodities",
+          "Financial Times",
+          "ANSA Economia"
+        ]
+      },
+      {
+        "category": "Mercati Emergenti",
+        "headline": "Pechino accelera sugli stimoli mentre l'India stringe accordi transatlantici",
+        "key_takeaway": "Mantenere un peso moderato sugli emergenti, premiando l'India rispetto a una Cina ancora in cerca di stabilità strutturale.",
+        "bullets": [
+          "La leadership cinese sollecita interventi rapidi per blindare crescita e listini domestici dalla concorrenza tecnologica.",
+          "DeepSeek valuta la quotazione puntando a duecentocinquanta miliardi, mentre i benchmark mostrano modelli americani ancora dominanti.",
+          "Il Primo Ministro indiano Modi avvia negoziati per intese commerciali e di difesa strategiche in Nord America."
+        ],
+        "sources": [
+          "Mercati Emergenti",
+          "Il Sole 24 Ore - Finanza",
+          "Bloomberg Markets",
+          "CNBC Top News"
+        ]
+      },
+      {
+        "category": "Focus Italia",
+        "headline": "Milano cede l'uno virgola tre per cento ma la Difesa contiene le perdite",
+        "key_takeaway": "Spread e BTP restano stabili; privilegiare titoli industriali esposti a investimenti infrastrutturali e difesa.",
+        "bullets": [
+          "Piazza Affari chiude in calo dell'uno virgola tre per cento, ammortizzando l'impatto grazie al comparto aerospazio e sicurezza.",
+          "Produzione industriale a ottobre in rialzo dello zero virgola due per cento congiunturale, ma ancora a meno uno virgola nove su anno.",
+          "Fermento nei trasporti e nelle infrastrutture con l'annuncio dello sbarco ad alta velocità francese da ottocento milioni di euro."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Il Sole 24 Ore - Economia",
+          "ANSA Economia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al nostro consueto briefing mattutino per gli investitori. Oggi è l'undici dicembre duemilaventisei e per la nostra rassegna strategica abbiamo analizzato le principali informazioni provenienti da Il Sole ventiquattr'ore Finanza, Il Sole ventiquattr'ore Economia, le agenzie Ansa Economia e Ansa Mondo, Reuters Business, Bloomberg Markets, Financial Times, Cnbc, MarketWatch, Investing punto com Italia e le rassegne specializzate su Oro, Materie Prime e Mercati Emergenti. La macroevidenza che guida la seduta odierna è la forte divergenza tra la caduta repentina dei prezzi petroliferi e il tono insolitamente severo della Federal Reserve. Il greggio a New York è precipitato di quasi il sei per cento a quota settantasette virgola venti dollari al barile, riflettendo le crescenti prospettive di allentamento delle tensioni in Medio Oriente. Se da un lato il crollo energetico regala sollievo alle aspettative di inflazione generale, dall'altro le dichiarazioni di esponenti di primo piano della banca centrale americana, come Goolsbee e Waller, hanno rimesso in guardia i mercati. L'inflazione nei servizi e i massicci investimenti infrastrutturali legati all'intelligenza artificiale rischiano infatti di mantenere la pressione sui prezzi, spingendo la Federal Reserve a valutare ulteriori strette sui tassi nei primi mesi del prossimo anno. Sul fronte geopolitico e macroeconomico globale si registrano aperture verso un possibile cessate il fuoco in Ucraina durante le festività natalizie, un fattore che allenta ulteriormente il premio al rischio sulle materie prime. Tuttavia, la prospettiva di tassi di interesse statunitensi alti per un periodo prolungato conferisce forza al dollaro, mantenendo sotto pressione il cambio euro dollaro e limitando lo spazio di manovra della Banca Centrale Europea, che si avvia a completare il proprio ciclo di riduzione del costo del denaro. Spostandoci sull'azionario globale, questo scenario a due facce ha generato una netta divergenza geografica. Wall Street ha messo a segno un rimbalzo guidato proprio dal calo delle bollette energetiche, mentre i listini europei hanno archiviato una seduta debole, zavorrati dai timori monetari. A livello di rotazione settoriale, gli energetici pagano pegno con pesanti perdite sull'estrazione e raffinazione, mentre emergono timori nel mercato del credito per la mole di debiti emessi per finanziare l'intelligenza artificiale. Al contrario, la difesa continua a fungere da comparto rifugio per eccellenza, affiancata da una buona tenuta dei beni di consumo di base. Nel comparto dei beni rifugio, l'oro registra una fase di assestamento. La fermezza della Federal Reserve e i rendimenti obbligazionari elevati frenano le quotazioni nel breve termine, ma l'interesse strutturale rimane solidissimo. Gli acquisti delle banche centrali globali non accennano a diminuire e iniziative significative, come l'allocazione diretta da cinquecento milioni di dollari in lingotti decisa dallo stato del Texas, ribadiscono il valore strategico del metallo giallo nel nostro portafoglio core. Guardando ai mercati emergenti, Pechino ha sollecitato i propri funzionari ad accelerare le misure a sostegno dell'economia per contrastare le incertezze esterne, mentre DeepSeek prepara una valutazione da duecentocinquanta miliardi di dollari nel tentativo di sfidare il predominio dei modelli tecnologici americani. Spostandosi verso l'Asia meridionale, l'India continua a raccogliere consensi e a rafforzare la propria rete di alleanze commerciali globali. Infine, uno sguardo all'Italia. Piazza Affari ha archiviato la seduta con un calo dell'uno virgola tre per cento, riuscendo tuttavia a contenere i ribassi peggiori grazie alla spinta dei titoli della difesa e della sicurezza. Sul fronte macroeconomico interno, l'Istat segnala per la produzione industriale di ottobre un rimbalzo congiunturale dello zero virgola due per cento, pur mantenendo un profilo annuo ancora in contrazione dell'uno virgola nove per cento. Resta vivace il fronte infrastrutturale e industriale, con investimenti rilevanti nei trasporti ad alta velocità e nella logistica marittima. In sintesi, per il portafoglio dell'investitore europeo, questo contesto impone disciplina: confermiamo la barra a dritta sulla qualità e sui flussi di cassa resilienti nell'azionario, mantenendo la protezione strategica dell'oro e monitorando con attenzione la dinamica dei tassi oltreoceano. Buon proseguimento e buona giornata di investimenti."
+  },
+  {
     "date": "2026-12-10",
     "date_label": "10/12/2026",
     "audio_path": "audio/2026-12-10.mp3",
