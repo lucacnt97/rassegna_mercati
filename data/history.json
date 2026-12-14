@@ -1,5 +1,133 @@
 [
   {
+    "date": "2026-12-14",
+    "date_label": "14/12/2026",
+    "audio_path": "audio/2026-12-14.mp3",
+    "day_headline": "Borse caute tra dubbi sull'intelligenza artificiale e toni restrittivi",
+    "market_sentiment": "Cauto",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "Morningstar",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Mercati Emergenti",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "1. Tema del Giorno",
+        "headline": "Incertezze sulla spesa per l'AI e trimestrali frenano l'azionario",
+        "key_takeaway": "La cautela sugli investimenti massicci in intelligenza artificiale impone disciplina nell'allocazione tecnologica evitando eccessi di concentrazione.",
+        "bullets": [
+          "Gli investitori attendono i conti di Oracle e novità su Nvidia per verificare la sostenibilità dell'indebitamento tech",
+          "JPMorgan avverte che gli investimenti in infrastrutture AI potrebbero raggiungere il picco di velocità nel 2027 prima di stabilizzarsi",
+          "Wall Street e i listini europei chiudono contrastati o piatti a causa del nervosismo sulle valutazioni tecnologiche"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Reuters Business",
+          "CNBC Top News"
+        ]
+      },
+      {
+        "category": "2. Macro, Tassi & Geopolitica",
+        "headline": "Falchi Fed sui tassi, tensioni geopolitiche al G20 ed euro debole",
+        "key_takeaway": "Rendimenti obbligazionari sostenuti e dollaro forte richiedono coperture valutarie e prudenza sulla duration del portafoglio.",
+        "bullets": [
+          "Alberto Musalem della Federal Reserve segnala la necessità di ulteriori rialzi dei tassi per domare l'inflazione",
+          "Tensioni diplomatiche al vertice G20 dopo le dichiarazioni di Vladimir Putin sulle sanzioni e la guerra in Ucraina",
+          "Dollaro sostenuto con l'euro che estende la fase di debolezza sui mercati valutari globali"
+        ],
+        "sources": [
+          "CNBC Top News",
+          "Financial Times",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "3. Azionario Globale",
+        "headline": "Listini sviluppati piatti: fuga temporanea verso i titoli di Stato",
+        "key_takeaway": "Mantenere l'esposizione al benchmark globale sviluppato ribilanciando gradualmente su comparti a valutazioni più difendibili.",
+        "bullets": [
+          "S&P 500 e Nasdaq faticano a mantenere i guadagni iniziali mentre aumentano gli acquisti di Treasury come copertura del rischio",
+          "Le principali banche d'affari mantengono comunque stime positive a doppia cifra per le azioni USA verso il 2027",
+          "Chiusura debole e senza direzione precisa per le piazze europee, appesantite dai settori industriali"
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Financial Times",
+          "ANSA Economia"
+        ]
+      },
+      {
+        "category": "4. Rotazione & Focus Settori",
+        "headline": "Automotive e pharma sotto pressione, regge il credito bancario",
+        "key_takeaway": "Privilegiare i titoli bancari di elevata qualità creditizia e sottopesare l'automotive esposto a rallentamento produttivo e dazi.",
+        "bullets": [
+          "Stellantis cede il 6% a Piazza Affari per stop produttivi in 9 impianti USA; Ferrari e Puma scivolano per problemi di vendite e partner",
+          "AstraZeneca punta su Rhythm Pharma per 10,5 miliardi contro l'obesità, mentre il fallimento di un trial affonda Bristol-Myers dell'8,4%",
+          "Il comparto bancario europeo mostra solidità relativa beneficiando dei rendimenti monetari ancora elevati"
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Il Sole 24 Ore - Finanza",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "5. Oro & Materie Prime",
+        "headline": "Banche centrali all'acquisto di oro, il gas crolla sotto 70 euro",
+        "key_takeaway": "L'accumulo strategico di riserve auree supporta la funzione di riserva di valore dell'oro nel portafoglio.",
+        "bullets": [
+          "La Banca di Corea compra 350 kg di oro aumentando le riserve auree per la prima volta dal 2013",
+          "La Banca Centrale del Kazakistan riduce le vendite di lingotti anticipando un recupero delle quotazioni",
+          "Il prezzo del gas naturale europeo scende del 6% scivolando sotto i 70 euro per Megawattora"
+        ],
+        "sources": [
+          "Oro & Commodities",
+          "ANSA Economia"
+        ]
+      },
+      {
+        "category": "6. Mercati Emergenti",
+        "headline": "La Cina delude ancora e dazi pesano sulle multinazionali",
+        "key_takeaway": "Mantenere una rigorosa selettività sull'azionario emergente diversificando al di fuori della Cina continentale.",
+        "bullets": [
+          "Il mercato azionario cinese si conferma tra i più deboli a livello globale a causa di consumi asfittici e crisi immobiliare",
+          "Contenzioso fiscale e dazi colpiscono Volkswagen in India con una contestazione da 1,2 miliardi di dollari",
+          "La forza del dollaro statunitense e i tassi elevati continuano a comprimere le condizioni finanziarie dei Paesi emergenti"
+        ],
+        "sources": [
+          "Financial Times",
+          "Il Sole 24 Ore - Finanza",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "7. Focus Italia",
+        "headline": "Piazza Affari piatta, UniCredit promossa da Standard and Poor's",
+        "key_takeaway": "La stabilità dello spread e la solidità delle banche italiane confermano l'attrattività dei rendimenti del debito sovrano domestico.",
+        "bullets": [
+          "FTSE Mib chiude sulla parità zavorrato dal tonfo di Stellantis (-6%) ma sostenuto dal comparto bancario",
+          "Standard and Poor's alza il rating di UniCredit ad 'A', posizionando la banca due gradini sopra il debito sovrano italiano",
+          "Spread BTP-Bund stabile a 102 punti base con il rendimento del BTP decennale posizionato al 4,11%"
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Il Sole 24 Ore - Finanza"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti all'appuntamento quotidiano con il briefing mattutino sui mercati finanziari globali di oggi, quattordici dicembre venti ventisei. L'analisi è stata elaborata analizzando le principali fonti internazionali e nazionali, tra cui Il Sole ventiquattro Ore Finanza ed Economia, le agenzie Ansa, Reuters Business, Bloomberg Markets, Financial Times, Morningstar, la CNBC, MarketWatch, Investing.com Italia e i desk specializzati su commodities ed emergenti. La macroevidenza principale che domina la seduta odierna riguarda una crescente cautela attorno al comparto tecnologico e all'infrastruttura dell'intelligenza artificiale. Gli operatori mostrano nervosismo in attesa della trimestrale di Oracle e di nuovi chiarimenti sulle prospettive di Nvidia, con gli analisti di JPMorgan che iniziano ad avvertire su possibili colli di bottiglia e un tetto di spesa per le infrastrutture digitali in arrivo entro il prossimo anno. Questo clima di attesa per la sostenibilità finanziaria delle aziende tecnologiche ha spento l'entusiasmo a Wall Street e sulle borse europee. Spostandoci sul fronte macroeconomico, della politica monetaria e della geopolitica, il quadro appare altrettanto severo. Dal lato delle banche centrali, il presidente della Federal Reserve di Saint Louis, Musalem, ha ribadito la necessità di adottare una linea restrittiva con potenziali ulteriori rialzi del costo del denaro per domare l'inflazione, frenando le speranze di allentamento monetario rapido. Sul tavolo internazionale, il vertice del G venti viene scosso dalle dichiarazioni dure di Mosca contro le sanzioni occidentali, alimentando una prudente avversione al rischio. Di riflesso, sul mercato dei cambi il dollaro si rafforza e l'euro registra una nuova flessione. Nel portafoglio azionario globale dei mercati sviluppati, gli indici principali faticano a consolidare i guadagni di apertura, spingendo molti investitori verso i titoli di stato americani usati come bene di rifugio. A livello settoriale si nota una marcata rotazione: soffre in maniera evidente l'automotive, colpito dal forte calo di Stellantis dopo l'annuncio di stop produttivi in nove impianti nordamericani, e dalla debolezza di Puma nei consumi. Più vivace ma volatile l'healthcare, dove AstraZeneca punta dieci miliardi e mezzo di dollari su Rhythm per espandersi nei trattamenti contro l'obesità, mentre Bristol-Myers crolla dopo lo stop a un farmaco sperimentale. Reggono invece bene gli istituti bancari, sostenuti da tassi d'interesse stabilmente favorevoli alla marginalità. Passando a oro e materie prime, il metallo giallo riceve una spinta strutturale dalle banche centrali: la Banca di Corea è tornata ad acquistare oro domestico per la prima volta dal duemilatedici, mentre la banca centrale del Kazakistan ha rallentato le vendite prevedendo un recupero dei corsi. Notizie positive per i costi energetici europei: il gas naturale scende di oltre il sei per cento, tornando per la prima volta dall'autunno sotto i settanta euro per megawattora. Sul fronte dei mercati emergenti, la Cina continua a registrare un andamento deludente, segnalandosi tra le peggiori borse per flussi e fiducia, mentre i contenziosi fiscali e le barriere doganali pesano sulle aziende occidentali nell'area asiatica, come dimostra la vertenza miliardaria tra l'erario indiano e Volkswagen. Concludiamo con l'Italia. Piazza Affari chiude la giornata sulla parità, riuscendo ad assorbire il crollo di Stellantis grazie alla tenuta delle banche. Da segnalare la promozione di UniCredit da parte di Standard and Poor's, che porta il rating dell'istituto ad A, due gradini sopra il merito sovrano italiano con outlook stabile. Nel comparto obbligazionario, lo spread Btp-Bund rimane sereno a centodue punti base, con il rendimento del nostro decennale fermo intorno al quattro virgola undici per cento, a conferma di un mercato del debito che mantiene solidità e appeal cedolare. Grazie per l'ascolto e buon proseguimento di giornata."
+  },
+  {
     "date": "2026-12-11",
     "date_label": "11/12/2026",
     "audio_path": "audio/2026-12-11.mp3",
