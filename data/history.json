@@ -3,8 +3,8 @@
     "date": "2026-12-16",
     "date_label": "16/12/2026",
     "audio_path": "audio/2026-12-16.mp3",
-    "day_headline": "Frena il rally di Natale tra sell-off tech e tassi Fed",
-    "market_sentiment": "Risk-Off",
+    "day_headline": "Fed restrittiva e maxi accordi nei chip dividono i mercati",
+    "market_sentiment": "Misto",
     "active_sources": [
       "Il Sole 24 Ore - Finanza",
       "Il Sole 24 Ore - Economia",
@@ -17,120 +17,116 @@
       "CNBC Top News",
       "MarketWatch Top Stories",
       "Oro & Commodities",
-      "Mercati Emergenti",
       "Investing.com Italia"
     ],
     "slides": [
       {
         "category": "1. Tema del Giorno",
-        "headline": "Il crollo dell'intelligenza artificiale e la Fed spengono il rally natalizio",
-        "key_takeaway": "Mantenere un profilo prudente sui titoli a multipli elevati e riequilibrare l'azionario globale verso asset value e difensivi.",
+        "headline": "Segnali contrastanti a Wall Street tra rally tech e cautela Fed",
+        "key_takeaway": "Il contrasto tra l'entusiasmo selettivo sui chip e le pressioni restrittive della Fed suggerisce prudenza nell'azionario.",
         "bullets": [
-          "Nvidia perde oltre il 3% e dimezza la propria capitalizzazione dai massimi, bruciando 2.900 miliardi di dollari.",
-          "A Wall Street il Dow Jones cede l'1,6% mentre le trimestrali tech non bastano a rassicurare sul ritorno del capex.",
-          "JP Morgan e Jefferies tagliano gli obiettivi di fine anno sull'indice S&P 500."
+          "Wall Street apre contrastata con il Nasdaq in rialzo spinto da accordi nei chip e Dow Jones in calo.",
+          "La Federal Reserve segnala cautela di fronte a un'inflazione persistente e alle trasformazioni dell'IA.",
+          "L'indice S&P 500 oscilla vicino ai minimi degli ultimi mesi per il venir meno del rally di fine anno."
         ],
         "sources": [
-          "Il Sole 24 Ore - Finanza",
-          "ANSA Economia",
-          "MarketWatch Top Stories",
+          "Bloomberg Markets",
+          "CNBC Top News",
           "Reuters Business"
         ]
       },
       {
         "category": "2. Macro, Tassi & Geopolitica",
-        "headline": "Pressioni inflazionistiche persistenti e toni hawkish della Federal Reserve",
-        "key_takeaway": "I tassi statunitensi visti alti più a lungo sostengono il dollaro e invitano alla cautela sulla duration obbligazionaria.",
+        "headline": "Segnali restrittivi dalla Fed e accordo storico UE-India",
+        "key_takeaway": "Fermezza sui tassi statunitensi e forza del dollaro consigliano di monitorare con attenzione il cambio euro-dollaro.",
         "bullets": [
-          "Il presidente della Fed di New York Williams apre all'esigenza di ulteriori rialzi dei tassi per domare l'inflazione.",
-          "Il cambio euro-dollaro risente della rinnovata forza del biglietto verde guidata dal differenziale di rendimento.",
-          "Attriti al G20 sulle dichiarazioni finali legate a commercio, clima e negoziati di pace sul dossier ucraino."
+          "Il presidente della NY Fed Williams prefigura la necessita' di ulteriori rialzi dei tassi d'interesse.",
+          "Firma dell'accordo di libero scambio UE-India con risparmi sui dazi stimati a 4 miliardi di euro l'anno.",
+          "Frizioni diplomatiche tra potenze globali al vertice del G20 sul dossier Ucraina."
         ],
         "sources": [
           "CNBC Top News",
-          "Bloomberg Markets",
-          "Financial Times",
-          "ANSA Mondo & Geopolitica"
+          "ANSA Mondo & Geopolitica",
+          "Financial Times"
         ]
       },
       {
         "category": "3. Azionario Globale",
-        "headline": "Listini internazionali in rosso: aumentano i timori sulla crescita economica",
-        "key_takeaway": "La correzione diffusa dei mercati sviluppati suggerisce di evitare acquisti impulsivi sui minimi senza conferma di trend.",
+        "headline": "Borse sviluppate deboli con sofferenza su energia ed edilizia",
+        "key_takeaway": "Mantenere l'esposizione core sull'azionario globale privilegiando societa' ad alta generazione di cassa.",
         "bullets": [
-          "Chiusure pesanti a Wall Street e avvio negativo in Asia con Tokyo in flessione dell'1,35%.",
-          "Le Borse europee archiviano sedute deboli e Milano arretra dell'1% sotto il peso delle vendite globali.",
-          "I mercati di previsione riducono nettamente le probabilita di una chiusura d'anno positiva per l'S&P 500."
+          "Borse europee in flessione appesantite dai comparti energetico e automotive.",
+          "La fiducia dei costruttori edili negli Stati Uniti scende ai livelli piu' bassi da 15 anni.",
+          "Il mercato azionario globale mostra stanchezza a causa dei costi di finanziamento elevati."
         ],
         "sources": [
           "Reuters Business",
-          "Il Sole 24 Ore - Finanza",
-          "ANSA Economia",
-          "CNBC Top News"
+          "Bloomberg Markets",
+          "Investing.com Italia"
         ]
       },
       {
         "category": "4. Rotazione & Focus Settori",
-        "headline": "Sotto pressione semiconduttori, finanziari ed energia a livello globale",
-        "key_takeaway": "Rotazione evidente fuori dai semiconduttori e dall'energia a beneficio relativo di segmenti a bassa volatilita.",
+        "headline": "Intesa Micron-Apple da 8,5 miliardi e volatilita' su Nvidia",
+        "key_takeaway": "Sovrappesare i semiconduttori legati alla filiera hardware dell'IA riducendo i settori ciclici esposti ai consumi.",
         "bullets": [
-          "Il settore bancario statunitense cede il 22% dai picchi estivi per l'impatto dei tassi alti e cyber risk crescenti.",
-          "I titoli energetici pagano la debolezza del petrolio greggio sceso sui minimi di quattro mesi.",
-          "Il comparto tech soffre il ridimensionamento della spesa in data center e infrastrutture di intelligenza artificiale."
+          "Micron ed Apple stringono un'alleanza da 8,5 miliardi di dollari sui chip di memoria.",
+          "Nvidia registra forti vendite dimezzando la capitalizzazione dai massimi storici.",
+          "Debolezza diffusa per il settore automotive europeo ed energetico per il calo del greggio."
         ],
         "sources": [
-          "Financial Times",
-          "Reuters Business",
+          "Bloomberg Markets",
+          "MarketWatch Top Stories",
           "Il Sole 24 Ore - Finanza"
         ]
       },
       {
         "category": "5. Oro & Materie Prime",
-        "headline": "Oro stabile sui supporti, petrolio ai minimi estivi per scorte integre",
-        "key_takeaway": "L'oro conferma la propria funzione anticiclica e di riserva di valore in portafoglio contro la volatilita azionaria.",
+        "headline": "Prezzi dell'oro stabili tra divergenze delle Banche Centrali",
+        "key_takeaway": "L'oro mantiene il suo ruolo di copertura difensiva nonostante le vendite tattiche di alcuni istituti centrali.",
         "bullets": [
-          "Quotazioni dell'oro stabili attorno all'equilibrio tra domanda di beni rifugio e dollaro tonico.",
-          "Il greggio Brent si attesta sui livelli piu bassi da agosto per la continuita dei flussi dal Golfo Persico.",
-          "I rendimenti reali elevati limitano lo spunto rialzista del metallo prezioso in attesa dei dati sui prezzi alla produzione."
+          "L'oro si stabilizza con i trader che valutano il calo del petrolio e l'inflazione USA.",
+          "La Banca Centrale d'Australia cede quasi meta' delle sue riserve mantenendo il 10%.",
+          "Maxi operazione di M&A da 2,6 miliardi di dollari tra due primari produttori d'argento."
         ],
         "sources": [
-          "Bloomberg Markets",
           "Oro & Commodities",
-          "Reuters Business"
+          "MarketWatch Top Stories",
+          "Bloomberg Markets"
         ]
       },
       {
         "category": "6. Mercati Emergenti",
-        "headline": "Dollaro forte e spettro dazi mettono sotto pressione le valute emergenti",
-        "key_takeaway": "Mantenere massima selettivita sull'azionario emergente, favorendo mercati con riserve valutarie solide e debito sostenibile.",
+        "headline": "Spinta dall'accordo UE-India e nuove cautele sulle IPO",
+        "key_takeaway": "L'accordo commerciale con l'Europa rafforza l'attrattiva dell'India nell'allocazione sugli emergenti.",
         "bullets": [
-          "Bank Indonesia costretta a valutare una stretta monetaria per arginare il deprezzamento della rupia verso il dollaro.",
-          "Il Fondo Monetario Internazionale approva la revisione del prestito all'Argentina sbloccando 900 milioni di dollari.",
-          "Divergenze geopolitiche al G20 tra Washington, Pechino e Brasile su tariffe doganali e catene di fornitura globale."
+          "Export europeo verso l'India atteso in crescita del 54% entro il 2037 a seguito del nuovo patto.",
+          "La Consob indiana limita la diffusione di dati speculativi sui prezzi non ufficiali delle IPO.",
+          "Acquisti di riserve auree in corso da parte delle banche centrali asiatiche come la Corea del Sud."
         ],
         "sources": [
-          "Bloomberg Markets",
           "ANSA Mondo & Geopolitica",
-          "Financial Times",
-          "Mercati Emergenti"
+          "Reuters Business",
+          "Oro & Commodities"
         ]
       },
       {
         "category": "7. Focus Italia",
-        "headline": "Piazza Affari arretra a meno un per cento, il governo cancella la stretta Ires",
-        "key_takeaway": "Lo scampato aumento delle imposte offre sollievo strutturale al settore bancario italiano, architrave del listino domestico.",
+        "headline": "Piazza Affari in calo ma brillano STMicroelectronics e M&A",
+        "key_takeaway": "Selezionare titoli italiani legati a hi-tech e infrastrutture evitando i consumi discrezionali.",
         "bullets": [
-          "Il FTSE MIB perde l'uno per cento con forti vendite su Stellantis in calo dell'uno virgola otto per cento.",
-          "Un emendamento alla manovra cancella l'incremento di tre punti dell'Ires per banche e compagnie assicurative.",
-          "Prorogato l'iperammortamento fino a giugno 2029 a supporto degli investimenti industriali e digitali."
+          "FTSE MIB chiude a -0,6% ma STMicroelectronics corre controcorrente grazie al settore tech.",
+          "Operazione da 1,8 miliardi su Inwit finalizzata al delisting della societa' delle torri.",
+          "Leonardo firma un'intesa in Liguria per lo sviluppo di intelligenza artificiale e cibersicurezza."
         ],
         "sources": [
+          "ANSA Economia",
           "Il Sole 24 Ore - Finanza",
-          "ANSA Economia"
+          "Il Sole 24 Ore - Economia"
         ]
       }
     ],
-    "podcast_script": "Buongiorno e benvenuti al nostro consueto briefing mattutino dedicato ai mercati finanziari, oggi sedici dicembre venti ventisei. Abbiamo analizzato per voi le principali fonti internazionali e nazionali, tra cui Il Sole ventiquattro Ore, Ansa, Reuters, Bloomberg, Financial Times, Morningstar, Si-En-Bi-Si, MarketWatch e Investing punto com. La giornata odierna si apre all'insegna di una marcata cautela, con il tanto atteso rally di Natale che rischia seriamente di evaporare. La macro evidenza che catalizza l'attenzione degli operatori e il brusco ridimensionamento del comparto tecnologico legato all'intelligenza artificiale, unito a una Federal Reserve tornata a mostrare il profilo piu severo. Il caso piu eclatante e quello di Nvidia, che con l'ulteriore flessione di oltre tre punti percentuali a Wall Street ha ormai dimezzato la propria capitalizzazione rispetto ai massimi storici, bruciando l'impressionante cifra di duemilanovecento miliardi di dollari. Neppure i conti trimestrali sopra le attese di Oracle sono riusciti a dissipare i crescenti dubbi sulla reale redditivita dei massicci investimenti in data center e chip avanzati. Questo raffreddamento dell'ottimismo sul settore guida si inserisce in un quadro macroeconomico reso piu rigido dai banchieri centrali. Il presidente della Federal Reserve di New York Williams ha ribadito la necessita di mantenere tassi elevati e non ha escluso ulteriori strette monetarie, a fronte di un'inflazione che fatica a scendere verso l'obiettivo del due per cento. Sul fronte valutario, questa impostazione sostiene il biglietto verde a scapito dell'euro, con il cambio euro dollaro costantemente sotto pressione. Intanto sul tavolo geopolitico, il vertice del G venti si chiude con pesanti tensioni tra Stati Uniti, Cina e Brasile sui temi caldi del commercio globale, dei dazi e delle trattative di pace per l'Ucraina. Guardando alla composizione del nostro portafoglio globale, i listini sviluppati riflettono fedelmente questo clima di risk-off. Wall Street ha chiuso in netto calo, con il Dow Jones giu dell'uno virgola sei per cento, mentre sia JP Morgan che Jefferies hanno ridotto i loro target per l'indice S and P cinquecento. Debolezza diffusa anche in Europa e in Asia, dove Tokyo ha ceduto oltre l'uno virgola tre per cento. Dal punto di vista settoriale, oltre alla pesante correzione dei semiconduttori, assistiamo a un netto ritracciamento del comparto bancario statunitense, sceso di oltre venti punti percentuali dai massimi di agosto per le paure legate al costo del credito e agli attacchi informatici. Male anche l'energia, frenata da un petrolio Brent scivolato sui minimi da quattro mesi grazie alla continuita dei flussi commerciali dal Golfo Persico. In questo contesto, le componenti di diversificazione del portafoglio svolgono un ruolo cruciale. L'oro mostra grande resilienza e consolida le proprie posizioni, sostenuto dagli acquisti a protezione del capitale anche se temporaneamente frenato dal dollaro forte. Per quanto riguarda i mercati emergenti, la forza della valuta americana genera difficolta alle banche centrali locali, a partire dall'Indonesia che valuta interventi restrittivi a difesa della rupia. Notizie incoraggianti arrivano invece dall'Argentina, dove il Fondo Monetario Internazionale ha approvato una nuova tranche di finanziamenti da novecento milioni di dollari a sostegno delle riforme di Buenos Aires. Chiudiamo infine con uno sguardo all'Italia. Piazza Affari ha archiviato una seduta complessa a meno uno per cento, appesantita dalle vendite sul settore automobilistico, con Stellantis in flessione dell'uno virgola otto per cento. Arriva pero un'importante boccata d'ossigeno per il listino milanese dal fronte legislativo: il governo ha depositato un emendamento alla manovra che cancella l'aumento di tre punti dell'Ires a carico di banche e assicurazioni, oltre a prorogare l'iperammortamento fino a giugno venti ventinove. Un segnale di tutela per i fondamentali degli istituti italiani in una fase di forte volatilita globale. Per oggi e tutto, vi auguro una buona giornata e una proficua navigazione sui mercati."
+    "podcast_script": "Buongiorno e benvenuti al briefing finanziario di oggi, sedici dicembre duemilaseisei. Per l'analisi odierna abbiamo esaminato le notizie provenienti da Il Sole Ventiquattro Ore Finanza ed Economia, ANSA Economia e Mondo, Reuters Business, Bloomberg Markets, Financial Times, Morningstar, CNBC, MarketWatch, Oro e Commodities e Investing punto com Italia. La macro evidenza del giorno riguarda la profonda spaccatura dei mercati tra le grandi operazioni strategiche nel settore tecnologico e la rinnovata prudenza delle banche centrali. A Wall Street assistiamo infatti a una seduta contrastata in cui l'entusiasmo sui chip si scontra con la fermezza della moneta. Passando al quadro macroeconomico, ai tassi d'interesse e alla geopolitica, il presidente della Federal Reserve di New York, Williams, ha aperto alla possibilita' di ulteriori rialzi dei tassi, citando un'inflazione ancora ostinata e le trasformazioni strutturali dell'intelligenza artificiale. Sul fronte internazionale spicca la firma dello storico accordo di libero scambio tra Unione Europea e India, un'intesa che promette di far crescere l'export europeo del cinquantaquattro per cento entro il duemilatrentasette risparmiando quattro miliardi all'anno in dazi. Nel frattempo, sul mercato dei cambi, il dollaro statunitense si conferma ben intonato nei confronti dell'euro. Analizzando il portafoglio azionario globale e la rotazione settoriale, l'indice S e P cinquecento mostra segnali di stanchezza registrando scambi altalenanti. La giornata e' dominata da una netta rotazione di settori: mentre l'automotive soffre e le utility o gli energetici risentono del calo del greggio, il comparto dei semiconduttori registra una forte scossa. Micron ed Apple hanno annunciato un accordo da otto miliardi e mezzo di dollari per la fornitura di chip di memoria, un segnale di enorme vitalita' che compensa solo in parte la forte volatilita' registrata su Nvidia. Per quanto riguarda l'oro e i mercati emergenti, il metallo giallo si stabilizza mentre gli operatori pesano l'effetto dell'inflazione americana. Si nota una forte divergenza tra gli istituti centrali: se la Banca Centrale d'Australia ha dimezzato le sue riserve d'oro, la Banca di Corea sta incrementando gli acquisti. Negli emergenti l'India resta in primo piano, sostenuta dall'accordo con l'Europa e da nuove regole a tutela degli investitori nel settore delle quotazioni in borsa. Infine, volgendoci all'Italia, Piazza Affari archivia una seduta in calo dello zero virgola sei per cento, penalizzata dalle vendite sul lusso e sulle auto. Tra le note positive si evidenzia il forte rialzo di STMicroelectronics, allineata al settore tecnologico mondiale. Sul fronte societario spicca il riassetto di Inwit, avviata verso un'offerta pubblica di acquisto da oltre un miliardo e otto in vista del delisting, e l'intesa siglata dal gruppo Leonardo in Liguria su intelligenza artificiale e cibersicurezza. La raccomandazione per il portafoglio resta quella di mantenere una solida diversificazione, cogliendo i trend selettivi della tecnologia ed evitando un'eccessiva esposizione ai settori ciclici tradizionali. Grazie per l'ascolto e buon lavoro."
   },
   {
     "date": "2026-12-14",
