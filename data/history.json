@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-12-17",
+    "date_label": "17/12/2026",
+    "audio_path": "audio/2026-12-17.mp3",
+    "day_headline": "Il comparto tecnologico sblocca i mercati in attesa della BCE",
+    "market_sentiment": "Misto",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "Morningstar",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "1. Tema del Giorno",
+        "headline": "La tecnologia guida la ripresa dei listini globali in attesa delle banche centrali",
+        "key_takeaway": "Il rally dei semiconduttori sostiene l'azionario globale bilanciando l'incertezza sui tassi d'interesse.",
+        "bullets": [
+          "Rimbalzo dei mercati azionari guidato dal settore dei microchip con Tokyo in rialzo del 2,99 percento",
+          "Forte spinta agli investimenti nell'intelligenza artificiale a Wall Street e sui mercati asiatici",
+          "JPMorgan e Bank of America pronte a finanziare nuovi impianti di semiconduttori negli Stati Uniti"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Bloomberg Markets",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "2. Macro, Tassi & Geopolitica",
+        "headline": "Attesa per la BCE mentre il dollaro sui massimi frena l'allentamento monetario",
+        "key_takeaway": "Il rafforzamento del dollaro suggerisce cautela sulla durata dei titoli obbligazionari in portafoglio.",
+        "bullets": [
+          "Borse europee in territorio positivo nel giorno delle decisioni sui tassi da parte della BCE",
+          "Dollaro statunitense ai massimi da 21 mesi sostenuto da attese hawkish sulla Federal Reserve",
+          "L'Unione Europea formalizza sanzioni alla Russia prorogate per 36 mesi e stanzia 3 miliardi per Kiev"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Oro & Commodities",
+          "ANSA Mondo & Geopolitica"
+        ]
+      },
+      {
+        "category": "3. Azionario Globale",
+        "headline": "Mercati sviluppati sostenuti da Wall Street e dal rally dei chip asiatici",
+        "key_takeaway": "I listini sviluppati offrono stabilita nel portafoglio core grazie al recupero delle Big Tech.",
+        "bullets": [
+          "Azionario statunitense in ripresa per la seconda seduta consecutiva al traino del settore Tech",
+          "Borse asiatiche in forte spinta complessiva guidate dai produttori di microchip",
+          "Analisi di UBS segnalano una preferenza tattica per le azioni dell'Eurozona verso il 2027"
+        ],
+        "sources": [
+          "Reuters Business",
+          "Bloomberg Markets",
+          "Investing.com Italia"
+        ]
+      },
+      {
+        "category": "4. Rotazione & Focus Settori",
+        "headline": "Il Tech accelera con l'AI mentre i bancari soffrono per la curva dei tassi",
+        "key_takeaway": "Sovrappesare l'innovazione tecnologica mantenendo prudenza sui finanziari ciclici statunitensi.",
+        "bullets": [
+          "Ciclo record di investimenti nel comparto tecnologico e dell'intelligenza artificiale",
+          "Gli ETF bancari USA scivolano in territorio orso per timori di recessione e appiattimento della curva",
+          "Stellantis sconta debolezza a Piazza Affari tra dubbi sulla produzione e rinvio dei pagamenti"
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "CNBC Top News",
+          "MarketWatch Top Stories",
+          "Investing.com Italia"
+        ]
+      },
+      {
+        "category": "5. Oro & Materie Prime",
+        "headline": "L'oro recupera dai minimi verso 3650 dollari spinto da acquisti tattici",
+        "key_takeaway": "L'oro conferma il suo ruolo di pilastro di copertura ed elemento di stabilizzazione nel portafoglio.",
+        "bullets": [
+          "Rimbalzo del metallo prezioso dopo i minimi a due settimane vicini a quota 3650 dollari l'oncia",
+          "Pressione di breve termine legata alla forza del dollaro e ai rendimenti dei Treasury USA",
+          "Prezzi del petrolio in lieve risalita nonostante le continue tensioni marittime in Medio Oriente"
+        ],
+        "sources": [
+          "Oro & Commodities",
+          "Reuters Business",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "6. Mercati Emergenti",
+        "headline": "La forza del dollaro e le attese sulla Fed rallentano gli emergenti",
+        "key_takeaway": "Privilegiare gli emergenti legati alla filiera tecnologica rispetto alle valute locali piu esposte.",
+        "bullets": [
+          "Il rally biennale degli emergenti subisce una battuta d'arresto per la fermezza della Fed",
+          "Performance positive concentrate in Asia orientale grazie alla forte domanda di semiconduttori",
+          "Valute emergenti stabili ma sotto l'effetto pressione del dollaro ai massimi"
+        ],
+        "sources": [
+          "Reuters Business",
+          "Il Sole 24 Ore - Finanza"
+        ]
+      },
+      {
+        "category": "7. Focus Italia",
+        "headline": "Piazza Affari in rialzo, la difesa italiana cresce piu di Francia e Germania",
+        "key_takeaway": "L'industria della difesa ed il recupero del PIL offrono spunti positivi sull'azionario italiano.",
+        "bullets": [
+          "Ricavi della difesa italiana a 24,2 miliardi di euro nel 2025 con un incremento del 9,5 percento",
+          "Stime EY prevedono il PIL italiano a piu 0,9 percento nel 2026 e M e A a quota 92 miliardi",
+          "Borsa di Milano positiva trainata dal comparto tecnologico ma frenata dal settore auto"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Economia",
+          "ANSA Economia",
+          "Il Sole 24 Ore - Finanza"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al nostro briefing finanziario del diciassette dicembre duemilaventisei. Oggi abbiamo analizzato per voi le principali notizie da Il Sole ventiquattro Ore Finanza, Il Sole ventiquattro Ore Economia, ANSA Economia, ANSA Mondo e Geopolitica, Reuters Business, Bloomberg Markets, Financial Times, Morningstar, CNBC Top News, MarketWatch Top Stories, Oro e Commodities e Investing dot com Italia. La macro evidenza che domina i mercati in questa giornata e il netto riscatto del comparto tecnologico, che sta guidando la ripresa delle borse mondiali e compensando i timori legati alla politica monetaria. Nel quadro macroeconomico prevale la grande attesa per le decisioni della Banca Centrale Europea, con i listini del vecchio continente che si muovono in territorio positivo. Sul fronte statunitense, la fermezza della Federal Reserve mantiene i rendimenti obbligazionari sostenuti e spinge il dollaro sui massimi degli ultimi ventuno mesi rispetto alle principali valute, con il cambio euro dollaro sotto pressione. Sul piano geopolitico, l'Unione Europea ha adottato ufficialmente nuove sanzioni contro la Russia prorogate per trentasei mesi e ha approvato ulteriori tre miliardi di euro in aiuti a Kiev. Passando all'analisi del portafoglio azionario globale, i mercati sviluppati mostrano un'ottima tenuta: Wall Street prolunga il rimbalzo e Tokyo chiude in forte rialzo del due virgola novantanove percento, sostenuta dai produttori di chip. A livello settoriale si registra tuttavia una marcata rotazione. Se l'intelligenza artificiale e la tecnologia catalizzano ingenti flussi di capitale, sostenuti anche da accordi bancari per finanziare nuove fabbriche di microchip negli Stati Uniti, le banche americane vivono una fase complessa. L'appiattimento della curva dei rendimenti e i timori di un rallentamento economico hanno spinto i principali ETF bancari in territorio orso. Per quanto riguarda le materie prime e i beni rifugio, l'oro mostra un promettente rimbalzo dopo aver toccato i minimi da due settimane vicino a quota tremila seicento cinquanta dollari l'oncia, favorito da acquisti tattici sui ribassi nonostante il dollaro forte. Il petrolio registra un leggero incremento mentre si mantengono elevate le tensioni sulle rotte marittime del Medio Oriente. Negli emergenti la spinta del dollaro frena il rally degli ultimi due anni, anche se i mercati asiatici legati alla filiera tecnologica continuano a sovraperformare. In chiusura, un raggio di luce sull'Italia: l'industria nazionale della difesa guida la crescita europea con ventiquattro virgola due miliardi di euro di ricavi nel duemilaventicinque, in aumento del nove virgola cinque percento. Le nuove stime di EY indicano per l'Italia un Prodotto Interno Lordo in crescita dello zero virgola nove percento nel duemilaventisei con fusioni e acquisizioni da record, sostenendo una Piazza Affari complessivamente positiva. Vi auguro una buona giornata e ottimi investimenti."
+  },
+  {
     "date": "2026-12-16",
     "date_label": "16/12/2026",
     "audio_path": "audio/2026-12-16.mp3",
