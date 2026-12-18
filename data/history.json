@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-12-18",
+    "date_label": "18/12/2026",
+    "audio_path": "audio/2026-12-18.mp3",
+    "day_headline": "Strette monetarie globali e trimestrali tech raffreddano il sentiment",
+    "market_sentiment": "Cauto",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "1. Tema del Giorno",
+        "headline": "Banche centrali restrittive e trimestrali semiconduttori frenano i mercati globali",
+        "key_takeaway": "L'aumento dei tassi da parte della Bank of Japan e i toni hawkish di Bce e Fed suggeriscono cautela nell'esposizione azionaria a multipli elevati.",
+        "bullets": [
+          "La Bank of Japan ha alzato i tassi di interesse ai massimi degli ultimi trentuno anni sostenendo lo yen.",
+          "Le indicazioni caute della guidance di Micron Technology hanno innescato prese di profitto sull'ecosistema legato all'intelligenza artificiale.",
+          "I banchieri centrali di Europa e Stati Uniti mantengono alta la guardia su rischi inflattivi persistenti, frenando le aspettative di allentamento."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Bloomberg Markets",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "2. Macro, Tassi & Geopolitica",
+        "headline": "Tassi elevati più a lungo: BoJ alza, Bce divisa e Fed vigile",
+        "key_takeaway": "Rendimenti obbligazionari sostenuti e dollaro forte continuano a limitare la risalita del cambio euro dollaro, imponendo rigore sulla duration.",
+        "bullets": [
+          "Dichiarazioni di esponenti della Banca Centrale Europea non escludono ulteriori strette o tassi fermi nel duemilaventisette per via delle pressioni sui prezzi.",
+          "Dalla Federal Reserve arrivano avvertimenti sui potenziali rischi inflattivi generati dagli ingenti investimenti nell'intelligenza artificiale e nelle infrastrutture.",
+          "Il dollaro si mantiene su livelli di forza relativa verso le principali valute, mentre il cambio euro dollaro consolida sotto pressione."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Bloomberg Markets",
+          "CNBC Top News",
+          "Investing.com Italia"
+        ]
+      },
+      {
+        "category": "3. Azionario Globale",
+        "headline": "Wall Street ed Europa rallentano dopo il lungo rally",
+        "key_takeaway": "Mantenere una diversificazione core sui mercati sviluppati riducendo la concentrazione su titoli growth a valutazioni estreme.",
+        "bullets": [
+          "Gli indici azionari statunitensi arretrano trainati dal comparto semiconduttori a seguito delle previsioni piatte di Micron Technology.",
+          "I listini europei mostrano andamenti contrastati, supportati dal comparto bancario ma frenati dai titoli industriali ed esportatori sensibili ai tassi.",
+          "Gli analisti quantitativi segnalano i primi indicatori di rallentamento della crescita degli utili aziendali per il prossimo esercizio."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "MarketWatch Top Stories",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "4. Rotazione & Focus Settori",
+        "headline": "Rotazione in corso: banche e difesa stabili, semiconduttori ed auto in calo",
+        "key_takeaway": "Privilegiare settori difensivi, bancari e legati alla difesa a discapito di ciclici come l'automotive e tech iper-valutato.",
+        "bullets": [
+          "Il settore tech e chip accusa vendite diffuse per i timori sul picco del ciclo della memoria e la monetizzazione degli investimenti di intelligenza artificiale.",
+          "I titoli finanziari e assicurativi beneficiano del prolungamento dei tassi elevati da parte di BoJ e Bce.",
+          "Il settore auto registra forti perdite in Europa, appesantito dai timori sui flussi di cassa e sul piano industriale di Stellantis."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "MarketWatch Top Stories",
+          "ANSA Economia"
+        ]
+      },
+      {
+        "category": "5. Oro & Materie Prime",
+        "headline": "Oro in lieve rimbalzo tecnico ma sotto scacco dei tassi reali",
+        "key_takeaway": "L'oro si conferma bene rifugio strategico di medio termine sostenuto dagli acquisti sovrani, nonostante la volatilità indotta dalla Fed.",
+        "bullets": [
+          "Il metallo giallo tenta un rimbalzo dai minimi a due settimane, chiudendo comunque verso la seconda settimana di ribasso a causa della fermezza della Fed.",
+          "Banche centrali di Cina e Polonia continuano ad incrementare le riserve auree ufficiali come protezione geopolitica.",
+          "Il rame e i metalli industriali correggono al ribasso risentendo del raffreddamento degli investimenti hardware e data center."
+        ],
+        "sources": [
+          "Oro & Commodities",
+          "Reuters Business",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "6. Mercati Emergenti",
+        "headline": "Asia condizionata dalla stretta nipponica e consumi deboli in Cina",
+        "key_takeaway": "Mantenere un'esposizione selettiva sugli emergenti, monitorando il rischio valutario legato al dollaro forte e la debole domanda interna cinese.",
+        "bullets": [
+          "Il rialzo dei tassi storici in Giappone innesca aggiustamenti sulle posizioni di carry trade e volatilità sui mercati valutari asiatici.",
+          "La persistente debolezza dei consumi in Cina pesa sui bilanci delle multinazionali esposte all'area, come evidenziato dai risultati di Nike.",
+          "In America Latina, Petrobras e Pemex valutano intese di cooperazione energetica ed esplorativa nel Golfo del Messico."
+        ],
+        "sources": [
+          "Reuters Business",
+          "MarketWatch Top Stories",
+          "ANSA Mondo & Geopolitica"
+        ]
+      },
+      {
+        "category": "7. Focus Italia",
+        "headline": "Piazza Affari tiene grazie ai bancari, tonfo per Stellantis",
+        "key_takeaway": "I rendimenti dei BTP restano appetibili per la generazione di reddito, mentre l'azionario italiano premia i finanziari e punisce l'auto.",
+        "bullets": [
+          "Il FTSE MIB trova supporto nei rialzi di Mediobanca, Monte dei Paschi, Generali, Unipol e Fincantieri.",
+          "Pesante caduta per Stellantis, che cede oltre il cinque per cento a causa dei dubbi degli analisti sul target di cassa per il duemilaventisette.",
+          "Sul fronte industriale si muovono piani di investimento per la transizione energetica e la siderurgia con l'avvio del piano Arvedi su ex Ilva fino a cinque virgola otto miliardi."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Il Sole 24 Ore - Economia",
+          "ANSA Economia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al nostro consueto briefing finanziario del mattino, pensato per orientare le scelte del portafoglio globale. Oggi, venerdì diciotto dicembre duemilaventisei, abbiamo analizzato per voi i principali approfondimenti e lanci di mercato provenienti da Il Sole Ventiquattrore Finanza, Il Sole Ventiquattrore Economia, Ansa Economia, Ansa Mondo e Geopolitica, Reuters Business, Bloomberg Markets, Financial Times, Si En Bi Si Top News, MarketWatch Top Stories, Oro e Commodities e Investing punto com Italia. La macro evidenza che catalizza l'attenzione degli operatori è la rinnovata fermezza delle banche centrali, unita a un inatteso rallentamento della spinta speculativa sul comparto tecnologico. A dare la scossa a livello internazionale è stata la Banca del Giappone, che ha alzato i tassi di interesse al livello più alto degli ultimi trentuno anni, segnando un passaggio epocale per la finanza globale e rafforzando lo yen. Al contempo, la guidance prudente rilasciata dal colosso dei semiconduttori Micron Technology ha innescato un'ondata di prese di profitto sull'azionario legato all'intelligenza artificiale, portando i mercati a interrogarsi sulla sostenibilità dei multipli attuali. Sul fronte macroeconomico, monetario e geopolitico, il messaggio dominante per gli investitori europei è tassi alti più a lungo. Dalla Banca Centrale Europea giungono indicazioni di un consiglio direttivo ancora cauto sull'inflazione, con esponenti che non escludono un costo del denaro fermo o perfino ritocchi verso l'alto se i prezzi non rientreranno del tutto. Negli Stati Uniti, anche dalla Federal Reserve si levano moniti sui rischi di fiammate inflattive legate alla massiccia transizione digitale ed energetica. Di riflesso, il dollaro mantiene una solida impostazione di fondo, lasciando il cambio euro dollaro sotto pressione e richiedendo prudenza sulla gestione della duration obbligazionaria. Analizzando l'azionario globale, i listini dei paesi sviluppati frenano dopo le corse recenti. A Wall Street gli indici come lo S and P cinquecento e il Nasdaq arretrano zavorrati dal settore dei chip, che trascina verso il basso anche le materie prime industriali come il rame. In Europa assistiamo a una marcata rotazione settoriale. Mentre i colossi della tecnologia e il comparto automobilistico accusano pesanti realizzi, tengono molto bene i titoli finanziari, bancari e assicurativi, favoriti dal contesto di tassi non permissivi, insieme ai settori industriali legati alla difesa e alle infrastrutture. Passando ai beni rifugio e alle commodities, l'oro evidenzia un rimbalzo tecnico dai minimi delle ultime due settimane, scambiando comunque verso una chiusura settimanale in flessione a causa dell'apprezzamento del biglietto verde e dei tassi reali solidi. Tuttavia, la tenuta di lungo periodo del metallo giallo rimane garantita dagli acquisti costanti delle banche centrali, in primis Cina e Polonia, orientate alla de-dollarizzazione delle riserve. Nei mercati emergenti, la mossa della Banca del Giappone impone cautela sul rischio di chiusura dei carry trade, mentre in Asia pesano ancora le difficoltà dei consumi interni cinesi, testimoniate dai ricavi in contrazione di grandi marchi occidentali. Infine, volgendo lo sguardo all'Italia, Piazza Affari vive una seduta a due facce. Da un lato il listino milanese trova sostegno nel comparto finanziario, con ottimi spunti per Mediobanca, Monte dei Paschi, Generali e per il settore difesa con Fincantieri. Dall'altro, pesa la brusca flessione di Stellantis, in caduta di oltre cinque punti percentuali per le incertezze sui flussi di cassa e la traiettoria industriale. Il quadro sui rendimenti dei Btp resta equilibrato, confermandosi interessante per la componente a cedola del portafoglio. Per oggi è tutto, vi auguro una buona giornata e una proficua seduta di investimenti."
+  },
+  {
     "date": "2026-12-17",
     "date_label": "17/12/2026",
     "audio_path": "audio/2026-12-17.mp3",
