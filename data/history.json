@@ -1,5 +1,132 @@
 [
   {
+    "date": "2026-12-21",
+    "date_label": "21/12/2026",
+    "audio_path": "audio/2026-12-21.mp3",
+    "day_headline": "Rally di fine anno sostenuto dal recupero tech e calo del gas",
+    "market_sentiment": "Risk-On",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "Morningstar",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Mercati Emergenti",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "Tema del Giorno",
+        "headline": "I mercati globali puntano al rally di fine anno tra IA e inflazione",
+        "key_takeaway": "Il portafoglio globale beneficia della stabilizzazione dei tassi e del recupero dei titoli tecnologici, bilanciando i rischi legati alla nuova ondata di debito globale prevista per il 2027.",
+        "bullets": [
+          "I listini azionari globali registrano rialzi grazie all'ottimismo per il rally di fine anno.",
+          "Morgan Stanley segnala che i tre principali ostacoli per i mercati azionari sono ormai superati.",
+          "Attenzione alla nuova ondata record di indebitamento globale stimata per il 2027."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Bloomberg Markets",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "Macro, Tassi & Geopolitica",
+        "headline": "Banche centrali e tassi sotto la lente in attesa dei dati di gennaio",
+        "key_takeaway": "I rendimenti obbligazionari restano stabili in prossimità dei massimi, mentre la geopolitica in Medio Oriente e le tensioni commerciali influenzano la stabilità valutaria dell'euro dollaro.",
+        "bullets": [
+          "I trader obbligazionari guardano ai dati su inflazione e lavoro di gennaio con i tassi decennali USA vicini al 5%.",
+          "In Medio Oriente persistono le tensioni marittime e i raid a Gaza, monitorati dai mercati energetici.",
+          "Il cambio EUR/USD risente della forza del dollaro e delle politiche aggressive della Federal Reserve."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Reuters Business",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "Azionario Globale",
+        "headline": "Ripresa dei titoli tecnologici e rinnovata fiducia nei listini sviluppati",
+        "key_takeaway": "L'azionario sviluppato mostra una forte resilienza, guidato dai giganti tecnologici e dall'ingresso di nuove aziende legate all'intelligenza artificiale nei principali indici.",
+        "bullets": [
+          "I future USA e le borse europee avanzano grazie al recupero dei titoli legati all'intelligenza artificiale.",
+          "Anthropic e altre quattro aziende entrano nel Nasdaq 100 durante la ricostituzione annuale dell'indice.",
+          "Le Borse europee registrano performance positive con il supporto dei dividendi societari in crescita."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "ANSA Economia",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "Rotazione & Focus Settori",
+        "headline": "Settori tecnologico ed energetico in primo piano tra IA e calo del gas",
+        "key_takeaway": "Opportunità di allocazione tattica sul settore Tech e sulle utility grazie al forte calo dei prezzi del gas naturale in Europa.",
+        "bullets": [
+          "Il gas naturale al Ttf di Amsterdam cede il 7,5% scendendo a 66,3 euro, ai minimi da fine agosto.",
+          "Il settore tech continua a guidare l'interesse degli investitori nonostante le sfide infrastrutturali per i data center.",
+          "I titoli finanziari e industriali beneficiano di solidi utili e dividendi in aumento."
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Bloomberg Markets",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "Oro & Materie Prime",
+        "headline": "Oro in calo per la forza del dollaro e le politiche restrittive della Fed",
+        "key_takeaway": "Il metallo prezioso subisce pressioni ribassiste dovute a un dollaro forte e alle prospettive di tassi alti, riducendo temporaneamente l'appeal dei beni rifugio.",
+        "bullets": [
+          "L'oro registra una flessione settimanale penalizzato dalle politiche restrittive della banca centrale statunitense.",
+          "I dati sull'inflazione USA continuano a dettare la direzione dei metalli preziosi e delle materie prime.",
+          "Gli analisti monitorano le dinamiche di riserva aurea delle banche centrali globali."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Oro & Commodities"
+        ]
+      },
+      {
+        "category": "Mercati Emergenti",
+        "headline": "La Cina mantiene stabili i tassi mentre l'India cede la presidenza BRICS",
+        "key_takeaway": "I mercati emergenti asiatici mantengono un profilo prudente, con la Cina ferma sui tassi di riferimento e l'attenzione rivolta ai flussi commerciali globali.",
+        "bullets": [
+          "La Cina lascia immutati i tassi di riferimento sui prestiti per il diciannovesimo mese consecutivo.",
+          "L'India ha formalmente consegnato la presidenza del blocco BRICS alla Cina.",
+          "L'impatto di un dollaro forte continua a pesare sulle valute e sui flussi di capitale nei paesi emergenti."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Mercati Emergenti"
+        ]
+      },
+      {
+        "category": "Focus Italia",
+        "headline": "Piazza Affari allunga il passo con Stellantis, Fincantieri e il rally di BFF",
+        "key_takeaway": "Il mercato italiano mostra vitalità grazie alle performance dei titoli industriali e bancari, con un calo significativo dei costi energetici a supporto dell'economia reale.",
+        "bullets": [
+          "Milano avanza dell'1% spinta da Stellantis, Fincantieri e dai forti rialzi di BFF Bank dopo l'aumento di capitale.",
+          "I consumi elettrici di Terna registrano un incremento a novembre con nuove installazioni di energia rinnovabile.",
+          "Il settore bancario e industriale italiano evidenzia una solida generazione di utili e dividendi."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "ANSA Economia",
+          "Il Sole 24 Ore - Economia"
+        ]
+      }
+    ],
+    "podcast_script": "Benvenuti al nostro briefing finanziario mattutino per investitori focalizzati sui mercati globali. Oggi esamineremo le notizie principali consultando autorevoli testate come Il Sole 24 Ore Finanza e Economia, ANSA Economia e Mondo, Reuters Business, Bloomberg Markets, Financial Times, Morningstar, MarketWatch, Oro e Commodities, Mercati Emergenti e Investing com Italia. La macro evidenza che guida la seduta odierna vede i mercati azionari globali orientati positivamente verso il rally di fine anno. Nonostante i timori legati a una nuova ondata di debito globale stimata per il duemilaventisette, gli investitori ritrovano fiducia grazie al superamento dei principali ostacoli macroeconomici segnalati da Morgan Stanley. Passando al quadro macroeconomico, i tassi d'interesse e la geopolitica rimangono centrali. I trader obbligazionari guardano già ai dati su inflazione e lavoro del prossimo mese, con i rendimenti dei titoli di Stato americani a dieci anni che restano stabili vicino al cinque percento. In Medio Oriente persistono le tensioni marittime e i conflitti, mentre sul fronte valutario il cambio euro dollaro continua a risentire della forza del biglietto verde e della linea rigida della Federal Reserve. Nel portafoglio azionario globale, i listini sviluppati registrano una decisa ripresa guidata dal settore tecnologico. La recente inclusione di Anthropic e di altre aziende legate all'intelligenza artificiale nel Nasdaq cinquecento conferma la rapidità con cui queste tecnologie si integrano nei mercati finanziari. Sul fronte della rotazione settoriale, spicca il forte calo dei prezzi del gas naturale in Europa, scesi ai minimi dallo scorso agosto al Title Transfer Facility di Amsterdam, offrendo un notevole sollievo alle industrie energivore. Per quanto riguarda le materie prime e i beni rifugio, l'oro subisce una fase di flessione settimanale, penalizzato da un dollaro forte e da un orientamento ancora restrittivo della politica monetaria americana. Nei mercati emergenti, la Cina mantiene fermi i tassi di riferimento per il diciannovesimo mese consecutivo, mentre si registrano importanti passaggi istituzionali come il passaggio della presidenza BRICS dall'India alla Cina. Infine, diamo uno sguardo all'Italia. Piazza Affari avanza dell'uno percento grazie ai rialzi di Stellantis, Fincantieri e al rally di BFF Bank sostenuto dal recente aumento di capitale. Il calo dei costi energetici e la crescita dei consumi certificata da Terna completano un quadro incoruraggiante per l'economia nazionale. Vi ringrazio per l'ascolto e vi auguro una proficua giornata di investimenti."
+  },
+  {
     "date": "2026-12-18",
     "date_label": "18/12/2026",
     "audio_path": "audio/2026-12-18.mp3",
