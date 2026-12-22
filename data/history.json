@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-22",
+    "date_label": "22/12/2026",
+    "audio_path": "audio/2026-12-22.mp3",
+    "day_headline": "Stretta USA sui chip frena il rally: mercati cauti",
+    "market_sentiment": "Misto",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Mercati Emergenti",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "1. Tema del Giorno",
+        "headline": "Nuove restrizioni USA sui semiconduttori scuotono i giganti della tecnologia",
+        "key_takeaway": "La rinnovata escalation tecnologica tra Washington e Pechino impone una gestione prudente delle posizioni ad alto beta nel settore tech.",
+        "bullets": [
+          "Il Congresso USA ha approvato una nuova legislazione restrittiva per bloccare l'export di chip avanzati per l'intelligenza artificiale verso la Cina.",
+          "Le autorità di Pechino hanno convocato i principali produttori locali, tra cui CXMT e YMTC, per valutare l'impatto sulle scorte di macchinari.",
+          "I titoli del comparto semiconduttori, guidati da Nvidia e ASML, registrano forti vendite interrompendo il rally di fine anno sui listini globali."
+        ],
+        "sources": [
+          "Financial Times",
+          "Bloomberg Markets",
+          "MarketWatch Top Stories",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "2. Macro, Tassi & Geopolitica",
+        "headline": "Dollaro solido e inflazione USA nel mirino con cambio sotto pressione",
+        "key_takeaway": "Il dollaro forte e il cambio euro dollaro sotto quota 1,07 invitano a mantenere un'adeguata copertura valutaria sugli asset denominati in valuta statunitense.",
+        "bullets": [
+          "Il cambio euro dollaro scivola sotto 1,07 in attesa della pubblicazione dei nuovi dati sull'inflazione statunitense e della fiducia dei consumatori.",
+          "I rendimenti obbligazionari restano stabili mentre il mercato calibra il percorso di allentamento monetario della Federal Reserve per il prossimo anno.",
+          "Sul fronte geopolitico, l'Ucraina ha nominato Oleksiy Gavrysh nuovo ambasciatore negli Stati Uniti dopo quattro mesi di vacanza della sede diplomatica."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Bloomberg Markets",
+          "Il Sole 24 Ore - Finanza",
+          "ANSA Economia"
+        ]
+      },
+      {
+        "category": "3. Azionario Globale",
+        "headline": "Borse sviluppate contrastate: Wall Street frena mentre l'Europa resiste",
+        "key_takeaway": "La divergenza tra la debolezza del listino americano e la tenuta europea suggerisce di riequilibrare l'esposizione geografica tra USA ed Europa.",
+        "bullets": [
+          "I futures su Wall Street segnalano una battuta d'arresto per l'indice S&P 500, interrompendo una serie positiva di quattro sedute consecutive.",
+          "Le piazze azionarie europee mostrano maggiore resilienza, sostenute dalla forza dei titoli bancari e dei comparti tradizionali rispetto alla tecnologia.",
+          "Sul fronte societario statunitense, Capital One ha annunciato l'acquisizione di Cars.com per 993 milioni di dollari per espandere il credito auto."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Reuters Business",
+          "CNBC Top News",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "4. Rotazione & Focus Settori",
+        "headline": "Banche ed energia in spolvero contro il netto calo del comparto semiconduttori",
+        "key_takeaway": "La rotazione settoriale premia il comparto bancario europeo e i titoli difensivi a scapito dell'indice tecnologico sovrappesato sull'hardware per intelligenza artificiale.",
+        "bullets": [
+          "Il comparto tech e chip subisce pesanti realizzi per i timori di ritorsioni cinesi e per i vincoli normativi alle vendite estere di chipmaker come ASML.",
+          "I titoli bancari guidano i guadagni in Europa beneficiando della tenuta dei margini di interesse e di rinnovate operazioni di consolidamento.",
+          "Il settore energetico recupera terreno con le quotazioni del gas naturale europeo che risalgono verso i 70 euro al megawattora."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "MarketWatch Top Stories",
+          "Financial Times",
+          "ANSA Economia"
+        ]
+      },
+      {
+        "category": "5. Oro & Materie Prime",
+        "headline": "Oro ai minimi di tre settimane complice la forza del dollaro",
+        "key_takeaway": "La correzione tecnica dell'oro offre opportunità di accumulo strategico per portafogli orientati a coperture di medio e lungo termine.",
+        "bullets": [
+          "Il prezzo dell'oro tocca i minimi da quasi tre settimane, penalizzato dall'apprezzamento del biglietto verde prima del dato sui prezzi al consumo USA.",
+          "Le analisi istituzionali di medio termine rimangono costruttive con stime che prospettano target fino a 4.500 dollari l'oncia entro la fine del 2027.",
+          "Le esportazioni di petrolio russo scendono ai minimi da sei settimane per via di problematiche meteorologiche e della pausa negli attacchi alle raffinerie."
+        ],
+        "sources": [
+          "Oro & Commodities",
+          "Reuters Business",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "6. Mercati Emergenti",
+        "headline": "Nuove frizioni tecnologiche tra USA e Cina appesantiscono l'azionario emergente",
+        "key_takeaway": "Mantenere un posizionamento selettivo sugli emergenti, privilegiando i mercati meno esposti alla catena di fornitura tecnologica avanzata.",
+        "bullets": [
+          "L'approvazione delle nuove misure restrittive a Washington riaccende lo scontro commerciale bilaterale e impatta sui semiconduttori asiatici.",
+          "I mercati emergenti risentono del rafforzamento del dollaro e dell'incertezza sulla traiettoria dei tassi di interesse d'oltreoceano.",
+          "In America Latina si segnalano tensioni istituzionali in Brasile sul presidente della Camera e cyber attacchi al commercio al dettaglio in Argentina."
+        ],
+        "sources": [
+          "Financial Times",
+          "Mercati Emergenti",
+          "ANSA Mondo & Geopolitica"
+        ]
+      },
+      {
+        "category": "7. Focus Italia",
+        "headline": "Piazza Affari sale dello 0,7% spinta dal comparto bancario e da Mps",
+        "key_takeaway": "Il comparto azionario italiano conferma la solidità del settore creditizio, mentre l'impennata dei costi energetici richiede cautela sui titoli industriali.",
+        "bullets": [
+          "L'indice FTSE MIB guadagna lo 0,7% con lo spread BTP Bund che rimane stabile in un contesto di liquidità pre-natalizia.",
+          "Banca Monte dei Paschi di Siena al centro della scena grazie all'assoluzione nel processo sui crediti deteriorati e all'adesione di Edizione e Delfin all'Opas.",
+          "I dati Istat di novembre segnalano un'accelerazione record del 50,3% su base annua per i prezzi all'ingrosso di elettricità e gas sul mercato interno."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Il Sole 24 Ore - Economia",
+          "ANSA Economia",
+          "Investing.com Italia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti all'appuntamento quotidiano con i mercati finanziari di martedì ventidue dicembre duemilaventisei. Il nostro monitoraggio si basa sull'analisi approfondita delle notizie fornite da Il Sole ventiquattro Ore Finanza, Il Sole ventiquattro Ore Economia, Ansa Economia, Ansa Mondo e Geopolitica, Reuters Business, Bloomberg Markets, Financial Times, Cnbc, MarketWatch, Investing punto com Italia e le rassegne specializzate su Oro e Mercati Emergenti. La macro evidenza che catalizza l'attenzione degli operatori è la nuova stretta approvata dal Congresso degli Stati Uniti sull'esportazione di tecnologie critiche verso la Cina, focalizzata sui semiconduttori avanzati per l'intelligenza artificiale. Questa decisione legislativa ha interrotto bruscamente la serie positiva di Wall Street e riacceso le tensioni commerciali tra Washington e Pechino, portando le autorità cinesi a convocare d'urgenza i vertici delle principali aziende locali produttrici di microchip. Passando al quadro macroeconomico, monetario e geopolitico, il dollaro statunitense mostra una decisa intonazione rialzista, spingendo il cambio euro dollaro al di sotto della soglia di uno virgola zero sette. Gli investitori attendono i dati imminenti sull'inflazione e sulla fiducia dei consumatori americani per decifrare il ritmo con cui la Federal Reserve gestirà i tassi d'interesse nei primi mesi del nuovo anno. Sul versante geopolitico, mentre si registra la nomina del nuovo ambasciatore ucraino a Washington, la cautela domina i tavoli negoziali internazionali. Nel portafoglio azionario globale, la seduta si caratterizza per una netta divergenza tra le due sponde dell'Atlantico. I contratti derivati su Wall Street puntano al ribasso per l'indice Esse e Pi cinquecento, condizionati dal selloff sui giganti dei chip come Nvidia e la collegata europea Asml. Al contrario, i listini azionari europei mostrano un'ottima tenuta, guidati da una rotazione settoriale che premia i titoli bancari e difensivi rispetto al comparto tecnologico. Nel settore corporate d'oltreoceano si segnala inoltre l'acquisizione di Cars punto com da parte di Capital One per quasi un miliardo di dollari nel credito al consumo automobilistico. Guardando ai beni rifugio e alle materie prime, l'oro arretra toccando i minimi delle ultime tre settimane a causa della forza del biglietto verde e della tenuta dei tassi reali, sebbene le case d'affari internazionali continuino a stimare target ambiziosi per il metallo giallo nel medio periodo. Il petrolio registra variazioni contenute, sostenuto dal calo ai minimi di sei settimane delle esportazioni di greggio russo. Per i mercati emergenti, l'acuirsi dello scontro sui semiconduttori pesa sui listini asiatici, mentre il rafforzamento della valuta statunitense rinnova le pressioni sui debiti sovrani dell'area in via di sviluppo, con l'America Latina che fa i conti anche con instabilità istituzionali in Brasile e disagi informatici al commercio in Argentina. Chiudiamo infine con il focus dedicato all'Italia. Piazza Affari si muove in territorio ampiamente positivo, con il listino principale in progresso di circa lo zero virgola sette per cento e un differenziale di rendimento tra Btp e Bund perfettamente sotto controllo. A sostenere la borsa milanese è il comparto creditizio, trainato dalle novità su Banca Monte dei Paschi di Siena, favorita dall'assoluzione definitiva nel processo sui crediti deteriorati e dall'adesione dei grandi azionisti Edizione e Delfin all'offerta pubblica. Resta tuttavia un elemento di vigilanza sul fronte macroeconomico interno, evidenziato dalle ultime rilevazioni dell'Istat che registrano un rincaro del cinquanta virgola tre per cento su base annua nei prezzi di gas ed elettricità. Per oggi è tutto, grazie per l'ascolto e buon proseguimento di giornata."
+  },
+  {
     "date": "2026-12-21",
     "date_label": "21/12/2026",
     "audio_path": "audio/2026-12-21.mp3",
