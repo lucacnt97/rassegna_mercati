@@ -1,5 +1,128 @@
 [
   {
+    "date": "2026-12-23",
+    "date_label": "23/12/2026",
+    "audio_path": "audio/2026-12-23.mp3",
+    "day_headline": "I listini europei ignorano Wall Street e puntano all'attesa sull'inflazione Usa",
+    "market_sentiment": "Misto",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "Morningstar",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "Tema del Giorno",
+        "headline": "I listini europei tengono il rally natalizio in attesa dei dati inflazione Usa",
+        "key_takeaway": "L'azionario europeo mostra resilienza nonostante i timori sul settore tecnologico e le tensioni energetiche globali.",
+        "bullets": [
+          "Le borse europee ignorano le pressioni ribassiste registrate a Wall Street e in Asia",
+          "Gli investitori attendono il report cruciale sull'inflazione statunitense per capire le prossime mosse della Federal Reserve",
+          "A Piazza Affari il listino accelera grazie alla spinta del settore bancario"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "Macro, Tassi & Geopolitica",
+        "headline": "Geopolitica energetica e attesa inflazione dettano la linea monetaria",
+        "key_takeaway": "La stabilità dei tassi e il monitoraggio dei rischi geopolitici in Medio Oriente restano i driver chiave per il cambio e le obbligazioni.",
+        "bullets": [
+          "Il mercato attende il dato sull'inflazione Usa per valutare la decisione sui tassi della Federal Reserve del prossimo mese",
+          "Il conflitto e le tensioni in Medio Oriente continuano a condizionare i flussi energetici e i prezzi del petrolio",
+          "Il Cremlino avverte su possibili violazioni della tregua natalizia in Ucraina"
+        ],
+        "sources": [
+          "Reuters Business",
+          "ANSA Mondo & Geopolitica",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "Azionario Globale",
+        "headline": "Wall Street frena sui dubbi legati all'intelligenza artificiale e ai costi energetici",
+        "key_takeaway": "La volatilità sui titoli tech globali impone prudenza nella selezione dei titoli core in portafoglio.",
+        "bullets": [
+          "Wall Street ha chiuso in calo a causa dei crescenti dubbi sulla sostenibilità delle spese e dei margini nell'Intelligenza Artificiale",
+          "I mercati sviluppati europei mantengono un tono positivo guidati dai titoli finanziari",
+          "Il bilancio del 2026 evidenzia forti divergenze tra settori vincenti e comparti in sofferenza come automotive e lusso"
+        ],
+        "sources": [
+          "Reuters Business",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "Rotazione & Focus Settori",
+        "headline": "Banche in evidenza a Milano, pressioni sui costi e sui colossi tecnologici",
+        "key_takeaway": "Il settore finanziario europeo sovraperforma, mentre il comparto tecnologico sconta timori di bolla e costi di gestione in aumento.",
+        "bullets": [
+          "Le banche guidano i rialzi a Piazza Affari, sostenute anche da importanti operazioni di ristrutturazione degli Npl",
+          "Il settore tech affronta un esame severo sulla redditività degli investimenti in IA, con McKinsey e altre aziende che frenano le spese",
+          "Il comparto energetico e le rinnovabili attraggono nuovi investimenti in storage con il progetto di Edison e Zelestra in Campania"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "ANSA Economia",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "Oro & Materie Prime",
+        "headline": "L'oro consolida i recenti movimenti frenato dal petrolio volatile",
+        "key_takeaway": "Il metallo prezioso mantiene il proprio valore difensivo in attesa di indicazioni macroeconomiche certe dagli Stati Uniti.",
+        "bullets": [
+          "L'oro tiene le posizioni nonostante il recupero parziale del petrolio e la cautela prima dell'inflazione Usa",
+          "Il mercato delle commodity monitora attentamente le previsioni per il 2027 elaborate dal World Gold Council",
+          "La volatilità energetica riflette i rischi sulle rotte di approvvigionamento di Gnl e petrolio"
+        ],
+        "sources": [
+          "Reuters Business",
+          "Oro & Commodities"
+        ]
+      },
+      {
+        "category": "Mercati Emergenti",
+        "headline": "La Cina stringe la morsa fiscale e valuta restrizioni sulle terre rare",
+        "key_takeaway": "I mercati emergenti asiatici restano esposti alle tensioni commerciali e alle politiche fiscali interne di Pechino.",
+        "bullets": [
+          "Pechino valuta nuove restrizioni sulle esportazioni di terre rare in risposta alle normative sui chip degli Stati Uniti",
+          "Le autorità cinesi intensificano i controlli fiscali sui grandi patrimoni della ricchezza offshore",
+          "I mercati asiatici rimangono cauti in attesa degli sviluppi normativi sul commercio internazionale"
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Morningstar"
+        ]
+      },
+      {
+        "category": "Focus Italia",
+        "headline": "Piazza Affari accelera con il comparto bancario e l'export extra Unione Europea in crescita",
+        "key_takeaway": "L'economia italiana mostra segnali di resilienza sui mercati esteri, accompagnata da dinamiche vivaci nel settore creditizio.",
+        "bullets": [
+          "L'indice di Piazza Affari accelera con un rialzo dell'uno virgola tredici percento trainato dalle banche e da Stellantis",
+          "L'Istat certifica la crescita dell'export extra Unione Europea a novembre con un più dodici virgola cinque percento su base annua",
+          "Banca Ifis cede a Hoist Finance il settantacinque percento dei propri Npl in un'operazione da un miliardo di euro"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "ANSA Economia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al nostro briefing finanziario mattutino di martedì 23 dicembre 2026. Per la preparazione di questa puntata abbiamo consultato Il Sole 24 Ore Finanza e Economia, ANSA Economia e Mondo, Reuters Business, Bloomberg Markets, Financial Times, Morningstar, MarketWatch, Oro e Commodities e Investing.com Italia. Apriamo la nostra analisi odierna osservando come i listini azionari europei stiano mostrando una notevole resilienza, ignorando le recenti pressioni ribassiste arrivate da Wall Street e dall'Asia. L'attenzione degli investitori di tutto il mondo è ora focalizzata sull'imminente pubblicazione del report sull'inflazione negli Stati Uniti, un dato chiave che aiuterà a definire le prossime decisioni della Federal Reserve sui tassi di interesse. Sul fronte macroeconomico e geopolitico, la tensione sui mercati energetici resta alta a causa dei rischi legati alle rotte in Medio Oriente, mentre il Cremlino mantiene alta la guardia sulla situazione in Ucraina. Passando all'analisi del portafoglio globale, i listini sviluppati statunitensi hanno registrato una frenata penalizzati dai crescenti dubbi sulla sostenibilità dei costi legati all'Intelligenza Artificiale, un tema evidenziato anche dalle recenti scelte di grandi società di consulenza nel frenare le spese superflue. Nel comparto settoriale, in Europa assistiamo a una chiara divergenza: da un lato le banche e i titoli finanziari continuano a sostenere i listini, mentre dall'altro permangono le difficoltà per i settori ciclici come l'automotive e il lusso. Per quanto riguarda le materie prime e i beni rifugio, l'oro consolida le proprie posizioni, difendendosi nonostante la volatilità del petrolio e rimanendo un asset fondamentale per la protezione del portafoglio in attesa dei dati macro Usa. Spostandoci sui mercati emergenti, la Cina torna protagonista con la valutazione di nuove restrizioni sulle esportazioni di terre rare e l'intensificarsi dei controlli fiscali sui grandi patrimoni, mantenendo alta la selettività necessaria per gli investitori in Asia. Chiudiamo infine con il nostro Focus Italia: Piazza Affari si muove in deciso rialzo, con il settore bancario in evidenza grazie anche a importanti operazioni straordinarie come la cessione di crediti deteriorati da parte di Banca Ifis, mentre i dati Istat confermano la vitalità dell'export extra Unione Europea registrato a novembre. Vi auguro un ottimo proseguimento di giornata e un buon investimento."
+  },
+  {
     "date": "2026-12-22",
     "date_label": "22/12/2026",
     "audio_path": "audio/2026-12-22.mp3",
