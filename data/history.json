@@ -1,5 +1,125 @@
 [
   {
+    "date": "2026-12-24",
+    "date_label": "24/12/2026",
+    "audio_path": "audio/2026-12-24.mp3",
+    "day_headline": "Wall Street rimbalza sull'intelligenza artificiale e la tregua in Ucraina",
+    "market_sentiment": "Risk-On",
+    "active_sources": [
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Bloomberg Markets",
+      "Financial Times",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "Tema del Giorno",
+        "headline": "I mercati festeggiano la ripresa dell'intelligenza artificiale e le notizie di tregua",
+        "key_takeaway": "Il sentiment globale torna positivo grazie al rally dei titoli tecnologici e alle prospettive di una proroga del cessate il fuoco in Ucraina.",
+        "bullets": [
+          "L'indice S and P cinquecento punta al secondo guadagno settimanale consecutivo.",
+          "Leader europei e internazionali spingono per estendere la tregua in Ucraina fino all'otto gennaio.",
+          "Il ritorno dell'appetito per il rischio sostiene i listini azionari globali prima delle festività."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "ANSA Mondo & Geopolitica"
+        ]
+      },
+      {
+        "category": "Macro, Tassi & Geopolitica",
+        "headline": "Gas in calo e accordi energetici transatlantici stabilizzano il quadro macro",
+        "key_takeaway": "Il prezzo del gas naturale scende sotto i sessantacinque euro al megawattora, allentando le pressioni inflazionistiche in Europa.",
+        "bullets": [
+          "Il gas naturale inverte la rotta e cede il due virgola quattro per cento, toccando i minimi da agosto.",
+          "Accordo tra Stati Uniti e Unione Europea per la vendita di quarantacinque miliardi di dollari di gas naturale liquefatto.",
+          "Le banche centrali restano al centro dell'attenzione con valutazioni sui prossimi tagli dei tassi d'interesse nel duemilaventisette."
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "Azionario Globale",
+        "headline": "Wall Street e l'Europa guidate dalla tecnologia e dal record di buyback",
+        "key_takeaway": "I mercati azionari sviluppati beneficiano del recupero del settore tecnologico e dei volumi record di riacquisto di azioni proprie.",
+        "bullets": [
+          "I riacquisti di azioni proprie a Wall Street hanno raggiunto il record di mille e duecento miliardi di dollari.",
+          "I titoli legati all'intelligenza artificiale trainano il listino statunitense verso la fine dell'anno.",
+          "Borse europee in lieve rialzo con tenuta dei titoli industriali e del settore lusso."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Financial Times",
+          "ANSA Economia"
+        ]
+      },
+      {
+        "category": "Rotazione & Focus Settori",
+        "headline": "Intelligenza artificiale, semiconduttori ed energia al centro della rotazione",
+        "key_takeaway": "La spesa in tecnologia e semiconduttori continua a guidare la performance dei portafogli azionari orientati alla crescita.",
+        "bullets": [
+          "I titoli dei semiconduttori e dell'hardware compensano il rallentamento della spesa dei colossi tecnologici.",
+          "Il settore energetico e le infrastrutture per le rinnovabili registrano forti investimenti, guidati anche dal mercato delle batterie.",
+          "Attenzione ai titoli della difesa e della cybersecurity in vista delle nuove sfide digitali."
+        ],
+        "sources": [
+          "Financial Times",
+          "Il Sole 24 Ore - Economia",
+          "CNBC Top News"
+        ]
+      },
+      {
+        "category": "Oro & Materie Prime",
+        "headline": "L'oro avanza mentre il petrolio scende e i mercati valutano i tassi",
+        "key_takeaway": "Il metallo prezioso beneficia delle aspettative di un atteggiamento più accomodante della Federal Reserve nel prossimo anno.",
+        "bullets": [
+          "Le quotazioni dell'oro salgono nonostante la debolezza del prezzo del petrolio sui mercati internazionali.",
+          "I trader monitorano i tassi reali e le mosse future delle banche centrali sui tassi d'interesse.",
+          "I futures sul mais registrano un moderato rialzo grazie alla forza delle esportazioni statunitensi."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "Mercati Emergenti",
+        "headline": "Emergenti tra sfide infrastrutturali e impatto della politica commerciale",
+        "key_takeaway": "La selettività rimane la chiave per investire nei mercati emergenti, monitorando i consumi interni e le tensioni sui dazi.",
+        "bullets": [
+          "Eventi locali e problemi infrastrutturali condizionano temporaneamente alcuni mercati chiave in America Latina.",
+          "La stabilità del dollaro continua a giocare un ruolo cruciale sui flussi di capitale verso i paesi emergenti.",
+          "Opportunità selettive nei segmenti fintech e manifatturiero in Asia."
+        ],
+        "sources": [
+          "ANSA Mondo & Geopolitica",
+          "Investing.com Italia"
+        ]
+      },
+      {
+        "category": "Focus Italia",
+        "headline": "Piazza Affari tra investimenti industriali, transizione energetica e automotive",
+        "key_takeaway": "L'Italia accelera sugli investimenti in rinnovabili e reti elettriche, mentre resta alta l'attenzione sul futuro del comparto auto.",
+        "bullets": [
+          "Grandi operazioni nel settore delle batterie e delle rinnovabili con Erg, Edison e Sonnedix dopo l'asta Terna.",
+          "Stellantis mostra buona tenuta a Parigi, mentre proseguono i tavoli istituzionali sul futuro degli stabilimenti italiani.",
+          "Il mercato guarda con interesse agli incentivi per le comunità energetiche e alle misure per il credito d'imposta al Sud."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Economia",
+          "ANSA Economia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al nostro consueto briefing finanziario mattutino. Per la puntata di oggi, ventiquattro dicembre duemilaventisei, abbiamo analizzato e sintetizzato le informazioni provenienti dalle principali testate finanziarie e internazionali, tra cui Il Sole 24 Ore Economia, ANSA Economia, ANSA Mondo e Geopolitica, Bloomberg Markets, Financial Times, CNBC Top News, MarketWatch Top Stories e Investing.com Italia. Apriamo la nostra analisi con la macro-evidenza della giornata: i mercati globali mostrano un deciso ritorno dell'appetito per il rischio, guidati da un solido rimbalzo dei titoli legati all'intelligenza artificiale e dalle notizie incoraggianti che arrivano dal fronte geopolitico. L'indice S and P cinquecento si avvia infatti a registrare il secondo guadagno settimanale consecutivo, sostenuto anche dalle aspettative di una proroga del cessate il fuoco in Ucraina fino all'otto gennaio, una tregua fortemente caldeggiata dai leader europei e internazionali come opportunità per costruire una pace duratura. Passando al quadro macroeconomico, energetico e valutario, registriamo un dato estremamente positivo per l'Europa: il prezzo del gas naturale inverte la rotta e cede il due virgola quattro per cento, scendendo sotto la soglia psicologica dei sessantacinque euro al megawattora e toccando i minimi dallo scorso mese di agosto. Questo calo allenta notevolmente le pressioni sui costi energetici industriali e familiari, in un contesto in cui gli Stati Uniti e l'Unione Europea hanno definito nuovi accordi per la fornitura di gas naturale liquefatto. Le banche centrali, e in particolare la Federal Reserve, restano al centro dell'attenzione degli investitori, con i mercati che prezzano le future mosse sui tassi d'interesse in vista del duemilaventisette. Entrando nel dettaglio del portafoglio globale e dei listini azionari sviluppati, Wall Street e l'Europa continuano a beneficiare di fondamentali solidi, evidenziati anche dal record storico di riacquisti di azioni proprie negli Stati Uniti, che hanno superato quota milleduecento miliardi di dollari nonostante gli ingenti investimenti in tecnologia. Dal punto di vista della rotazione settoriale, i titoli legati ai semiconduttori, all'hardware e all'intelligenza artificiale continuano a sovraperformare, compensando ampiamente le fasi di transizione dei grandi colossi tecnologici. Particolare dinamismo si osserva anche nel settore della difesa, della cybersecurity e della transizione energetica. Per quanto riguarda le materie prime e i metalli preziosi, l'oro registra nuovi progressi, sostenuto dalle aspettative di un atteggiamento più accomodante da parte della Banca Centrale Americana e da una fase di debolezza del mercato petrolifero, che vede i prezzi del greggio in calo. Nei mercati emergenti, la selettività rimane la strategia migliore: i flussi risentono dell'andamento del dollaro e delle dinamiche locali, con l'Asia che continua a offrire opportunità nei segmenti tecnologici e finanziari avanzati, pur fronteggiando sfide infrastrutturali in alcune aree dell'America Latina. Chiudiamo la nostra rassegna con un focus sull'Italia e su Piazza Affari. Il mercato italiano si muove in sintonia con il clima europeo, trainato dai forti investimenti nella transizione energetica, come dimostrano le recenti operazioni nel settore delle batterie e delle rinnovabili da parte di operatori come Erg, Edison e Sonnedix, all'indomani della storica asta Terna. Nel settore industriale e automotive, Stellantis mantiene una buona tenuta borsistica, mentre restano al centro del dibattito politico ed economico i tavoli di confronto sul futuro degli stabilimenti produttivi e il supporto alle filiere nazionali. Con questo quadro di mercato improntato a un moderato ottimismo per la fine dell'anno, vi auguro un ottimo proseguimento di giornata e un eccellente ascolto dei nostri approfondimenti."
+  },
+  {
     "date": "2026-12-23",
     "date_label": "23/12/2026",
     "audio_path": "audio/2026-12-23.mp3",
