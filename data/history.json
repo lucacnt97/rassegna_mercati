@@ -1,5 +1,137 @@
 [
   {
+    "date": "2026-12-25",
+    "date_label": "25/12/2026",
+    "audio_path": "audio/2026-12-25.mp3",
+    "day_headline": "Stretta USA sui chip e rialzo di Wall Street alla vigilia",
+    "market_sentiment": "Misto",
+    "active_sources": [
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "Morningstar",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "1. Tema del Giorno",
+        "headline": "Nuove restrizioni USA sui semiconduttori accendono le tensioni commerciali con Pechino",
+        "key_takeaway": "Mantenere esposizione bilanciata sui semiconduttori globali, privilegiando attori con filiere diversificate e resilienza geopolitica.",
+        "bullets": [
+          "L'amministrazione Trump prepara la firma su nuove restrizioni all'export di microchip avanzati verso la Cina.",
+          "Pechino replica preannunciando contromisure decise per proteggere l'industria tecnologica nazionale.",
+          "Singapore avvia procedimenti penali contro Megaspeed per triangolazioni illecite di chip Nvidia.",
+          "I mercati sviluppati hanno comunque assorbito la notizia chiudendo la seduta pre-natalizia in territorio positivo."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Investing.com Italia"
+        ]
+      },
+      {
+        "category": "2. Macro, Tassi & Geopolitica",
+        "headline": "Inflazione a Tokyo spinge la BoJ, mentre salgono le tensioni nell'Europa orientale",
+        "key_takeaway": "La divergenza monetaria tra Federal Reserve e Banca del Giappone sostiene lo yen e stabilizza il cambio euro dollaro.",
+        "bullets": [
+          "L'inflazione core di Tokyo tocca i massimi da diciotto mesi, rafforzando l'ipotesi di nuovi rialzi dei tassi da parte della Bank of Japan.",
+          "Dollaro statunitense in lieve flessione sul paniere globale con cambio euro dollaro che consolida sui recenti livelli.",
+          "Finlandia conferma l'abbattimento di un vettore aereo identificato come missile russo entrato nello spazio aereo della nazione.",
+          "Nuovi raid colpiscono la rete termica di Kiev lasciando oltre duemila abitazioni senza riscaldamento."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Bloomberg Markets",
+          "ANSA Mondo & Geopolitica"
+        ]
+      },
+      {
+        "category": "3. Azionario Globale",
+        "headline": "Wall Street archivia la vigilia in rialzo trainata dalle megacap tecnologiche",
+        "key_takeaway": "La tenuta dei mercati sviluppati a fine anno conferma la solidità dell'asset allocation azionaria core nei portafogli internazionali.",
+        "bullets": [
+          "Seduta pre-natalizia positiva a New York sostenuta dagli acquisti sulle grandi capitalizzazioni e da un cauto ottimismo commerciale.",
+          "Borse europee chiuse per le festività dopo aver archiviato una sequenza di scambi caratterizzata da volumi ridotti.",
+          "Scambi festivi e liquidità sottile amplificano i movimenti intra-day sui derivati azionari.",
+          "Gli indici azionari globali mantengono un'impostazione costruttiva in chiusura d'esercizio 2026."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Morningstar"
+        ]
+      },
+      {
+        "category": "4. Rotazione & Focus Settori",
+        "headline": "Cybersecurity e AI in prima linea, mentre il lusso affronta divergenze interne",
+        "key_takeaway": "Privilegiare il comparto cybersecurity e l'ospitalità premium rispetto al lusso retail e alla moda tradizionale.",
+        "bullets": [
+          "Cresce la domanda istituzionale di sicurezza informatica per contrastare la proliferazione di attacchi basati su intelligenza artificiale.",
+          "Settore lusso polarizzato: l'hôtellerie a cinque stelle registra tariffe record mentre i marchi fashion subiscono un netto calo della domanda.",
+          "Michael Burry entra nel capitale del principale costruttore residenziale britannico Barratt e scommette sui vini d'annata.",
+          "Il comparto dei semiconduttori registra volatilità in scia ai controlli governativi sulle catene di fornitura verso la Cina."
+        ],
+        "sources": [
+          "CNBC Top News",
+          "Financial Times",
+          "Reuters Business",
+          "Investing.com Italia"
+        ]
+      },
+      {
+        "category": "5. Oro & Materie Prime",
+        "headline": "Oro contrastato a fine anno, greggio calmo nonostante le tensioni in Medio Oriente",
+        "key_takeaway": "Conservare la quota strategica di oro in portafoglio come copertura macroeconomica pur considerando tassi reali ancora restrittivi.",
+        "bullets": [
+          "Il metallo prezioso conclude un 2026 di forte volatilità segnato da acquisti record delle banche centrali e incertezza sui tassi.",
+          "Prezzi dell'oro e dell'argento sotto pressione sui mercati asiatici per il timore di politiche monetarie prolungatamente restrittive.",
+          "Le quotazioni del petrolio rimangono stabili e ben lontane dai timori di fiammata a centocinquanta dollari al barile nonostante la crisi iraniana.",
+          "I maggiori costi di rotta per le compagnie aeree nel Golfo non si sono tradotti in shock sistemici sui prezzi energetici."
+        ],
+        "sources": [
+          "Oro & Commodities",
+          "Bloomberg Markets",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "6. Mercati Emergenti",
+        "headline": "La banca centrale cinese monitora i bond sovrani sui minimi storici di rendimento",
+        "key_takeaway": "Mantenere un profilo prudente sui mercati emergenti asiatici a causa della pressione sui margini tech e del rally obbligazionario cinese.",
+        "bullets": [
+          "La People's Bank of China avverte sui rischi nel mercato del debito sovrano dopo la discesa dei tassi a livelli minimi record.",
+          "Pechino fronteggia un'ondata di restrizioni tecnologiche esterne mentre l'attività economica richiede ulteriori stimoli monetari.",
+          "In Corea del Sud aumentano i timori sulla sicurezza dei dati personali in seguito a complessi attacchi informatici con AI.",
+          "La debolezza del dollaro allenta temporaneamente la pressione finanziaria sui paesi emergenti dell'Asia e dell'America Latina."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Investing.com Italia",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "7. Focus Italia",
+        "headline": "Piazza Affari in pausa natalizia, caso Antitrust sul lusso e vigilanza sul debito",
+        "key_takeaway": "Stabilità per BTP e azionario domestico, ma attenzione alle implicazioni reputazionali sui marchi della moda e dei consumi.",
+        "bullets": [
+          "Borsa Italiana e mercato obbligazionario secondario chiusi per la festività di Natale, spread BTP Bund stabile sui recenti minimi di periodo.",
+          "Esposto del Codacons all'Autorità Garante della Concorrenza e del Mercato su presunte pratiche scorrette nelle vendite di borse Gucci.",
+          "Attesa per le prime aste di debito pubblico del Tesoro previste per la riapertura post festiva.",
+          "I consumi natalizi interni evidenziano selettività da parte delle famiglie italiane, orientate verso servizi ed esperienze."
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Investing.com Italia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti all'appuntamento con il briefing finanziario mattutino per gli investitori europei, oggi giovedì venticinque dicembre duemilaventisei. La rassegna odierna è stata elaborata analizzando i contributi e i lanci informativi di ANSA Economia, ANSA Mondo e Geopolitica, Reuters Business, Bloomberg Markets, Financial Times, Morningstar, CNBC Top News, MarketWatch Top Stories, Oro e Commodities e Investing punto com Italia. In questa giornata festiva, il fatto macroeconomico di maggior rilievo è la nuova accelerazione nelle tensioni commerciali e tecnologiche tra Stati Uniti e Cina. L'amministrazione Trump si appresta a varare una stretta incisiva sull'esportazione di semiconduttori avanzati verso Pechino, con l'accusa di aggiramento delle normative che ha già portato a procedimenti giudiziari a Singapore su canali paralleli di fornitura di chip Nvidia. La reazione della Cina non si è fatta attendere, con la promessa di decise contromisure a tutela della propria industria. Sul fronte macroeconomico, monetario e geopolitico, il dollaro statunitense ha mostrato un lieve arretramento, consentendo al cambio euro dollaro di mantenersi stabile e consolidare le posizioni recenti. In Asia, il dato sull'inflazione core di Tokyo, salita ai massimi da diciotto mesi, rafforza le aspettative di una Banca del Giappone determinata a proseguire sul percorso di normalizzazione e rialzo dei tassi d'interesse. Sul piano della sicurezza internazionale, la Finlandia ha confermato l'intercettazione e l'abbattimento di un vettore missilistico di provenienza russa nel proprio spazio aereo, mentre in Ucraina nuovi attacchi hanno danneggiato pesantemente la rete di riscaldamento a Kiev, evidenziando come i rischi geopolitici restino un fattore da monitorare attentamente. Passando all'analisi del portafoglio globale, la seduta pre-natalizia di Wall Street ha mostrato una notevole resilienza, chiudendo in positivo grazie alla tenuta delle grandi aziende tecnologiche ad alta capitalizzazione e a un generale ottimismo sulle prospettive di crescita. I volumi tipicamente contenuti del periodo natalizio amplificano i movimenti, ma l'assetto complessivo dei mercati sviluppati rimane solido. A livello settoriale, si delinea una chiara rotazione verso il comparto della sicurezza informatica, spinto dall'aumento degli attacchi orchestrati tramite intelligenza artificiale. Segnali contrastanti arrivano invece dai consumi e dal lusso, dove il turismo di fascia altissima e le strutture alberghiere a cinque stelle continuano a macinare ricavi e tariffe da record, mentre il settore della moda d'alta gamma patisce una debolezza prolungata della domanda. Nello spazio delle materie prime, l'oro si avvia a concludere un anno ad alta intensità caratterizzato da massicci acquisti strategici da parte delle banche centrali, sebbene nel breve termine i prezzi risentano delle aspettative di tassi reali ancora restrittivi. Sul petrolio, la notizia più rilevante evidenziata dagli analisti è la sorprendente stabilità dei corsi, rimasti lontani dai picchi allarmistici previsti in caso di allargamento del conflitto con l'Iran. Per quanto riguarda i mercati emergenti, l'attenzione resta concentrata su Pechino, dove la People's Bank of China ha lanciato un monito esplicito contro la speculazione sui titoli governativi dopo che i rendimenti sono scivolati a livelli minimi storici, segno evidente di una domanda di beni rifugio e di un'economia che fatica a ritrovare slancio senza supporti fiscali massicci. Chiudiamo rapidamente con una panoramica sull'Italia, dove Piazza Affari e il mercato secondario dei BTP sono chiusi per le festività natalizie dopo una fase di stabilità positiva dello spread rispetto al Bund tedesco. A tenere banco nel contesto aziendale italiano è l'esposto antitrust promosso nei confronti delle strategie di vendita nel settore della pelletteria di lusso, a conferma di come la trasparenza e la tutela del consumatore rappresentino variabili sempre più centrali per le valutazioni dei marchi d'eccellenza. Per questa mattina è tutto, vi auguro una serena giornata di festa e vi do appuntamento a domani per un nuovo aggiornamento sui mercati."
+  },
+  {
     "date": "2026-12-24",
     "date_label": "24/12/2026",
     "audio_path": "audio/2026-12-24.mp3",
