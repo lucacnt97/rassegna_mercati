@@ -1,5 +1,132 @@
 [
   {
+    "date": "2026-12-28",
+    "date_label": "28/12/2026",
+    "audio_path": "audio/2026-12-28.mp3",
+    "day_headline": "Attacco Usa a Cuba e tensioni sui semiconduttori scuotono i mercati",
+    "market_sentiment": "Risk-Off",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Mercati Emergenti",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "Tema del Giorno",
+        "headline": "Gli Stati Uniti lanciano un attacco mirato su Cuba aprendo l'ultima settimana dell'anno",
+        "key_takeaway": "L'escalation geopolitica nei Caraibi e i timori sui chip frenano i listini globali e spingono il dollaro.",
+        "bullets": [
+          "Il presidente Trump ha confermato un attacco di precisione contro strutture militari e cantieri navali a L'Avana.",
+          "I mercati azionari globali hanno registrato cali nei futures, con l'indice S and P cinquecento in flessione dello zero virgola sei percento.",
+          "Le tensioni geopolitiche si sommano ai timori persistenti sulle nuove restrizioni tecnologiche e sull'export di semiconduttori."
+        ],
+        "sources": [
+          "Financial Times",
+          "Bloomberg Markets",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "Macro, Tassi & Geopolitica",
+        "headline": "Geopolitica rovente e scontro aperto tra la Casa Bianca e la Federal Reserve",
+        "key_takeaway": "Il dollaro si rafforza grazie al ruolo di bene rifugio, mentre la divergenza sulle banche centrali alimenta la volatilità.",
+        "bullets": [
+          "Donald Trump ha definito la Federal Reserve il nemico numero uno del paese, tornando a invocare tagli aggressivi dei tassi.",
+          "Le reazioni internazionali all'azione su Cuba variano dalla preoccupazione di Londra alla netta condanna del Messico e della Francia.",
+          "Il cambio euro dollaro risente della forza del biglietto verde spinto dalla domanda di beni rifugio e dalle tensioni energetiche."
+        ],
+        "sources": [
+          "ANSA Mondo & Geopolitica",
+          "CNBC Top News",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "Azionario Globale",
+        "headline": "I listini sviluppati cedono terreno appesantiti dai timori tecnologici e geopolitici",
+        "key_takeaway": "La cautela domina Wall Street e l'Europa nell'ultima ottava del duemilaventisei, nonostante robusti flussi nei fondi globali.",
+        "bullets": [
+          "I fondi azionari globali hanno comunque registrato i maggiori afflussi settimanali delle ultime cinque settimane.",
+          "I futures azionari statunitensi sono scambiati in territorio negativo a causa della combinazione tra raid a L'Avana e restrizioni sui chip.",
+          "Le Borse europee affrontano scambi ridotti con una prevalenza di vendite sui titoli legati ai semiconduttori."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Bloomberg Markets",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "Rotazione & Focus Settori",
+        "headline": "Pressione sul settore Tech e sui semiconduttori, energia sostenuta dal greggio",
+        "key_takeaway": "I titoli tecnologici soffrono per i vincoli sui chip, mentre l'energia beneficia dei rincari di petrolio e gas.",
+        "bullets": [
+          "Il settore dei semiconduttori e del tech subisce pressioni ribassiste dopo la conferma delle restrizioni all'export verso la Cina.",
+          "Il petrolio greggio Wties sale sopra gli ottantuno dollari e il gas naturale supera i sessantacinque euro per effetto dei rischi geopolitici.",
+          "In evidenza la resilienza di grandi player industriali e energetici nei mercati sviluppati."
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Bloomberg Markets",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "Oro & Materie Prime",
+        "headline": "L'oro flette per il terzo}`);i}``` vagliando il dollaro forte e la pressione azionaria",
+        "key_takeaway": "Il metallo prezioso corregge a breve termine ma resta al centro delle attese di recupero per la fine del duemilaventisette.",
+        "bullets": [
+          "I prezzi globali dell'oro registrano la terza settimana consecutiva di calo penalizzati dalla forza del dollaro.",
+          "Gli investitori monitorano la volatilità del mercato dei prestiti in lingotti in India che ha subito scossoni nel corso dell'anno.",
+          "Le previsioni di Wall Street indicano ancora un ritorno dell'oro verso i quattromilacinquecento dollari l'oncia entro la fine del duemilaventisette."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Oro & Commodities",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "Mercati Emergenti",
+        "headline": "Asset emergenti sotto pressione tra attacco a Cuba e attacchi informatici in Cina",
+        "key_takeaway": "La combinazione di tensioni geopolitiche e restrizioni tecnologiche frena l'Asia e i mercati emergenti.",
+        "bullets": [
+          "Le attività dei mercati emergenti arretrano dopo l'intervento militare Usa e le strette sull'accesso ai chip avanzati per Pechino.",
+          "Oltre cinquanta società di pagamento cinesi sono state colpite da un attacco informatico basato su intelligenza artificiale.",
+          "L'India continua a mostrare vantaggi strutturali di lungo periodo pur affrontando la volatilità del comparto delle materie prime."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Bloomberg Markets",
+          "Mercati Emergenti"
+        ]
+      },
+      {
+        "category": "Focus Italia",
+        "headline": "Piazza Affari chiude in lieve rialzo con scambi ridotti e acquisti sui big",
+        "key_takeaway": "La Borsa di Milano mostra resilienza con volumi sottili, sostenuta da acquisti su energia e difesa.",
+        "bullets": [
+          "L'indice di Milano ha chiuso in rialzo dello zero virgola ventotto percento in una seduta caratterizzata da scambi al lumicino.",
+          "Acquisti evidenti su titoli industriali ed energetici come Stellantis, Leonardo ed Eni.",
+          "L'Istat evidenzia che l'Italia si colloca al decimo posto in Unione Europea per costo del lavoro e retribuzione lorda."
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Il Sole 24 Ore - Finanza"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al nostro briefing finanziario di lunedì ventotto dicembre duemilaventisei. Oggi consultiamo le analisi tratte da Il Sole 24 Ore Finanza, Ansa Economia, Ansa Mondo e Geopolitica, Reuters Business, Bloomberg Markets, Financial Times, CNBC Top News, MarketWatch Top Stories, Oro e Commodities, Mercati Emergenti e Investing.com Italia. Apriamo la nostra analisi con la macro-evidenza che sta dominando le sale operative in questo avvio dell'ultima settimana dell'anno. Gli Stati Uniti hanno lanciato un attacco mirato contro strutture militari e cantieri navali a L'Avana, un'azione definita dalla Casa Bianca come un attacco di precisione che ha immediatamente innalzato la tensione geopolitica internazionale. Questa mossa, unita alle conferme sulle restrizioni all'export di semiconduttori verso la Cina, ha provocato un'immediata reazione di avversione al rischio sui mercati globali, con i futures di Wall Street in calo e l'indice S and P cinquecento in flessione dello zero virgola sei percento. Sul fronte macroeconomico e valutario, l'azione militare ha innescato una forte domanda di beni rifugio, spingendo al rialzo il dollaro e alimentando il dibattito tra la Casa Bianca e la Federal Reserve, con il presidente statunitense tornato a criticare aspramente la banca centrale definendola il principale nemico del paese e invocando tassi d'interesse più bassi. Le reazioni internazionali variano dalla preoccupazione di Londra alla dura condanna di Messico e Francia che denunciano una violazione del diritto internazionale. Passando all'analisi del portafoglio globale e dell'azionario sviluppato, i listini mondiali registrano una fase di flessione tecnica ma continuano a beneficiare di flussi di fondo resilienti nei fondi globali. Nella rotazione settoriale, i titoli tecnologici e dei chip soffrono pesantemente per i timori normativi e geopolitici, mentre il settore energetico mostra forza grazie ai rincari del petrolio greggio Wti, salito sopra gli ottantuno dollari, e del gas naturale europeo, sopra i sessantacinque euro, alimentati dai rischi sulle rotte e sulle forniture. Per quanto riguarda le materie prime e l'oro, il metallo prezioso segna la sua terza settimana consecutiva di calo, penalizzato dalla forza del dollaro e dalla correzione azionaria, sebbene le attese di Wall Street rimangano costruttive per un ritorno verso i quattromilacinquecento dollari l'oncia entro la fine del duemilaventisette. Nei mercati emergenti, la combinazione delle tensioni geopolitiche caraibiche e l'impatto dei nuovi controlli sui chip penalizzano l'Asia, dove si segnalano anche attacchi informatici basati su intelligenza artificiale contro società di pagamento in Cina, mentre l'India mantiene i propri vantaggi strutturali di lungo periodo. In chiusura focalizziamoci sull'Italia: Piazza Affari ha chiuso la seduta in territorio positivo, guadagnando lo zero virgola ventotto percento seppur con volumi di scambio molto ridotti tipici del periodo festivo, beneficiando degli acquisti su titoli di peso come Stellantis, Leonardo ed Eni, mentre l'Istat ha pubblicato i dati che collocano l'Italia al decimo posto nell'Unione Europea per costo del lavoro e retribuzione lorda. Grazie per l'ascolto e l'augurio di una redditizia giornata di investimenti."
+  },
+  {
     "date": "2026-12-25",
     "date_label": "25/12/2026",
     "audio_path": "audio/2026-12-25.mp3",
