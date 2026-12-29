@@ -1,5 +1,138 @@
 [
   {
+    "date": "2026-12-29",
+    "date_label": "29/12/2026",
+    "audio_path": "audio/2026-12-29.mp3",
+    "day_headline": "Tensioni geopolitiche su Cuba e tassi USA frenano i mercati",
+    "market_sentiment": "Cauto",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Mercati Emergenti",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "Tema del Giorno",
+        "headline": "Raid USA su Cuba e chip ban cinese agitano i mercati",
+        "key_takeaway": "L'aumento delle tensioni geopolitiche e l'imminente blocco dell'export di chip avanzati verso Pechino sostengono i rendimenti dei bond e creano cautela sull'azionario di fine anno.",
+        "bullets": [
+          "Gli attacchi aerei statunitensi a Cuba scatenano polemiche diplomatiche e scontro al Congresso USA.",
+          "Dal 1° gennaio entra in vigore il divieto americano di esportazione di microchip avanzati in Cina.",
+          "I rendimenti del Treasury USA a 10 anni si attestano sopra il 5%, impattando le valutazioni globali."
+        ],
+        "sources": [
+          "Financial Times",
+          "Bloomberg Markets",
+          "Reuters Business",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "Macro, Tassi & Geopolitica",
+        "headline": "Tassi USA oltre il 5% e dollaro in forte rafforzamento",
+        "key_takeaway": "L'aumento del costo del debito statunitense e il dollaro forte frenano la liquidità globale, mettendo sotto pressione le valute europee.",
+        "bullets": [
+          "Cambio EUR/USD scivola sotto quota 1,07 a causa del super dollaro.",
+          "Il mercato obbligazionario soffre le aste deboli dei titoli di Stato americani e il deficit USA.",
+          "Il prezzo del gas europeo sul TTF di Amsterdam arretra sotto i 65 euro al megawattora (-3,85%)."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Bloomberg Markets",
+          "ANSA Economia",
+          "Oro & Commodities"
+        ]
+      },
+      {
+        "category": "Azionario Globale",
+        "headline": "Borse sviluppate caute: i listini digeriscono gli shock geopolitici",
+        "key_takeaway": "L'azionario globale chiude l'anno con andamenti altalenanti, bilanciando utili solidi ed escalation di rischi internazionali.",
+        "bullets": [
+          "Future sugli indici USA incerti a causa dei rendimenti obbligazionari in rialzo.",
+          "Le borse europee avviano l'ultima settimana dell'anno in lieve rialzo grazie all'energia.",
+          "Wall Street assorbe per ora le tensioni con Cuba, ma gli analisti temono nuovi shock da inflazione."
+        ],
+        "sources": [
+          "Reuters Business",
+          "Bloomberg Markets",
+          "MarketWatch Top Stories",
+          "CNBC Top News"
+        ]
+      },
+      {
+        "category": "Rotazione & Focus Settori",
+        "headline": "Energia e Difesa in evidenza, soffrono Big Tech e Auto",
+        "key_takeaway": "Rotazione difensiva sui mercati con acquisti focalizzati su petroliferi e difesa, mentre il tech subisce prese di beneficio.",
+        "bullets": [
+          "Settore energetico tonico con il greggio Brent vicino a 90 dollari al barile nel 2026.",
+          "Titoli della difesa sostenuti dalla spesa militare e da nuove operazioni di M&A aziendale.",
+          "Colossi dell'auto USA come GM e Ford registrano flessioni nelle vendite di dicembre."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Reuters Business",
+          "ANSA Economia",
+          "Investing.com Italia"
+        ]
+      },
+      {
+        "category": "Oro & Materie Prime",
+        "headline": "L'oro cede il passo ai rendimenti reali dei Treasury",
+        "key_takeaway": "L'incremento dei tassi d'interesse frenano la corsa dell'oro nel breve, ma le prospettive di lungo termine rimangono rialziste.",
+        "bullets": [
+          "Prezzo dell'oro annulla i guadagni di giornata a causa dei rendimenti USA in salita.",
+          "Standard Chartered prevede una media di 4.500 dollari all'oncia per l'oro nel primo trimestre 2027.",
+          "Il petrolio si stabilizza a 90 dollari con lo Stretto di Hormuz sotto attenta osservazione."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Oro & Commodities",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "Mercati Emergenti",
+        "headline": "Tecnologico cinese in calo, l'India cede la presidenza BRICS",
+        "key_takeaway": "Pressione sui listini cinesi per via dei dazi sui microchip, mentre i mercati emergenti gestiscono il deflusso da forte dollaro.",
+        "bullets": [
+          "L'indice cinesese CSI 300 risente delle vendite sul comparto tech per le restrizioni USA.",
+          "L'India passa ufficialmente la presidenza del gruppo BRICS alla Cina per il prossimo anno.",
+          "I deflussi di capitali esteri non spaventano Nuova Delhi, sostenuta dalla domanda interna."
+        ],
+        "sources": [
+          "Financial Times",
+          "Mercati Emergenti",
+          "Il Sole 24 Ore - Finanza"
+        ]
+      },
+      {
+        "category": "Focus Italia",
+        "headline": "Manovra approvata in Senato, Milano sostenuta dagli energetici",
+        "key_takeaway": "Stabilità politica sul fronte dei conti pubblici con la legge di Bilancio approvata, spread BTP-Bund stabile intorno a 107 punti.",
+        "bullets": [
+          "Il Senato approva definitivamente la manovra economica con 107 voti favorevoli.",
+          "Piazza Affari chiude in territorio positivo grazie alla forza dei titoli petroliferi.",
+          "Rendimento del BTP decennale al 4,36% con spread differenziale fermo a 107 punti base."
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Il Sole 24 Ore - Finanza",
+          "Il Sole 24 Ore - Economia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al briefing finanziario di oggi, ventinove dicembre duemilaventisei. In questa seduta di fine anno analizziamo le notizie principali selezionate dalle fonti di oggi, tra cui Il Sole Ventiquattrore Finanza ed Economia, le agenzie Ansa Economia e Mondo, Reuters Business, Bloomberg Markets, Financial Times, CNBC, MarketWatch, Oro e Commodities, Mercati Emergenti e Investing dot com Italia. Il fatto principale che domina i mercati oggi riguarda l'escalation geopolitica delle ultime ore. Le incursioni aeree degli Stati Uniti su Cuba e l'imminente entrata in vigore, dal primo gennaio, delle nuove restrizioni americane sull'esportazione di microchip avanzati in Cina hanno riacceso la cautela tra gli investitori internazionali. Sul fronte macroeconomico, queste tensioni, unite alle preoccupazioni sui deficit di bilancio americani, hanno spinto il rendimento del titolo di Stato statunitense a dieci anni sopra la soglia del cinque per cento. Di conseguenza, il dollaro si consolida su livelli molto elevati, spingendo l'euro sotto quota uno virgola zero sette. Nel frattempo, in Europa, si registra una nota positiva sul fronte energetico, con il prezzo del gas naturale sul listino di Amsterdam che scende sotto i sessantacinque euro al megawattora. Passando al portafoglio azionario globale, i listini sviluppati mostrano un andamento cauto e contrastato. Wall Street assorbe con prudenza le tensioni internazionali, mentre le borse europee riescono a mantenersi in territorio positivo grazie al contributo di due settori chiave: l'energia e la difesa. I titoli energetici beneficiano infatti di un petrolio stabile attorno ai novanta dollari al barile, con il tipo Brent sostenuto dalle continue insidie al traffico marittimo nello Stretto di Hormuz. Al contrario, il comparto tecnologico soffre la pressione dei tassi d'interesse elevati e i limiti al commercio di semiconduttori con Pechino. Volgendo lo sguardo all'oro e ai mercati emergenti, il metallo prezioso ha ceduto i guadagni iniziali a causa dell'aumento dei rendimenti reali americani. Tuttavia, le prospettive per il duemilaventisette restano solide, con primarie case d'affari che prevedono target medie fino a quattromilacinquecento dollari all'oncia per il primo trimestre. Negli emergenti, la Cina registra una giornata difficile sulle borse per via del sell off sui titoli tecnologici, proprio mentre l'India cede la presidenza dei Brics a Pechino confermando la tenuta del proprio mercato interno a dispetto dei deflussi esteri. Concludiamo con l'Italia. Piazza Affari si muove bene nell'ultima settimana dell'anno, trainata dai titoli petroliferi. Sotto il profilo politico ed economico arriva la conferma definitiva della legge di Bilancio con il via libera finale del Senato. Il mercato obbligazionario italiano si mantiene stazionario, con il rendimento del BTP decennale al quattro virgola trentasei per cento e lo spread con il Bund tedesco stabile a centosette punti base. Per oggi è tutto, grazie per averci ascoltato e buon proseguimento di giornata."
+  },
+  {
     "date": "2026-12-28",
     "date_label": "28/12/2026",
     "audio_path": "audio/2026-12-28.mp3",
