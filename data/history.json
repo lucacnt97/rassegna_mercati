@@ -1,5 +1,133 @@
 [
   {
+    "date": "2026-12-30",
+    "date_label": "30/12/2026",
+    "audio_path": "audio/2026-12-30.mp3",
+    "day_headline": "Mercati cauti tra raid su Cuba e verbali Fed",
+    "market_sentiment": "Cauto",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Mercati Emergenti",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "1. Tema del Giorno",
+        "headline": "Tensioni geopolitiche su Cuba e attesa della Fed frenano i mercati",
+        "key_takeaway": "La cautela di fine anno suggerisce di mantenere un'allocazione difensiva prudente bilanciata tra azionario e materie prime.",
+        "bullets": [
+          "Mercati azionari mondiali ed europei piatti in scambi sottili di fine anno",
+          "Attacchi aerei statunitensi a Cuba al centro dell'attenzione geopolitica internazionale",
+          "Operatori in attesa dei verbali della Federal Reserve per stimare le mosse sui tassi nel 2027"
+        ],
+        "sources": [
+          "Financial Times",
+          "Reuters Business",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "2. Macro, Tassi & Geopolitica",
+        "headline": "Crisi caraibica e verbali della Fed sostengono il dollaro e i rendimenti",
+        "key_takeaway": "La tenuta del dollaro protegge l'esposizione alla divisa statunitense ma frena le materie prime.",
+        "bullets": [
+          "Raid aerei USA su Cuba provocano dure reazioni internazionali mentre proseguono i colloqui di Washington",
+          "Rendimento del BTP decennale italiano al 4,38% con lo spread a 108 punti base",
+          "Cambio euro dollaro stabile prima della pubblicazione dei verbali della Banca Centrale americana"
+        ],
+        "sources": [
+          "Financial Times",
+          "Bloomberg Markets",
+          "Il Sole 24 Ore - Finanza",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "3. Azionario Globale",
+        "headline": "Listini sviluppati stabili: lo STOXX 600 registra la serie positiva piu lunga",
+        "key_takeaway": "Tenuta complessiva dei listini azionari sviluppati che conferma l'impostazione core di portafoglio.",
+        "bullets": [
+          "L'indice STOXX 600 chiude piatto ma mette a segno la striscia positiva piu lunga degli ultimi 19 mesi",
+          "Borse americane piatte con volumi festivi ridotti e indici S and P cinquecento e Dow Jones stabili",
+          "L'indice FTSE 100 di Londra rimane piatto grazie al bilanciamento tra energia e difensivi"
+        ],
+        "sources": [
+          "Reuters Business",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "4. Rotazione & Focus Settori",
+        "headline": "Energia e semiconduttori in evidenza, soffrono lusso e consumi",
+        "key_takeaway": "Privilegiare i semiconduttori e le megacap tecnologiche mantenendo cautela sui consumi discrezionali.",
+        "bullets": [
+          "Kering perde il 4% in Borsa scendendo ai minimi da luglio 2016 per incertezze di gestione",
+          "Il settore energetico compensa le debolezze dei comparti difensivi sui listini europei",
+          "Il Congresso degli Stati Uniti valuta nuove regole di sicurezza per l'intelligenza artificiale"
+        ],
+        "sources": [
+          "ANSA Economia",
+          "Reuters Business",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "5. Oro & Materie Prime",
+        "headline": "L'oro si stabilizza tra acquisti sul calo e il freno del dollaro",
+        "key_takeaway": "Il metallo prezioso si conferma asset fondamentale a protezione del rischio geopolitico.",
+        "bullets": [
+          "Quotazioni dell'oro stabili grazie a un recupero tecnico dopo due giornate consecutive di ribassi",
+          "Il livello dei rendimenti obbligazionari e la forza del dollaro limitano ulteriori estensioni rialziste",
+          "Il World Gold Council prospetta per il 2027 uno scenario bilanciato tra fattori monetari e domanda fisica"
+        ],
+        "sources": [
+          "Reuters Business",
+          "Bloomberg Markets",
+          "Oro & Commodities"
+        ]
+      },
+      {
+        "category": "6. Mercati Emergenti",
+        "headline": "Operazioni bancarie in India e tensioni nei mercati emergenti",
+        "key_takeaway": "La crescita strutturale dell'Asia emergente offre opportunità di lungo periodo pur in un contesto di dollaro forte.",
+        "bullets": [
+          "La banca giapponese Sumitomo Mitsui acquisisce il controllo di Yes Bank in India per 5,7 miliardi di dollari",
+          "L'economia cubana soffre le pressioni di Washington e la riduzione dell'interscambio estero",
+          "Prospettive positive di lungo periodo per le principali economie asiatiche emergenti"
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Financial Times",
+          "Mercati Emergenti"
+        ]
+      },
+      {
+        "category": "7. Focus Italia",
+        "headline": "Piazza Affari piatta: Saipem ed STMicroelectronics tra i migliori",
+        "key_takeaway": "Invariato il quadro italiano con interesse sul comparto tecnologico ed energetico.",
+        "bullets": [
+          "Indice FTSE MIB piatto con Saipem in vetta seguita da STMicroelectronics e Stellantis",
+          "Spread BTP Bund stabile a 108 punti base con rendimento decennale al 4,38%",
+          "STMicroelectronics sigla un accordo triennale con Chips-IT per rafforzare la filiera italiana dei semiconduttori"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "Il Sole 24 Ore - Economia",
+          "ANSA Economia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al nostro briefing finanziario mattutino per oggi 30 dicembre 2026. Le principali fonti consultate nella giornata di oggi comprendono Il Sole 24 Ore Finanza, Il Sole 24 Ore Economia, ANSA Economia, ANSA Mondo e Geopolitica, Reuters Business, Bloomberg Markets, Financial Times, MarketWatch Top Stories, Oro e Commodities, Mercati Emergenti e Investing punto com Italia. La macroevidenza principale di oggi vede i mercati finanziari globali muoversi in una fase di spiccata cautela. I volumi di scambio rimangono ridotti a causa delle festività di fine anno, mentre gli investitori monitorano da un lato le crescenti tensioni geopolitiche nei Caraibi dopo i raid aerei statunitensi a Cuba, e dall'altro l'attesa per la pubblicazione dei verbali della Federal Reserve, fondamentali per comprendere le prossime mosse sui tassi di interesse nel 2027. Passando al quadro macroeconomico e geopolitico, il dollaro americano mantiene la sua forza sul mercato dei cambi, condizionando la coppia euro dollaro. Sul fronte obbligazionario europeo i rendimenti rimangono stabili, con il rendimento del BTP decennale italiano posizionato al 4,38 percento e lo spread nei confronti del Bund tedesco intorno ai 108 punti base. Per quanto riguarda l'azionario globale, i listini sviluppati in Europa e negli Stati Uniti si presentano sostanzialmente piatti. Tuttavia l'indice continentale STOXX 600 mette a segno la striscia positiva di rialzi settimanali piu lunga degli ultimi 19 mesi, dimostrando una notevole tenuta complessiva. Negli Stati Uniti gli indici principali come l'S and P cinquecento e il Dow Jones continuano a muoversi in un range ristretto. Analizzando i settori, si nota una chiara rotazione. Il comparto energetico sostiene i listini compensando le debolezze dei titoli difensivi. Nel lusso si registra una giornata difficile per Kering, che cede circa il 4 percento sui minimi degli ultimi anni a causa delle preoccupazioni dei mercati sulla gestione strategica. Negli Stati Uniti prosegue intanto il dibattito sulle nuove regolamentazioni di sicurezza per le aziende dell'intelligenza artificiale. Per l'oro e le materie prime, il metallo prezioso trova una fase di stabilizzazione grazie ad acquisti d'occasione dopo due giornate di ribasso. La forza del dollaro e la stabilità dei tassi reali continuano a frenarne l'estensione rialzista nel breve termine, ma l'oro resta una componente difensiva essenziale nel portafoglio. Sguardo infine ai mercati emergenti, dove spicca l'operazione del gruppo giapponese Sumitomo Mitsui che acquisisce la maggioranza della banca indiana Yes Bank per 5,7 miliardi di dollari, confermando l'attrattività finanziaria dell'India. Chiudiamo con l'Italia: Piazza Affari chiude una seduta senza scossoni, con Saipem, STMicroelectronics e Stellantis in evidenza tra i titoli migliori. Da segnalare inoltre l'accordo strategico tra STMicroelectronics e Chips-IT per sviluppare e rafforzare la filiera nazionale dei chip. Grazie per l'ascolto e un auguriodi ottime decisioni di investimento."
+  },
+  {
     "date": "2026-12-29",
     "date_label": "29/12/2026",
     "audio_path": "audio/2026-12-29.mp3",
