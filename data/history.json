@@ -1,5 +1,132 @@
 [
   {
+    "date": "2026-12-31",
+    "date_label": "31/12/2026",
+    "audio_path": "audio/2026-12-31.mp3",
+    "day_headline": "Tensioni USA-Iran e Fed restrittiva frenano la chiusura d'anno",
+    "market_sentiment": "Risk-Off",
+    "active_sources": [
+      "Il Sole 24 Ore - Finanza",
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Bloomberg Markets",
+      "Financial Times",
+      "CNBC Top News",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "Tema del Giorno",
+        "headline": "Raid USA su Iran e Fed aggressiva scuotono i mercati a fine 2026",
+        "key_takeaway": "L'impennata del greggio unita a una Federal Reserve ancora hawkish impone un asset allocation difensiva sui mercati sviluppati.",
+        "bullets": [
+          "L'amministrazione Trump valuta attacchi mirati contro l'Iran dopo le tensioni navali nello Stretto di Hormuz, spingendo al rialzo i prezzi energetici.",
+          "I verbali del FOMC e le previsioni per il 2027 mostrano banchieri centrali pronti a ulteriori aumenti dei tassi di interesse.",
+          "Il rendimento del decennale americano si attesta stabilmente attorno al 5%, comprimendo i multipli di borsa sull'azionario globale."
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Financial Times",
+          "CNBC Top News"
+        ]
+      },
+      {
+        "category": "Macro, Tassi & Geopolitica",
+        "headline": "Fed orientata alla stretta monetaria ed euro debole sotto quota 1,06",
+        "key_takeaway": "La divergenza tra le politiche monetarie e i rischi geopolitici favorisce il dollaro a scapito delle valute europee.",
+        "bullets": [
+          "I mercati scontano fino a 75 punti base di possibili rialzi dei tassi Fed nel corso del 2027 per contrastare spinte inflazionistiche.",
+          "Il cambio euro dollaro rimane depresso sotto la soglia di 1,06 frenato dal rallentamento economico europeo.",
+          "Cresce l'allerta di sicurezza in Medio Oriente con impatti immediati sulle rotte commerciali marittime globali."
+        ],
+        "sources": [
+          "CNBC Top News",
+          "Il Sole 24 Ore - Finanza",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "Azionario Globale",
+        "headline": "Listini mondiali deboli e scambi ridotti nell'ultima seduta del 2026",
+        "key_takeaway": "La chiusura d'anno evidenzia prese di beneficio marcate sui listini sviluppati di fronte a rendimenti obbligazionari elevati.",
+        "bullets": [
+          "Borse europee fiacche nella mezza seduta di San Silvestro, con Parigi che cede lo 0,6% mentre Milano e Francoforte restano chiuse.",
+          "Wall Street affronta una seduta completa all'insegna della cautela tra rialzo del petrolio e calo dei titoli di Stato.",
+          "Gli investitori istituzionali riallineano i portafogli riducendo l'esposizione ai segmenti più esposti all'aumento del costo del capitale."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Finanza",
+          "ANSA Economia",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "Rotazione & Focus Settori",
+        "headline": "Energia e rame guidano i rialzi mentre arretrano tech e semiconduttori",
+        "key_takeaway": "La rotazione favorisce l'energia tradizionale e le materie prime a scapito della tecnologia ad alto multiplo.",
+        "bullets": [
+          "Il comparto energetico sovraperforma sostenuto dalle fiammate del greggio e dalle interruzioni nelle forniture di gas liquefatto.",
+          "I titoli legati ai semiconduttori e all'intelligenza artificiale registrano prese di profitto dopo i forti guadagni annuali.",
+          "Comparto bancario monitorato con attenzione per l'impatto dei tassi alti sulla qualità del credito e la concorrenza tecnologica."
+        ],
+        "sources": [
+          "MarketWatch Top Stories",
+          "Financial Times",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "Oro & Materie Prime",
+        "headline": "Oro verso il peggior anno dal 2013, strappo di greggio e rame",
+        "key_takeaway": "L'aumento dei tassi reali penalizza l'oro ma la protezione da inflazione si sposta sulle materie prime industriali ed energetiche.",
+        "bullets": [
+          "Il lingotto archivia una flessione annua superiore al 18% appesantito dal ciclo di inasprimento monetario della Federal Reserve.",
+          "Il rame balza repentinamente a seguito dell'annuncio di nuovi dazi statunitensi del 15% sui metalli raffinati a partire da gennaio.",
+          "I futures sul grano segnano il primo guadagno annuale dal 2022 a causa delle continue interruzioni belliche alle catene di fornitura."
+        ],
+        "sources": [
+          "Oro & Commodities",
+          "Financial Times",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "Mercati Emergenti",
+        "headline": "Dazi commerciali e super dollaro ostacolano la ripresa dei mercati emergenti",
+        "key_takeaway": "Mantenere cautela sugli emergenti sovraesposti al debito in dollari e alle nuove barriere tariffarie statunitensi.",
+        "bullets": [
+          "I nuovi dazi doganali annunciati da Washington sul metallo raffinato minacciano le catene industriali delle economie emergenti.",
+          "La forza persistente del dollaro riduce i margini di manovra per le banche centrali di Asia e America Latina.",
+          "L'America Latina attraversa un rimescolamento politico con il crescente isolamento economico e diplomatico dei regimi tradizionali."
+        ],
+        "sources": [
+          "Financial Times",
+          "ANSA Mondo & Geopolitica",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "Focus Italia",
+        "headline": "Piazza Affari chiusa per fine anno, resilienza da export e calo bollette",
+        "key_takeaway": "I fondamentali dell'economia reale italiana mostrano tenuta dell'export distrettuale e sollievo sui costi energetici regolati.",
+        "bullets": [
+          "Piazza Affari chiusa per San Silvestro, mentre il mercato dei BTP consolida i livelli di fine anno con spread stabile.",
+          "L'export dei distretti industriali italiani torna in territorio positivo nel terzo trimestre con un incremento superiore a mezzo miliardo di euro.",
+          "Arera annuncia un calo del 7,6% sulle bollette elettriche per i clienti vulnerabili a partire dal primo trimestre 2027."
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Economia",
+          "ANSA Economia",
+          "Il Sole 24 Ore - Finanza"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e ben ritrovati al nostro briefing finanziario mattutino nell'ultimo giorno dell'anno, giovedì trentuno dicembre duemilaventisei. Abbiamo analizzato per voi le principali notizie provenienti da Il Sole Ventiquattr'Ore Finanza, Il Sole Ventiquattr'Ore Economia, Ansa Economia, Ansa Mondo e Geopolitica, Bloomberg Markets, Financial Times, Si En Bi Si Top News, MarketWatch Top Stories, Oro e Commodities e Investing punto com Italia. La macro evidenza che domina questa chiusura d'anno è una brusca combinazione di rischio geopolitico e timori di politica monetaria restrittiva. A Washington il presidente Donald Trump sta valutando una nuova ondata di raid militari contro l'Iran a seguito degli attacchi navali nell'area strategica dello Stretto di Hormuz. Questa notizia ha innescato un immediato rialzo del petrolio, mentre sui mercati risuonano ancora i verbali estremamente aggressivi dell'ultima riunione della Federal Reserve, che prospettano ulteriori strette sui tassi nel duemilaventisette. Nel quadro macroeconomico e dei tassi, i mercati si trovano a fronteggiare una dinamica complessa. Gli operatori si dividono sull'entità dei rialzi della banca centrale americana per il nuovo anno, con stime che arrivano fino a settantacinque punti base aggiuntivi, mentre il rendimento del titolo decennale del Tesoro statunitense staziona vicino al cinque per cento. Sul fronte valutario, l'euro rimane debole e scivola sotto quota uno virgola zero sei contro il dollaro, penalizzato dalla divergenza di crescita con gli Stati Uniti e dalle ricorrenti tensioni energetiche europee, aggravate anche dalle difficoltà di approvvigionamento di gas naturale liquefatto dal Qatar. Passando all'analisi del portafoglio globale, i listini azionari mondiali affrontano questa ultima seduta con un clima improntato alla prudenza e scambi a ranghi ridotti. I mercati europei aperti segnano lievi perdite, come Parigi che arretra dello zero virgola sei per cento, mentre a Wall Street l'avvio si presenta cauto. La rotazione settoriale premia nettamente l'energia e i titoli legati alle materie prime, spinti dai timori sull'offerta globale. Al contrario, subiscono prese di beneficio i giganti tecnologici e il settore dei semiconduttori, dopo dodici mesi di corse straordinarie guidate dall'intelligenza artificiale, complice il rialzo del costo del denaro che appesantisce le valutazioni di mercato. Capitolo materie prime e mercati emergenti. Per l'oro il duemilaventisei si chiude come l'anno peggiore dal duemilatrece, con una flessione complessiva superiore al diciotto per cento determinata dalla forza del dollaro e dai rendimenti reali elevati dei titoli di Stato americani. Fiammata invece per il rame, che registra un balzo immediato in scia all'introduzione imminente di dazi statunitensi del quindici per cento sui metalli raffinati. Proprio questa nuova tornata tariffaria voluta dalla Casa Bianca, unita al biglietto verde forte, costituisce un pesante freno per i mercati emergenti, comprimendo i margini commerciali sia in Asia sia in America Latina. Chiudiamo rapidamente con l'Italia. Piazza Affari oggi è chiusa per festività e il mercato dei titoli di Stato archivia l'annata senza scossoni sul fronte dello spread tra Btp e Bund. Dall'economia reale emergono tuttavia segnali costruttivi. I distretti industriali italiani evidenziano una ripresa concreta dell'export oltreconfine con un recupero di oltre mezzo miliardo di euro, mentre sul fronte dei consumi l'autorità Arera ha stabilito un calo del sette virgola sei per cento della bolletta elettrica per i clienti vulnerabili a partire da inizio duemilaventisette. Per oggi è tutto. Continuate a mantenere una rigorosa disciplina di portafoglio, bilanciando la ciclicità con un'adeguata liquidità. Buon ascolto, buon fine anno e al prossimo aggiornamento."
+  },
+  {
     "date": "2026-12-30",
     "date_label": "30/12/2026",
     "audio_path": "audio/2026-12-30.mp3",
