@@ -1,5 +1,130 @@
 [
   {
+    "date": "2027-01-01",
+    "date_label": "01/01/2027",
+    "audio_path": "audio/2027-01-01.mp3",
+    "day_headline": "Dazi di Trump e tensioni sull'Iran scuotono mercati ed energia",
+    "market_sentiment": "Cauto",
+    "active_sources": [
+      "Il Sole 24 Ore - Economia",
+      "ANSA Economia",
+      "ANSA Mondo & Geopolitica",
+      "Reuters Business",
+      "Bloomberg Markets",
+      "Financial Times",
+      "MarketWatch Top Stories",
+      "Oro & Commodities",
+      "Mercati Emergenti",
+      "Investing.com Italia"
+    ],
+    "slides": [
+      {
+        "category": "1. Tema del Giorno",
+        "headline": "Ritorno di dazi e timori militari sull'Iran infiammano le materie prime",
+        "key_takeaway": "L'aumento della volatilita geopolitica suggerisce di mantenere coperture difensive e preservare liquidita nei portafogli core.",
+        "bullets": [
+          "Petrolio in forte rialzo fino al sette per cento per i timori di raid statunitensi contro l'Iran",
+          "Annunci di nuove barriere tariffarie da parte dell'amministrazione Trump scuotono gli scambi mondiali",
+          "Rame e greggio balzano mentre l'azionario globale ritraccia dai massimi"
+        ],
+        "sources": [
+          "Reuters Business",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "2. Macro, Tassi & Geopolitica",
+        "headline": "Spirali tariffarie e rischi inflattivi complicano il percorso dei tassi globali",
+        "key_takeaway": "La rinnovata pressione sui costi energetici e il cambio euro dollaro debole invitano a mantenere duration contenuta sull'obbligazionario.",
+        "bullets": [
+          "Gli investitori inseriscono guerre commerciali, attacchi informatici e corsa all'intelligenza artificiale tra i rischi chiave del 2027",
+          "Pressione sul cambio euro dollaro dovuta al rafforzamento del biglietto verde guidato dalle tensioni geopolitiche",
+          "Banche centrali caute di fronte al rischio di una seconda ondata inflattiva da rincari energetici"
+        ],
+        "sources": [
+          "Reuters Business",
+          "Financial Times",
+          "Bloomberg Markets"
+        ]
+      },
+      {
+        "category": "3. Azionario Globale",
+        "headline": "Listini sviluppati in ritirata mentre riaffiorano timori sul debito e tecnologia",
+        "key_takeaway": "Opportunita di ribilanciamento riducendo l'esposizione sui titoli growth statunitensi piu esposti a valutazioni tirate.",
+        "bullets": [
+          "I listini azionari statunitensi ripiegano a causa della combinazione di dazi commerciali e prese di profitto",
+          "Fondi sovrani internazionali riducono le allocazioni sull'azionario americano per diversificare verso Asia e intelligenza artificiale",
+          "In Europa i venticinque anni dell'euro si aprono in un clima di incertezza sulla crescita industriale"
+        ],
+        "sources": [
+          "Reuters Business",
+          "ANSA Economia",
+          "Financial Times"
+        ]
+      },
+      {
+        "category": "4. Rotazione & Focus Settori",
+        "headline": "Energia e difesa in forte spolvero mentre soffrono tecnologia e consumi",
+        "key_takeaway": "Rotazione tattica favorevole ai settori value ed energetici a discapito dei consumi discrezionali e dei semiconduttori.",
+        "bullets": [
+          "Comparto petrolifero ed energetico trainato dal balzo del greggio dopo le minacce di attacchi all'Iran",
+          "Settore tecnologia e intelligenza artificiale sotto pressione per le nuove regole di trasparenza introdotte negli Stati Uniti",
+          "Consumi discrezionali appesantiti dal rischio di dazi e dall'impatto dell'inflazione programmata sul reddito reale"
+        ],
+        "sources": [
+          "Reuters Business",
+          "Financial Times",
+          "MarketWatch Top Stories"
+        ]
+      },
+      {
+        "category": "5. Oro & Materie Prime",
+        "headline": "Petrolio e rame in corsa mentre l'oro consolida dopo i cali recenti",
+        "key_takeaway": "L'accumulo di oro fisico a prezzi scontati resta un pilastro strategico a protezione contro gli shock geopolitici.",
+        "bullets": [
+          "Greggio in impennata del sette per cento dopo essere stato la miglior materia prima del 2026",
+          "Quotazioni dell'oro in fase di consolidamento sopra quota tremila cinquecentoquaranta dollari l'oncia con forti acquisti fisici in Asia",
+          "Grandi case d'affari come Ubs confermano target di lungo termine a cinquemila dollari per l'oncia d'oro e novanta per l'argento"
+        ],
+        "sources": [
+          "Oro & Commodities",
+          "Reuters Business"
+        ]
+      },
+      {
+        "category": "6. Mercati Emergenti",
+        "headline": "Cresce l'attrattivita dell'Asia mentre i Paesi emergenti gestiscono shock valutari",
+        "key_takeaway": "Esposizione selettiva sull'Asia emergente, sostenuta da flussi di capitale sovrano e investimenti nelle rinnovabili.",
+        "bullets": [
+          "Aziende indiane raccolgono quasi trentaquattro miliardi di dollari tramite lo swap agevolato della banca centrale",
+          "Indonesia avvia un nuovo sistema di tracciamento sull'export di olio di palma e carbone per tutelare le entrate fiscali",
+          "Accordi strategici come l'investimento di TotalEnergies in Adani Green per centosessantasei milioni confermano la spinta asiatica"
+        ],
+        "sources": [
+          "Bloomberg Markets",
+          "Mercati Emergenti",
+          "Investing.com Italia"
+        ]
+      },
+      {
+        "category": "7. Focus Italia",
+        "headline": "Piazza Affari apre il ventisette tra celebrazioni dell'euro e rincari interni",
+        "key_takeaway": "Mantenere un profilo prudente sui Btp monitorando lo spread, privilegiando titoli industriali esposti all'export tecnologico.",
+        "bullets": [
+          "L'Italia celebra i venticinque anni dall'adozione dell'euro in un quadro di stabilita monetaria ma con sfide di crescita",
+          "Scattano dal primo gennaio i rincari sui pedaggi autostradali con un incremento del due virgola uno per cento",
+          "Aumenta l'interesse del Giappone verso la manifattura ad alto valore aggiunto nei rami aerospaziale e biomedicale"
+        ],
+        "sources": [
+          "Il Sole 24 Ore - Economia",
+          "ANSA Economia",
+          "Investing.com Italia"
+        ]
+      }
+    ],
+    "podcast_script": "Buongiorno e benvenuti al nostro consueto briefing mattutino dedicato agli investitori. Oggi, primo gennaio duemilasette, apriamo l'anno analizzando le indicazioni fornite dalle principali testate finanziarie mondiali e nazionali, tra cui Il Sole Ventiquattr'Ore Economia, Ansa Economia, Ansa Mondo e Geopolitica, Reuters Business, Bloomberg Markets, Financial Times, MarketWatch Top Stories, Oro e Commodities, Mercati Emergenti e Investing punto com Italia. Il tema principale che domina l'apertura di questo nuovo anno riguarda la rinnovata fiammata geopolitica e il ritorno delle politiche protezionistiche. La decisione dell'amministrazione guidata da Donald Trump di imporre nuovi dazi commerciali, unita alle indiscrezioni su possibili raid statunitensi contro l'Iran, ha innescato un'immediata reazione sui mercati globali, spingendo il prezzo del petrolio a registrare un balzo nell'ordine del sette per cento e sostenendo i corsi del rame, mentre l'azionario globale subisce una fisiologica battuta d'arresto. Spostando l'attenzione sul quadro macroeconomico, tassi di interesse e geopolitica, gli analisti internazionali inseriscono guerre, minacce informatiche e corsa all'intelligenza artificiale in cima alla lista dei rischi per il duemilasette. Le tensioni sui prezzi dell'energia rischiano di riaccendere le pressioni inflattive, complicando i piani di allentamento monetario delle principali banche centrali, tra cui Federal Reserve e Banca Centrale Europea. Sul fronte valutario, il dollaro statunitense si rafforza come valuta rifugio, mettendo sotto pressione il cambio euro dollaro, che risente del rallentamento economico europeo. Passando all'azionario globale, i listini dei mercati sviluppati hanno aperto la seduta con un atteggiamento prudente. A Wall Street, gli indici principali, tra cui lo Esse and Pi cinquecento, arretrano a causa dei timori sui dazi e delle prese di beneficio. I grandi fondi sovrani stanno inoltre rimodulando le proprie allocazioni, riducendo l'esposizione verso gli Stati Uniti per ridistribuire capitale verso l'Asia e l'intelligenza artificiale. A livello settoriale si osserva una marcata rotazione: i comparti energetico e della difesa risultano i migliori della giornata, beneficiando dell'escalation geopolitica e del rincaro del greggio, mentre il settore tecnologico sconta nuove leggi restrittive sulla sicurezza introdotte negli Stati Uniti. I consumi discrezionali mostrano debolezza a causa dei rincari attesi con le nuove tariffe commerciali. Guardando alle materie prime, dopo che il greggio ha chiuso il duemilaventisei come asset piu performante, l'oro vive una fase di consolidamento dopo aver toccato i minimi di dicembre a quota tremila cinquecentoquaranta dollari l'oncia. Banche d'affari come Ubs mantengono un target ambizioso a cinquemila dollari entro fine anno, sostenuto dalla forte domanda fisica registrata in India e in Cina. Nei mercati emergenti, l'Asia continua a catalizzare l'interesse degli investitori istituzionali: le imprese indiane hanno collocato debito estero per quasi trentaquattro miliardi di dollari sfruttando i canali di copertura della banca centrale, mentre si moltiplicano gli investimenti congiunti sulle rinnovabili. Concludiamo con l'Italia, dove ricorrono i venticinque anni dall'introduzione dell'euro, elemento cardine di tenuta finanziaria per il Paese. Piazza Affari apre l'anno con cautela mentre sul fronte interno scattano gli adeguamenti dei pedaggi autostradali al due virgola uno per cento e si attende l'avvio dei saldi invernali. Per i titoli di Stato italiani, il mantenimento di uno spread sotto controllo resta fondamentale in un contesto di tassi reali ancora elevati, mentre segnali positivi giungono dalla manifattura tecnologica avanzata, con il Giappone sempre piu interessato alle nostre eccellenze nell'aerospazio e nel biomedicale. Per oggi e tutto, vi auguro una buona giornata e un ottimo inizio d'anno sui mercati."
+  },
+  {
     "date": "2026-12-31",
     "date_label": "31/12/2026",
     "audio_path": "audio/2026-12-31.mp3",
